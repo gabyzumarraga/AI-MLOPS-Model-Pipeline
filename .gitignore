@@ -1,0 +1,8 @@
+.venv/
+.ipynb_checkpoints/
+mlflow.db*
+mlartifacts/
+exports/
+.env
+__pycache__/
+data/raw/*
