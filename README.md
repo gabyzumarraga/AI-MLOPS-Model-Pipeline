@@ -24,6 +24,10 @@ mlflow server --backend-store-uri sqlite:///mlflow.db --artifacts-destination ./
 ```
 Abra http://127.0.0.1:5000. No exponga este servidor sin autenticación a Internet.
 
+
+```bash
+curl -LsSf https://mlflow.org/wizard/setup.sh | sh -s -- --tracking-uri 'http://127.0.0.1:5000' --experiment-id '3'
+```
 ## Terminal B: notebooks
 Active el mismo entorno y ejecute `python -m jupyterlab`. Abra los notebooks de la raíz. Verifique `sys.executable` y `mlflow.__version__`. 03, 04 y 05 son autónomos; en clase use 06 o salte las celdas repetidas si conserva el mismo kernel. 05 crea su propia sesión de comparación.
 
