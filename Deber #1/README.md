@@ -74,10 +74,10 @@ DS-Fraud-Detection/
 
 ## Notas y Comandos Útiles
 
-- Pipeline repdorucible
+- Pipeline reproducible
 ```bash
-Comando para mlflow
-```
+cd "C:\Users\gabyz\Downloads\AI-MLOPS-Model-Pipeline\Deber #1"
+mlflow server --backend-store-uri sqlite:///mlflow.db --artifacts-destination .\mlartifacts --host 127.0.0.1 --port 5000```
 
 - Se recomienda monitorear recursos al ejecutar procesos pesados. Comandos útiles:
 	- Ver uso de recursos del contenedor:
