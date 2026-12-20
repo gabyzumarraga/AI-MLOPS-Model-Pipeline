@@ -58,7 +58,7 @@ DS-Fraud-Detection/
 	 no lo instales sobre el entorno de los notebooks sin revisar compatibilidad.
 3. Ejecuta la generación de datos (ejemplo):
 	 ```bash
-	 python datagen.py -n 1500 -o output/ 01-01-2024 12-31-2024 -seed 42
+	 python datagen.py -n 200 -o output/ 01-01-2024 12-31-2024 -seed 42
 	 ```
 	 - Cambia `-n` por el número de clientes a simular.
 	 - Ajusta fechas y carpeta de salida según necesidad.
