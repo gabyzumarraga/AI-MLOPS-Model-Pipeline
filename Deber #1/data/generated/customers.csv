@@ -1,501 +1,201 @@
 ssn|cc_num|first|last|gender|street|city|state|zip|lat|long|city_pop|job|dob|acct_num|profile
-115-04-4507|4218196001337|Kathy|Johnson|F|863 Lawrence Valleys|Zephyrhills|FL|33543|28.2059|-82.3063|94033|Accounting technician|1993-10-03|888022315787|adults_2550_female_urban.json
-715-55-5575|4351161559407816183|Elaine|Fuller|F|310 Kendra Common Apt. 164|Carson|CA|90746|33.8584|-118.2554|83241|Professor Emeritus|1947-06-07|917558277935|adults_50up_female_urban.json
-167-48-5821|4192832764832|Michael|Cameron|M|05641 Robin Port|San Francisco|CA|94131|37.745|-122.4383|805301|International aid/development worker|2005-05-30|718172762479|young_adults_male_urban.json
-406-83-7518|4238849696532874|Ann|Williams|F|26916 Carlson Mountain|San Diego|CA|92114|32.7059|-117.0524|1241364|Seismic interpreter|2007-12-26|947268892251|young_adults_female_urban.json
-697-93-1877|4514627048281480|Lee|Hernandez|M|809 Burns Creek|San Martin|CA|95046|37.0911|-121.5999|6417|Medical laboratory scientific officer|1962-05-22|888335239225|adults_50up_male_urban.json
-246-08-3947|3517182278248964|Vincent|Hickman|M|465 Lam Mission|Lancaster|CA|93536|34.7471|-118.3687|182305|Community arts worker|1944-06-18|245877882397|adults_50up_male_urban.json
-347-03-9639|213193010310510|Jose|Ramirez|M|82997 Kristen Valley Suite 311|Peoria|AZ|85345|33.5761|-112.2344|158093|Plant breeder/geneticist|1997-03-06|465378164447|adults_2550_male_urban.json
-479-94-0888|4065133387262473|Danielle|Leblanc|F|108 Tanya Terrace Apt. 267|Zanesville|OH|43701|39.9274|-82.0041|55643|Quarry manager|1933-12-27|950105810049|adults_50up_female_urban.json
-061-22-6210|630447468723|Cheryl|Robinson|F|805 Brendan Neck|Oxnard|CA|93036|34.2351|-119.182|211523|Retail buyer|1939-08-23|940251608167|adults_50up_female_urban.json
-162-08-8321|2222913619399092|Bradley|Sandoval|M|3534 Anderson Rue Suite 751|Portsmouth|VA|23701|36.8089|-76.3671|95535|Acupuncturist|2003-01-26|684868121383|young_adults_male_urban.json
-103-10-8809|4251354278496|Victoria|Roman|F|841 Joseph Coves|Brawley|CA|92227|32.9792|-115.5296|26234|Surgeon|1982-02-26|297020387114|adults_2550_female_urban.json
-620-27-5618|4874016400529|Mark|Green|M|680 Charles Spurs Apt. 805|San Francisco|CA|94110|37.7509|-122.4153|805301|Television floor manager|1933-08-02|161286867170|adults_50up_male_urban.json
-131-06-5051|345331586923222|Sierra|Johnson|F|3421 Brennan Walks Suite 337|Walnut Creek|CA|94595|37.8753|-122.0703|82557|Maintenance engineer|1958-08-16|903253916954|adults_50up_female_urban.json
-229-04-3165|6541458685014295|Tonya|Baker|F|655 Obrien Pass|Roanoke|VA|24018|37.2503|-80.0525|165571|Commercial art gallery manager|1994-09-29|989496879843|adults_2550_female_urban.json
-195-33-0728|3508835615951480|Ellen|Ortiz|F|482 Robert Light Apt. 994|Angola|NY|14006|42.6366|-79.0497|9858|Optician, dispensing|1998-08-14|917181406434|adults_2550_female_urban.json
-312-37-3444|6577738721489511|Robert|Potter|M|32003 Carr Trafficway Apt. 769|Kansas City|KS|66102|39.1132|-94.6693|150224|Engineer, broadcasting (operations)|1965-01-06|767589450881|adults_50up_male_urban.json
-507-52-3998|4163287083172781|Victoria|Larson|F|868 Merritt Summit Suite 743|Cerritos|CA|90703|33.8669|-118.0686|49399|Health and safety inspector|1988-01-23|857987636625|adults_2550_female_urban.json
-497-81-3920|4143455812236231660|Gary|Owens|M|66909 Woods Knoll|Richmond|VA|23221|37.5583|-77.4845|536907|Hydrogeologist|1973-09-26|428437913341|adults_50up_male_urban.json
-552-96-8948|3573467065627293|Kimberly|Meadows|F|62720 Gray Forest|Palmer|AK|99645|61.6303|-148.9872|25176|Programme researcher, broadcasting/film/video|1977-04-04|370770979513|adults_2550_female_urban.json
-389-36-6907|4708053100330923275|Maureen|Elliott|F|4529 Kimberly Estates|Commerce|GA|30529|34.2134|-83.448|17672|Insurance risk surveyor|1996-11-25|636119440405|adults_2550_female_urban.json
-320-74-6150|6011193149190586|Jeffrey|Wood|M|67165 Zimmerman Mews Apt. 849|Kenai|AK|99611|60.6145|-151.2546|15122|Solicitor|1988-11-15|531608037091|adults_2550_male_urban.json
-447-94-9708|4314737996507527356|Rebecca|Peterson|F|083 John Lodge Suite 837|Spring Valley|NY|10977|41.1158|-74.0474|59048|Recycling officer|1960-10-26|869508288813|adults_50up_female_urban.json
-096-38-3631|6011495788568554|Michael|Nelson|M|13518 James Streets Suite 498|West Sacramento|CA|95605|38.5927|-121.5325|48916|Therapist, speech and language|1982-08-02|915259790398|adults_2550_male_urban.json
-304-30-5913|4082400842710944|Julie|Alexander|F|47116 Jones Roads|Kingwood|WV|26537|39.4819|-79.7063|5721|Astronomer|2010-08-09|163860419795|young_adults_female_urban.json
-312-11-4067|2706999386774968|Eric|Oliver|M|34123 Andrea Estate|Dobbs Ferry|NY|10522|41.0118|-73.8665|10875|Accountant, chartered|2000-02-24|495675808653|adults_2550_male_urban.json
-609-61-4772|564471349360|Brian|Walker|M|2102 Larson Views|Dewittville|NY|14728|42.2394|-79.4193|1031|Teacher, adult education|1982-06-16|317489104406|adults_2550_male_rural.json
-128-60-4983|3548877190659403|Anna|Hayden|F|490 Thomas Run|Bowling Green|KY|42104|36.9375|-86.4481|104282|Private music teacher|1964-12-10|308877180672|adults_50up_female_urban.json
-600-56-8057|2556551256746807|Jordan|Edwards|F|68087 Brown Path Suite 977|Port Saint Lucie|FL|34953|27.2625|-80.3793|181438|Arts development officer|1980-03-05|292932052116|adults_2550_female_urban.json
-135-37-7179|3510932480861310|Julia|Wilson|F|4846 Baird Gardens|Uniontown|PA|15401|39.8897|-79.7282|32288|Programmer, multimedia|1973-09-08|161281455424|adults_50up_female_urban.json
-196-77-8328|3514658404499723|Jeremy|Washington|M|867 Kane Square Apt. 963|Steubenville|OH|43952|40.398|-80.6617|30603|Paediatric nurse|1981-01-19|348079814698|adults_2550_male_urban.json
-485-91-6247|6011702895171879|Adrian|Thomas|M|74596 Melissa Walk|Deland|FL|32724|29.0422|-81.2863|61526|Social research officer, government|1939-05-03|688554816658|adults_50up_male_urban.json
-778-63-8865|676213431619|Philip|Padilla|M|2400 Flynn Hill|Providence|RI|02909|41.8206|-71.4443|203571|Mechanical engineer|1959-06-14|474056332778|adults_50up_male_urban.json
-251-68-6752|3522196937923745|Julia|Estrada|F|8217 Huerta Hills Suite 474|Chicago|IL|60638|41.7814|-87.7705|2680484|Engineer, civil (contracting)|1974-12-14|425199071794|adults_50up_female_urban.json
-110-31-6249|3594406409097438|Lisa|Gomez|F|421 Kyle Mill|Philippi|WV|26416|39.1613|-80.0492|7529|Analytical chemist|1986-06-10|401921209060|adults_2550_female_urban.json
-135-12-4836|372328588424742|Nicole|Morgan|F|1236 Davis Locks|Verona|WI|53593|42.9999|-89.5522|19225|Administrator, education|1940-12-01|589546360500|adults_50up_female_urban.json
-466-48-4296|3551370985931744|Matthew|Wilson|M|47113 Paul Land|Lamar|CO|81052|38.0841|-102.6192|9534|Sound technician, broadcasting/film/video|1937-03-15|646045230097|adults_50up_male_urban.json
-745-20-6798|4796405377351581|Steven|Newman|M|4317 Elizabeth Row|Lake Worth|FL|33460|26.6182|-80.056|215808|Therapist, speech and language|1992-04-03|25645650502|adults_2550_male_urban.json
-806-43-3991|4183933529042288|Danielle|Thompson|F|05395 Grant Center|Ridgefield|WA|98642|45.7846|-122.6934|15696|Computer games developer|1962-09-20|462747155483|adults_50up_female_urban.json
-117-96-1042|38589178390843|Judith|Maynard|F|6617 Jones Common|Latonia|KY|41015|39.0217|-84.4989|20864|IT technical support officer|2005-11-24|161526407509|young_adults_female_urban.json
-130-36-9591|180069847896112|Sarah|Curtis|F|7365 Ross Stream|Sacramento|CA|95842|38.6865|-121.3494|757530|Chief of Staff|1982-03-27|469493820213|adults_2550_female_urban.json
-682-33-6133|4111161528098856|Meagan|Jenkins|F|049 Bell Ports Apt. 273|Harwood Heights|IL|60706|41.9643|-87.8162|23134|Clinical cytogeneticist|1977-08-19|929216664078|adults_2550_female_urban.json
-377-15-4565|3568998094024455|Heather|White|F|612 Christopher Pines|Bethlehem|PA|18017|40.6622|-75.3903|123241|Engineer, structural|1987-12-05|461177243339|adults_2550_female_urban.json
-350-21-6063|4991022901476797641|Daniel|Hunt|M|1497 Williams Locks Apt. 034|Santa Ana|CA|92703|33.7489|-117.9072|348131|Engineer, mining|1965-06-08|153619596480|adults_50up_male_urban.json
-262-38-5376|5176226838851606|Jeffrey|Stevens|M|9696 Roberts Lodge|Garvin|OK|74736|33.9192|-94.986|1178|Advertising art director|1930-12-31|360632081634|adults_50up_male_rural.json
-821-80-7539|3516136968164536|Gary|Jackson|M|835 Luna Viaduct|Jamestown|NM|87347|35.4809|-108.1767|309|Data scientist|1968-11-05|112683916677|adults_50up_male_rural.json
-263-26-2843|3512779979955279|Andrea|Ramos|F|9058 Lance Mission Apt. 054|Hudsonville|MI|49426|42.8748|-85.8751|33244|Camera operator|1965-12-24|951956593813|adults_50up_female_urban.json
-630-77-8308|6598079359782074|Brian|Nolan|M|182 John Mill Suite 889|Columbus|WI|53925|43.3315|-89.0271|7781|Designer, interior/spatial|1964-01-27|409584822948|adults_50up_male_urban.json
-397-53-5544|4515186449251922|Sydney|Collins|F|91486 Li Skyway Apt. 685|Bakersfield|CA|93313|35.2974|-119.0509|520197|Adult nurse|1977-08-16|340859761513|adults_2550_female_urban.json
-220-44-7968|4221418880595|Bonnie|Bennett|F|92706 Rhodes Freeway|Pine Mountain|GA|31822|32.8735|-84.896|5429|Producer, radio|1990-02-18|311860132678|adults_2550_female_urban.json
-767-58-3834|213147359774686|Kelsey|Burch|F|240 Sawyer Plaza|Austin|TX|78745|30.2063|-97.7956|940359|Civil engineer, contracting|1949-08-07|930768379867|adults_50up_female_urban.json
-872-16-4671|2225782613750601|Jennifer|Brooks|F|53051 Moody Dam Apt. 472|Mcallen|TX|78504|26.2556|-98.2303|131628|Psychotherapist, child|1957-07-21|676236594141|adults_50up_female_urban.json
-082-03-4194|4898614341033|Jason|Bauer|M|17980 Jennifer Highway Suite 095|Loch Sheldrake|NY|12759|41.7789|-74.6614|1649|Financial adviser|1982-03-06|457717515381|adults_2550_male_rural.json
-681-86-1403|180018888806704|Madison|Zavala|F|051 Allen Shoals Apt. 952|Miami|FL|33133|25.7378|-80.2248|1737737|Armed forces operational officer|1975-05-16|598513567016|adults_50up_female_urban.json
-834-83-2869|4722170430305482|James|Ochoa|M|0345 Michelle Isle Suite 156|Saint Paul|MN|55108|44.9806|-93.1771|753116|Office manager|2005-07-09|484228819436|young_adults_male_urban.json
-348-24-8130|3558416169284518|Angela|Guerrero|F|9627 West Stream Suite 964|Pawleys Island|SC|29585|33.4508|-79.1341|13606|Barista|1981-02-26|734761706971|adults_2550_female_urban.json
-416-47-8407|3502970213556906|Larry|Shelton|M|7192 Sanders Run Suite 310|Brooklyn|NY|11232|40.6521|-74.0018|2504700|Electronics engineer|1976-09-09|569079060568|adults_50up_male_urban.json
-576-16-4289|4394731217271551888|Donna|Evans|F|258 David Flats|Gainesville|GA|30501|34.3073|-83.8256|120577|Corporate treasurer|1987-03-02|868600167952|adults_2550_female_urban.json
-027-47-9078|3578291146786695|Benjamin|Compton|M|7852 Katrina Curve|San Diego|CA|92108|32.7783|-117.1335|1241364|Police officer|1944-10-22|63858482694|adults_50up_male_urban.json
-531-20-4983|4535841438424981|Brandon|Davidson|M|99590 Christopher Row|Latonia|KY|41015|39.0217|-84.4989|20864|Technical author|1958-03-23|714101259587|adults_50up_male_urban.json
-786-74-6826|3578447364710276|Jason|Marshall|M|255 Hester Curve Suite 881|Randallstown|MD|21133|39.3746|-76.8002|29998|Investment banker, operational|1965-03-04|512139364441|adults_50up_male_urban.json
-274-58-4062|4046963259532783|John|Koch|M|16873 Brandy Causeway Apt. 479|San Pablo|CA|94806|37.9724|-122.3369|59861|Psychotherapist, dance movement|1967-03-02|589637799519|adults_50up_male_urban.json
-868-14-7061|4565060983584163|Jonathan|Duran|M|912 Phillip Underpass Suite 852|Philadelphia|PA|19134|39.9925|-75.1133|1526206|Engineer, civil (contracting)|1985-04-11|560933307161|adults_2550_male_urban.json
-513-06-0743|503857872983|Charles|Velazquez|M|69495 Erickson Hills Suite 055|Richmond|VA|23233|37.6455|-77.6266|536907|Clinical molecular geneticist|2001-08-28|459475163381|adults_2550_male_urban.json
-316-93-0437|3549930972896237|Andre|Vaughan|M|07562 Vaughn Loop|Mosinee|WI|54455|44.7997|-89.6845|17029|Retail banker|1976-11-10|673343378855|adults_50up_male_urban.json
-894-95-1021|3583857865278586|Heather|Ingram|F|733 Grant Fork Suite 437|Sweetwater|TN|37874|35.5957|-84.4304|14979|Investment analyst|1942-01-17|384312829345|adults_50up_female_urban.json
-815-93-4481|4986652404157473381|Devin|Hoffman|M|19933 Elizabeth Pines Apt. 301|Lone Oak|TX|75453|32.9916|-95.9434|3255|Patent attorney|1946-01-26|787397615467|adults_50up_male_urban.json
-103-88-2253|676126773453|Dustin|Brown|M|938 Robin Extensions|Lathrop|CA|95330|37.8209|-121.2827|17853|Pensions consultant|1974-01-27|922912214634|adults_50up_male_urban.json
-038-51-8117|4004991547887289|Julie|Lee|F|2742 Jill Turnpike|Swarthmore|PA|19081|39.8967|-75.3474|10337|Hotel manager|1944-12-24|741172976688|adults_50up_female_urban.json
-198-23-6644|6516122753046370|Nicole|Finley|F|904 Schwartz Circle Apt. 742|South Hamilton|MA|01982|42.6185|-70.8561|7764|Optician, dispensing|1954-10-07|552702477657|adults_50up_female_urban.json
-789-40-1924|4593327279568788|Rebecca|Petersen|F|918 Rice Lake|Brookline|MA|02446|42.3431|-71.123|49990|Careers adviser|2002-12-09|622414826633|young_adults_female_urban.json
-064-71-8282|4258713971877|Rhonda|Chavez|F|9087 Cummings Locks Suite 039|Marshall|MN|56258|44.4481|-95.7795|15617|Buyer, industrial|2001-10-26|464050986189|adults_2550_female_urban.json
-718-09-8867|502070462267|James|Vance|M|6182 Wilson Plain Suite 823|South San Francisco|CA|94080|37.6574|-122.4235|63975|Accountant, chartered certified|1988-09-21|24722602367|adults_2550_male_urban.json
-475-87-8921|6533752431069037|Daniel|Garcia|M|9030 Gonzales Plains|Savannah|GA|31419|31.9959|-81.2358|236823|Engineer, water|1970-02-24|952427834357|adults_50up_male_urban.json
-058-18-8256|4959953428364408925|Lori|Simmons|F|56856 Hernandez Lane Apt. 873|Chapel Hill|NC|27516|35.9162|-79.0999|91595|Equality and diversity officer|1979-05-28|941889490881|adults_2550_female_urban.json
-148-60-0945|180068826343518|Thomas|Boone|M|304 Nunez Rapids|Bolivar|MO|65613|37.6085|-93.4126|17396|Archaeologist|1995-01-28|81061582626|adults_2550_male_urban.json
-824-98-9627|3573540331739363|Suzanne|Arnold|F|7854 Ward Parks Suite 175|Philadelphia|PA|19152|40.0606|-75.0471|1526206|Engineer, electronics|1987-05-27|345189549205|adults_2550_female_urban.json
-047-73-3626|3504899642353692|Sandra|Porter|F|7772 Jackson Stravenue Suite 280|Opa Locka|FL|33055|25.9476|-80.2778|107314|Scientist, research (physical sciences)|1934-01-31|919268273279|adults_50up_female_urban.json
-838-86-0795|630423120389|Joy|Brown|F|700 Smith Pines Suite 840|Cardiff By The Sea|CA|92007|33.023|-117.2745|10429|Retail buyer|1947-07-12|767996662339|adults_50up_female_urban.json
-441-23-1754|2623398454615676|Krystal|Branch|F|1016 Bennett Mountains|Belle Plaine|MN|56011|44.6139|-93.7604|8925|Banker|2006-12-07|11324746755|young_adults_female_urban.json
-176-11-8190|6591803397401489|Justin|Johnson|M|39261 Martin Garden Suite 856|Falls Of Rough|KY|40119|37.5522|-86.4836|1797|Counselling psychologist|2003-11-30|797529515996|young_adults_male_rural.json
-513-96-5667|502063159995|Jennifer|Ayala|F|477 Michael Lane|Beaumont|TX|77706|30.0948|-94.1648|142692|Podiatrist|2000-09-01|748122047461|adults_2550_female_urban.json
-677-49-1405|3531142626551107|Terri|Wallace|F|21267 Garcia Corners Suite 819|Palestine|TX|75803|31.7571|-95.6545|39196|Therapist, sports|1939-12-08|359851424229|adults_50up_female_urban.json
-013-38-6780|6011839826224441|Johnny|Brown|M|6471 King Gateway Suite 993|Jeanerette|LA|70544|29.9032|-91.6544|11677|Programmer, systems|1997-02-08|146488330909|adults_2550_male_urban.json
-007-51-5444|3557569245937524|Vincent|Novak|M|793 Bennett Viaduct Suite 519|Chicago|IL|60617|41.7257|-87.556|2680484|Engineer, communications|1969-05-14|199911954718|adults_50up_male_urban.json
-787-71-0441|3537416724342666|Benjamin|Ewing|M|688 Stephens Turnpike Suite 891|Chatom|AL|36518|31.4876|-88.2699|2842|Clinical embryologist|1966-03-13|273885572142|adults_50up_male_urban.json
-681-46-2726|4965610143888999|Connie|Brooks|F|982 Cuevas Orchard Apt. 461|Irvington|VA|22480|37.6645|-76.416|714|Commercial art gallery manager|1974-05-17|157754796139|adults_50up_female_rural.json
-320-44-7461|4571775140102|Sarah|Wong|F|382 Mark Meadow|Spring|TX|77379|30.0377|-95.5326|316665|Psychologist, counselling|1986-11-07|877169140360|adults_2550_female_urban.json
-645-24-3054|4609379660334199|Ashley|Wiggins|F|5371 Lambert Overpass|Worcester|MA|01602|42.2703|-71.8417|181315|Secretary, company|1982-10-12|704228248578|adults_2550_female_urban.json
-612-50-6432|3555792499125131|Elizabeth|White|F|669 Bailey Manors|Walls|MS|38680|34.9641|-90.1208|6194|Electronics engineer|2000-08-30|697874934613|adults_2550_female_urban.json
-711-83-2839|213174225790506|John|Lee|M|876 Perry Ville Suite 721|Oceanside|CA|92057|33.2407|-117.3025|188742|Systems analyst|1990-04-14|872010906800|adults_2550_male_urban.json
-226-38-0536|4842797881914858072|Kimberly|Fritz|F|340 Baker Wall|Sturgis|MI|49091|41.8089|-85.4264|19872|Chartered loss adjuster|1967-11-23|951073563273|adults_50up_female_urban.json
-795-31-3439|3596292330958494|Joshua|Morris|M|9481 Sydney Turnpike Suite 042|Sharon|MA|02067|42.1094|-71.1759|17486|Consulting civil engineer|1969-12-29|159986145546|adults_50up_male_urban.json
-330-32-6435|30294667116845|Melissa|Wiley|F|5901 Reid Square Suite 186|New Castle|DE|19720|39.5929|-75.6515|59250|Engineering geologist|1983-03-15|472309515869|adults_2550_female_urban.json
-507-35-5290|4892975001701277068|Christina|Barker|F|424 Diamond Glen|Brooklyn|NY|11214|40.6016|-73.9968|2504700|Charity fundraiser|1962-03-17|731741497149|adults_50up_female_urban.json
-170-07-6494|4361103712938700|Adam|Cooper|M|2713 Davis Valley|Atlanta|GA|30329|33.8236|-84.3214|900273|Civil engineer, consulting|2003-01-29|344040630909|young_adults_male_urban.json
-307-18-6271|4189092753269739|Angelica|Garcia|F|656 Moody Gateway|Brighton|MA|02135|42.3478|-71.1566|42780|Health and safety inspector|1945-07-03|92962937500|adults_50up_female_urban.json
-567-77-9831|3504389836403768|Ashley|Porter|F|055 Paul Villages|Orlando|FL|32803|28.5559|-81.3535|878243|Teacher, adult education|1960-06-11|401239553647|adults_50up_female_urban.json
-700-23-7718|5191043006848665|Mia|Miller|F|1418 Terri Drives|Pleasant Grove|UT|84062|40.372|-111.7333|43269|Software engineer|1962-08-03|430900111440|adults_50up_female_urban.json
-650-98-1084|4303161799042102026|Kathleen|Reed|F|52410 Roman Groves Apt. 491|Philadelphia|PA|19123|39.966|-75.151|1526206|Research scientist (maths)|1963-12-14|560300808050|adults_50up_female_urban.json
-057-64-9288|4241913800030756|Janet|Hernandez|F|635 Robert Stravenue|Buffalo|NY|14225|42.9255|-78.7481|564824|IT consultant|1985-04-02|907403143513|adults_2550_female_urban.json
-586-48-1957|213123806174457|Angelica|Bryant|F|49493 Richardson Park Apt. 832|Boyertown|PA|19512|40.3339|-75.6604|16954|Accounting technician|1960-08-25|450681215698|adults_50up_female_urban.json
-239-70-5676|4506413836702411|Amanda|Hall|F|571 William Route Suite 199|Hayward|CA|94541|37.674|-122.0894|177085|Biomedical engineer|2002-10-24|727717710246|young_adults_female_urban.json
-243-38-4277|375574313291214|Christopher|Owens|M|85374 Baker Crest Apt. 249|Fredericktown|MO|63645|37.4906|-90.3362|11420|Architect|1992-06-12|915751541289|adults_2550_male_urban.json
-152-12-4067|378044206788319|Joel|Lara|M|00323 Watson Roads|Levittown|PA|19056|40.1519|-74.8826|64038|Chartered accountant|1977-02-25|646746156066|adults_2550_male_urban.json
-833-10-0358|2237215107029667|Kathleen|Reyes|F|53244 Stephenson Bypass Apt. 476|Flint|TX|75762|32.2079|-95.3948|12466|Statistician|2003-10-21|66481931623|young_adults_female_urban.json
-287-50-2249|6011838065787597|Jonathan|Price|M|59304 Lindsey Mountains|San Juan|TX|78589|26.2044|-98.1537|38004|Senior tax professional/tax inspector|1977-12-26|843348752593|adults_2550_male_urban.json
-239-21-1641|4480396522393|Evan|Rojas|M|059 Anna Field Suite 842|Lexington|NC|27295|35.8684|-80.315|76998|Recycling officer|1973-11-14|98947300855|adults_50up_male_urban.json
-239-78-3585|676170593252|Mitchell|Sellers|M|02921 Yu Landing Suite 915|Norristown|PA|19401|40.1245|-75.3304|86013|Immigration officer|1976-11-29|147414458291|adults_50up_male_urban.json
-750-56-7983|4289539264422099|Jenna|Gamble|F|95939 Sharon Divide|Chicago|IL|60641|41.9453|-87.7474|2680484|Learning disability nurse|1997-05-11|84805603866|adults_2550_female_urban.json
-356-41-2751|4570433154100676|Morgan|Costa|F|6586 Maria Turnpike Apt. 271|Berkeley|CA|94702|37.8656|-122.2851|118592|Analytical chemist|1988-02-05|22741459331|adults_2550_female_urban.json
-268-14-1216|346218159970624|Lisa|Hamilton|F|53368 Guerrero Hills|Roselle|IL|60172|41.9798|-88.0857|24537|Field seismologist|1976-11-04|51951563323|adults_50up_female_urban.json
-586-71-8044|4506149731032419|John|Wilson|M|7418 Lopez Light Suite 270|New Port Richey|FL|34652|28.2326|-82.7327|115083|General practice doctor|1965-05-14|512989778945|adults_50up_male_urban.json
-232-35-9245|503811586935|Kristen|Randall|F|793 Evans Locks Apt. 898|Los Angeles|CA|90034|34.029|-118.4005|2383912|Teacher, music|1983-12-17|161577842715|adults_2550_female_urban.json
-776-58-2833|4320616329451163|Kristie|Arnold|F|709 Rodriguez Drive Apt. 999|Partridge|KY|40862|37.0129|-82.8795|647|Chiropodist|1987-02-03|119936653222|adults_2550_female_rural.json
-799-13-4688|180064679970242|Jennifer|Montgomery|F|65307 Prince Brooks Suite 444|Mesquite|NM|88048|32.146|-106.6676|3862|Regulatory affairs officer|1947-02-22|768190268997|adults_50up_female_urban.json
-101-30-2202|4546913736785082143|Michael|Powell|M|33030 Williams Lake|Grants Pass|OR|97527|42.3989|-123.3538|67918|Engineer, civil (contracting)|1979-04-21|404903650217|adults_2550_male_urban.json
-518-51-2030|4357972798552411|Dustin|Hughes|M|333 Joseph Lodge|New York City|NY|10025|40.7975|-73.9683|1577385|Scientific laboratory technician|1971-10-18|949273896633|adults_50up_male_urban.json
-786-88-0146|30229034944669|Sarah|Stevens|F|4896 Adrian Shore|Westville|IN|46391|41.5365|-86.9013|9726|Minerals surveyor|1963-07-20|711081043785|adults_50up_female_urban.json
-624-37-4891|4715454443283095|Jennifer|Flores|F|074 Meadows Lodge|Caldwell|ID|83605|43.6627|-116.7|61381|Network engineer|1979-03-15|41818945944|adults_2550_female_urban.json
-726-74-3112|348758428241727|Patrick|Hardy|M|513 Walker Well|Carmichael|CA|95608|38.6284|-121.3287|59418|Information systems manager|1955-11-02|865094342411|adults_50up_male_urban.json
-381-34-9594|4170999173816846021|Brenda|Gonzalez|F|725 Kimberly Oval Suite 250|Mabelvale|AR|72103|34.6478|-92.3849|13078|Accountant, chartered management|1981-04-10|302589264556|adults_2550_female_urban.json
-780-22-9442|4129666676008358|Travis|Mcclain|M|03354 Curtis Parkway|Woodland|WA|98674|45.9219|-122.7126|12029|Theatre stage manager|1989-02-15|181703380754|adults_2550_male_urban.json
-844-06-4886|4898562575326033234|Nicholas|Lawrence|M|50648 Brittney Causeway|Tooele|UT|84074|40.5454|-112.3002|44310|Clinical cytogeneticist|1965-03-22|921930052878|adults_50up_male_urban.json
-050-89-1898|6561847230461842|Lisa|Haynes|F|89141 Tyler Rest Apt. 483|Lawrence|KS|66044|39.0289|-95.2086|94117|Materials engineer|1986-09-02|449697836618|adults_2550_female_urban.json
-165-06-8981|30375300119724|Travis|Chan|M|143 Hinton Hill|Richmond|VA|23222|37.5748|-77.4267|536907|Geneticist, molecular|1932-01-18|53533663636|adults_50up_male_urban.json
-833-23-0647|4561100225579415521|Ashley|Ross|F|6762 David Stream Apt. 216|Athens|OH|45701|39.3178|-82.102|34122|Therapeutic radiographer|1986-05-25|882541368367|adults_2550_female_urban.json
-695-57-2970|3559027716701455|Adam|Oneill|M|588 Ryan Stream|Anchorage|AK|99508|61.206|-149.8101|242037|Fish farm manager|1970-05-11|380026994241|adults_50up_male_urban.json
-693-83-6306|4028772175354087|Daniel|Schneider|M|17797 Melissa Mission Suite 170|Staten Island|NY|10301|40.6316|-74.0927|468730|Civil engineer, contracting|2006-08-01|452704326218|young_adults_male_urban.json
-571-71-0003|2720948837550370|Evelyn|Saunders|F|571 Katherine Forges Apt. 554|Greenville|MS|38701|33.3787|-91.0468|38797|Sports development officer|2002-03-21|410263801993|young_adults_female_urban.json
-109-06-2690|30261493316378|Samantha|Lee|F|60917 Barrett Parkways Apt. 708|Fall River|MA|02723|41.6926|-71.1332|88252|Art therapist|1989-11-21|920981907761|adults_2550_female_urban.json
-495-66-2904|3521699586693460|Victor|Waller|M|26984 Joseph Plaza Apt. 339|Chicago|IL|60646|41.993|-87.7596|2680484|Horticultural therapist|1983-11-28|380906095118|adults_2550_male_urban.json
-136-91-2914|180015879968469|Rhonda|Mills|F|2003 Christensen Estates|Delphos|OH|45833|40.8336|-84.3247|10667|Historic buildings inspector/conservation officer|1994-11-16|277813046063|adults_2550_female_urban.json
-860-08-4836|4571983863842|Michael|Williams|M|6580 Julia Flats Suite 359|Honokaa|HI|96727|20.0827|-155.488|4878|Sports coach|2006-12-24|664596582306|young_adults_male_urban.json
-795-93-3171|4212281606484229407|Erin|Mckinney|F|25909 Henry Ports|Beachwood|NJ|08722|39.9302|-74.1961|11045|Statistician|1968-09-07|78847377226|adults_50up_female_urban.json
-725-41-8609|4818268861532|Stephen|Alvarado|M|4398 Barajas View Apt. 157|Glendale|CA|91208|34.1921|-118.235|172817|Financial adviser|1943-09-04|708259419260|adults_50up_male_urban.json
-637-32-0654|4616484085887705|Edward|Pearson|M|112 Courtney Fords Apt. 613|Fort Pierce|FL|34982|27.3908|-80.3246|89162|Soil scientist|1998-11-17|772358594412|adults_2550_male_urban.json
-794-56-1182|3507501102481933|Susan|Russell|F|665 Perry Crest Apt. 919|Van Nuys|CA|91406|34.2006|-118.4868|166616|Armed forces technical officer|1954-03-23|935018168609|adults_50up_female_urban.json
-367-65-1739|4914766072832684246|Michael|Sloan|M|88210 Ashley Lock Apt. 435|Angola|IN|46703|41.6563|-85.0198|18029|Engineer, mining|1988-06-21|993909782929|adults_2550_male_urban.json
-872-66-2334|4394312908781417|Danielle|Gonzalez|F|5231 Harvey Fields Suite 775|Springfield Gardens|NY|11413|40.6645|-73.7559|38912|Warehouse manager|1994-12-23|337839646089|adults_2550_female_urban.json
-599-20-9267|3556205336452575|Julie|Howard|F|8129 Meagan Walks Apt. 834|San Antonio|TX|78219|29.4492|-98.3446|1595797|Camera operator|1967-08-05|84728646799|adults_50up_female_urban.json
-870-65-0512|3593084887256395|Morgan|Carter|F|816 Shaw Shore Apt. 928|Anaheim|CA|92801|33.8428|-117.9546|354475|Counselling psychologist|1936-08-19|173715194068|adults_50up_female_urban.json
-580-73-2396|3550373145303854|Jasmine|Hardin|F|51844 Nicholas Lane|Dodgeville|WI|53533|42.9698|-90.1404|7276|Medical secretary|1978-02-04|719783599768|adults_2550_female_urban.json
-530-33-6166|4557790827237|Billy|Schneider|M|22591 Robert Isle|Richland Center|WI|53581|43.3661|-90.4302|10699|Clothing/textile technologist|1981-08-25|740802473168|adults_2550_male_urban.json
-491-27-9680|4030299228092023|Deanna|White|F|904 Jay Rest Suite 723|La Verne|CA|91750|34.1159|-117.7708|33249|Paediatric nurse|1971-04-16|157199405309|adults_50up_female_urban.json
-841-99-2980|3525799136621031|Kelly|Blankenship|F|91279 Natalie Place Apt. 172|Ansonia|CT|06401|41.3427|-73.0742|19237|Toxicologist|1961-10-28|908554315130|adults_50up_female_urban.json
-794-87-7070|180050863765993|Anne|Anderson|F|14986 Lopez Station Apt. 981|Uniontown|OH|44685|40.9637|-81.4211|27556|Scientist, product/process development|1978-01-15|412347758641|adults_2550_female_urban.json
-211-89-5176|6512694486959461|Paul|Gutierrez|M|58874 Lane Trail Suite 213|Shaw|MS|38773|33.5874|-90.8143|3375|Product manager|1957-04-09|772162574642|adults_50up_male_urban.json
-103-28-8329|6589026012796117|Dennis|Wood|M|669 Dawson Ranch|Baltimore|MD|21229|39.2856|-76.6899|635495|Barista|1935-07-03|854465343288|adults_50up_male_urban.json
-656-64-7193|568430988390|Christopher|Johnson|M|021 Chan Knoll|Salem|MA|01970|42.5151|-70.9003|41109|Nutritional therapist|1976-12-18|645986493050|adults_50up_male_urban.json
-531-02-1125|2704895543937690|Abigail|Thompson|F|184 Arroyo Unions|Bracey|VA|23919|36.5763|-78.1059|2666|Scientific laboratory technician|1985-10-25|283281909609|adults_2550_female_urban.json
-833-74-4099|3569735779071412|Janet|Kramer|F|356 Black Branch|Granby|CO|80446|40.0739|-105.9285|3715|General practice doctor|1968-04-20|314598870934|adults_50up_female_urban.json
-409-87-5604|2702755394237339|Nicolas|Salas|M|33952 David Common|Lindsay|CA|93247|36.2096|-119.0884|17423|Research officer, government|1958-03-01|6931334095|adults_50up_male_urban.json
-878-70-0693|30595794728462|Daniel|Ray|M|678 Wayne Lock|Gurnee|IL|60031|42.3669|-87.9452|37947|Ecologist|1983-01-01|765021156073|adults_2550_male_urban.json
-472-41-0138|676336915597|Shannon|Lopez|F|47955 Victor Fords Suite 556|Joshua|TX|76058|32.4663|-97.4011|17123|Health service manager|1941-08-19|199504361911|adults_50up_female_urban.json
-135-74-3745|2253866322702675|Chad|Barry|M|4489 Raymond Spurs Apt. 034|Riverview|FL|33579|27.8024|-82.2755|85490|Publishing copy|1952-06-11|695093090711|adults_50up_male_urban.json
-461-96-5484|4588450615939982450|Frederick|Dixon|M|69472 Danielle Junction Suite 996|Jacksonville|TX|75766|31.9618|-95.2703|26388|Building surveyor|1952-04-11|176433442284|adults_50up_male_urban.json
-234-41-5192|4496475987622021|Nicholas|Stanley|M|26111 Kelley Burg|Stockport|IA|52651|40.8584|-91.8141|646|Occupational psychologist|1979-09-10|839769111668|adults_2550_male_rural.json
-107-34-2545|2294334722820051|Scott|Nguyen|M|8487 Tara Square Apt. 997|Magnolia|TX|77354|30.2333|-95.5502|54225|Surveyor, rural practice|2005-10-31|577393831250|young_adults_male_urban.json
-655-69-5074|378317456424003|Joseph|Chang|M|4780 Arroyo Neck|Lemont Furnace|PA|15456|39.9311|-79.6477|2976|Hydrographic surveyor|1992-10-07|841852814217|adults_2550_male_urban.json
-818-38-9782|4853686632660|Daniel|Miller|M|944 Gutierrez Walk|Seneca|SC|29678|34.6828|-82.9362|33544|Broadcast presenter|2000-08-24|146812320931|adults_2550_male_urban.json
-114-82-7461|3549735020802149|Debra|Espinoza|F|12073 Fisher Turnpike|San Juan|TX|78589|26.2044|-98.1537|38004|Research scientist (physical sciences)|2007-11-07|412308113485|young_adults_female_urban.json
-714-05-5411|5504618723460134|James|Proctor|M|037 Adriana Fords|Purcellville|VA|20132|39.1436|-77.7342|15900|Public librarian|1968-10-11|748995579879|adults_50up_male_urban.json
-331-21-0692|3547435031365028|Robert|Richards|M|00979 Nathan Corners Apt. 271|Vista|CA|92081|33.1644|-117.2403|112033|Water engineer|1969-08-14|690457053414|adults_50up_male_urban.json
-062-46-2522|3527358573065240|Stephanie|Washington|F|487 Ashley Plains Suite 574|Austin|TX|78705|30.2896|-97.7396|940359|Tour manager|1975-01-16|948820441042|adults_50up_female_urban.json
-165-09-8703|4448570862095936|Frank|Brown|M|87829 Morris Row Suite 118|Mesa|AZ|85203|33.437|-111.8057|478404|Broadcast engineer|2007-11-13|915016055940|young_adults_male_urban.json
-183-05-3311|2531096789940535|Larry|Jones|M|717 Michael Summit|Woodside|NY|11377|40.745|-73.9069|89830|Pathologist|2001-05-31|407257502832|adults_2550_male_urban.json
-060-79-4356|213114138113867|Chelsey|Fox|F|288 Reese Trafficway|Homosassa|FL|34448|28.788|-82.568|27123|Technical author|1944-02-08|740271815861|adults_50up_female_urban.json
-720-86-6998|2223868528975581|William|Nguyen|M|6593 Nicholas Plaza Suite 577|Newberry|SC|29108|34.2847|-81.6157|20469|Occupational psychologist|1990-08-10|794569789978|adults_2550_male_urban.json
-292-77-0268|213140433504880|Justin|Howe|M|07522 Richardson Prairie|Bentonville|AR|72712|36.3577|-94.2224|40933|Fisheries officer|1943-03-06|280173576486|adults_50up_male_urban.json
-095-74-6551|3515727919409615|Richard|Weeks|M|6613 Cynthia Roads Suite 048|San Jose|CA|95122|37.3293|-121.8339|973849|Architectural technologist|1996-03-21|594076940942|adults_2550_male_urban.json
-154-42-8232|3520679981364629|Carlos|Miller|M|641 Shaw Trail|Zephyrhills|FL|33543|28.2059|-82.3063|94033|Conservator, furniture|1988-03-22|149301794538|adults_2550_male_urban.json
-573-26-7994|6011898331465915|Ashley|Gutierrez|F|3559 Kayla Extension Suite 979|Bronxville|NY|10708|40.9391|-73.8353|21225|Dancer|2003-05-12|49136416256|young_adults_female_urban.json
-205-88-6125|4103924051477056|Daniel|Medina|M|848 Dean Divide|Dallas|TX|75241|32.6722|-96.7774|1263321|Adult nurse|1963-12-11|641567640429|adults_50up_male_urban.json
-540-06-4186|4439407016451049|Sharon|Banks|F|8157 Jacob Parkway|Albia|IA|52531|41.0287|-92.7946|5976|Programmer, systems|1949-07-30|24534868377|adults_50up_female_urban.json
-254-68-4996|376205554384041|Shawn|Zamora|M|432 Prince Shoals|Collinston|LA|71229|32.6971|-91.8634|1662|Copywriter, advertising|1988-05-09|799240993760|adults_2550_male_rural.json
-534-87-3727|6011926495782328|Kevin|Sutton|M|48262 Lonnie Point|New York City|NY|10128|40.7816|-73.9511|1577385|Site engineer|2001-01-01|794348195155|adults_2550_male_urban.json
-189-41-2385|3556647423122092|Luis|Obrien|M|330 Miller Tunnel|Portland|OR|97209|45.527|-122.6854|841711|Publishing rights manager|1962-01-11|550331711552|adults_50up_male_urban.json
-481-92-6127|4772233060463333|Austin|Ho|M|757 Ronald Trail Apt. 965|West Palm Beach|FL|33415|26.656|-80.126|459921|Nurse, mental health|2005-07-29|630254100367|young_adults_male_urban.json
-550-68-0631|213177038860861|Jose|Mccoy|M|47644 Jackson Hill|Eden Prairie|MN|55344|44.8574|-93.4376|60797|Video editor|2006-03-15|59781790776|young_adults_male_urban.json
-530-19-7596|4181298266570277|Leslie|Marquez|F|1452 Christopher Squares|Griffin|GA|30223|33.2549|-84.2728|61966|Production assistant, television|1996-06-23|397860311539|adults_2550_female_urban.json
-537-91-6293|3568602592222062|Eric|Cross|M|2123 Cindy Glen Apt. 777|Birmingham|AL|35214|33.5554|-86.887|493806|Speech and language therapist|1969-11-26|7762958252|adults_50up_male_urban.json
-506-31-3554|3576719903849837|Amber|Hernandez|F|20994 Knapp Causeway Apt. 622|Sweet Home|OR|97386|44.3981|-122.7286|13567|Higher education careers adviser|1967-09-07|728474083546|adults_50up_female_urban.json
-717-77-9377|213179501455617|Peter|Bridges|M|7214 Rose Pine|Cedar Springs|MI|49319|43.2215|-85.5452|16181|Engineer, manufacturing systems|1957-07-12|230621831621|adults_50up_male_urban.json
-060-14-9362|3579469548995291|Justin|Stone|M|2934 Aaron Burg Suite 139|Tuolumne|CA|95379|37.9678|-120.2357|3898|Patent examiner|2004-10-28|49022933417|young_adults_male_urban.json
-359-72-3479|676334414486|Krista|Wang|F|556 Marilyn Fields|Mishawaka|IN|46545|41.6835|-86.1682|55841|Lawyer|1990-05-11|372948439863|adults_2550_female_urban.json
-491-61-0583|4727857608495880|Alicia|Ray|F|1240 Terrell Road Apt. 996|Prosper|TX|75078|33.2362|-96.7954|10592|Embryologist, clinical|1966-11-18|127110381193|adults_50up_female_urban.json
-770-40-5153|3546173574384210|Jacqueline|Johnson|F|78078 James Orchard|Bronx|NY|10473|40.8194|-73.8606|1382480|Scientist, research (physical sciences)|1935-08-14|851736505116|adults_50up_female_urban.json
-147-99-1610|213130768104091|Shelby|Cook|F|84094 Manuel Fields|Hoxie|AR|72433|36.0326|-90.9715|3067|Historic buildings inspector/conservation officer|1998-02-20|585303752969|adults_2550_female_urban.json
-792-57-1928|4241098813858542496|Danielle|Jones|F|702 Thomas Spring Apt. 160|San Jose|CA|95122|37.3293|-121.8339|973849|Chartered legal executive (England and Wales)|1999-11-10|431328386041|adults_2550_female_urban.json
-722-77-9712|4954538179217176|Emily|Newman|F|3329 Durham Lock Apt. 557|Crown Point|IN|46307|41.4236|-87.3556|60619|Ranger/warden|1977-02-02|68849460206|adults_2550_female_urban.json
-116-45-7843|30245992816152|Justin|Jones|M|769 Allen Gardens Apt. 761|New York City|NY|10029|40.7918|-73.9448|1577385|Librarian, public|1953-03-04|894247573582|adults_50up_male_urban.json
-606-56-7133|3583219719975810|Samantha|Thompson|F|91965 Newman Circle Apt. 329|Bloomington|IN|47401|39.1401|-86.5083|126925|Academic librarian|1998-08-13|162165414008|adults_2550_female_urban.json
-153-58-8705|4997335494651909867|Sarah|Phelps|F|8008 Rodriguez Haven|Decatur|IL|62521|39.8395|-88.9465|87793|Airline pilot|1951-06-27|473456755696|adults_50up_female_urban.json
-605-51-5213|3566683272386569|Brittany|Bright|F|01027 Proctor Dale|Madisonville|TX|77864|30.9533|-95.9091|7647|Chartered accountant|2006-11-22|704963993110|young_adults_female_urban.json
-881-59-9903|6011786876532696|Adrienne|Jimenez|F|846 Johnson Camp|Louisville|KY|40215|38.1913|-85.7847|736284|Tax inspector|1977-02-24|775169734100|adults_2550_female_urban.json
-116-75-7890|3528478189137180|Robert|Edwards|M|8077 Berry Isle|Romeo|MI|48065|42.84|-83.0388|10547|Pharmacist, community|1986-07-16|880372777813|adults_2550_male_urban.json
-297-22-0579|3594079290490473|Bradley|Wagner|M|2944 Smith Creek Apt. 927|Branchland|WV|25506|38.2694|-82.2684|5037|Merchant navy officer|1939-01-09|192448210387|adults_50up_male_urban.json
-802-90-3870|30280512927668|David|Alexander|M|95041 Gary Locks|Sweetwater|TN|37874|35.5957|-84.4304|14979|Publishing copy|1969-11-20|520985404788|adults_50up_male_urban.json
-771-69-3829|6574286047658016|Tabitha|Walsh|F|454 Lang Glens Suite 739|Carson|CA|90746|33.8584|-118.2554|83241|Engineer, broadcasting (operations)|1989-05-21|371600365664|adults_2550_female_urban.json
-707-24-5133|213101061817531|Molly|King|F|91093 Jean Crest|Lubbock|TX|79413|33.5466|-101.8871|254282|Chartered legal executive (England and Wales)|1965-01-22|665103348898|adults_50up_female_urban.json
-385-85-9275|4244717465421409|James|Cook|M|4271 Krause Flats|Los Angeles|CA|90012|34.0614|-118.2385|2383912|Travel agency manager|1964-06-02|194959880423|adults_50up_male_urban.json
-504-14-2358|180039174101196|Monica|Waters|F|2006 Hernandez Isle|Pleasanton|CA|94566|37.6658|-121.8755|71726|Nurse, adult|1986-12-17|2468061102|adults_2550_female_urban.json
-725-99-8040|36618306719854|Gavin|Turner|M|158 Miller Mount|Orlando|FL|32825|28.5469|-81.2571|878243|Horticultural consultant|2002-07-14|221825580025|young_adults_male_urban.json
-568-06-6295|4461571732030931|Katherine|Brown|F|8700 Brown Turnpike Apt. 613|Gilbert|AZ|85233|33.3354|-111.8153|211167|Scientist, research (medical)|1936-01-03|956395061779|adults_50up_female_urban.json
-153-95-9493|4027079032024|Mark|Conway|M|9291 Danny Ranch|Syracuse|NY|13205|43.0123|-76.1452|229807|Warden/ranger|1956-04-04|69666828528|adults_50up_male_urban.json
-437-44-6587|349825309251148|Brenda|Perry|F|273 Dennis Turnpike Suite 207|Denison|IA|51442|42.0196|-95.3636|9838|Catering manager|1994-11-23|4322238535|adults_2550_female_urban.json
-092-91-9728|4723248763290927910|Mark|Patton|M|0833 Valerie Court Suite 883|New York City|NY|10023|40.7764|-73.9827|1577385|Psychologist, forensic|1979-02-07|690503315009|adults_2550_male_urban.json
-214-36-0870|4277220054365|David|Jensen|M|10822 Todd Crescent Apt. 379|Cleveland|OH|44143|41.5592|-81.4828|769341|TEFL teacher|1958-06-07|460961541101|adults_50up_male_urban.json
-766-87-5337|4531363631797|Kari|Zamora|F|97265 Stephen Fields|Milwaukee|WI|53217|43.1409|-87.9073|817312|Mechanical engineer|1936-10-05|300542724083|adults_50up_female_urban.json
-344-17-0526|3542177625349290|Susan|Lane|F|68739 Hood Harbors|Albany|GA|31705|31.5464|-84.0783|101511|Administrator, education|1988-11-17|471286837656|adults_2550_female_urban.json
-894-32-4061|379392906007806|Jeffery|Foster|M|7318 Heather Lodge|Old Greenwich|CT|06870|41.0354|-73.5673|7316|Engineering geologist|1982-01-17|391412017641|adults_2550_male_urban.json
-245-83-1487|675942799072|John|Taylor|M|57016 Schmidt Hill Suite 498|Scotts Valley|CA|95066|37.0597|-122.0152|14749|Teaching laboratory technician|1989-01-23|231045526966|adults_2550_male_urban.json
-702-11-5501|3585016579055289|Michele|Castro|F|53817 Karen Trace|Saint Helens|OR|97051|45.8608|-122.8282|15957|Equality and diversity officer|1971-10-20|387923438251|adults_50up_female_urban.json
-516-88-6930|4155778817884795134|Stephanie|Ellis|F|2411 Joshua Square|Nogales|AZ|85621|31.377|-110.9435|23054|Data scientist|1999-02-04|165340472930|adults_2550_female_urban.json
-534-81-0372|4827567043103856958|Matthew|Buchanan|M|887 Torres Curve Suite 243|Diberville|MS|39540|30.4383|-88.8989|8522|Radio broadcast assistant|1975-12-13|847346136203|adults_50up_male_urban.json
-152-46-4660|30292842222314|Andrew|Stewart|M|4523 Elizabeth Key|Pleasant Garden|NC|27313|35.9522|-79.7549|6962|Data scientist|2001-08-11|491227929210|adults_2550_male_urban.json
-167-69-4941|5167275208854741|Tracy|Webster|F|751 Mccullough Dam|Saint Petersburg|FL|33714|27.8176|-82.6776|341043|Structural engineer|1946-05-15|335509428125|adults_50up_female_urban.json
-412-80-3611|30515093983436|Alexander|Ryan|M|186 Tracy Rapids Apt. 562|Valdosta|GA|31698|30.8485|-83.2878|94325|Physiotherapist|2010-11-04|422494343629|young_adults_male_urban.json
-013-37-5652|377813767426621|Sara|Harper|F|47851 Davis Lodge|Gig Harbor|WA|98332|47.3607|-122.6001|51325|Government social research officer|1936-09-07|190758885169|adults_50up_female_urban.json
-474-91-9305|4264870494787301|Rick|Moore|M|714 White Spurs Apt. 014|Frostburg|MD|21532|39.6494|-78.9306|15620|Research officer, government|1963-11-29|657416577242|adults_50up_male_urban.json
-371-75-7873|3547158904290251|Joel|Steele|M|04565 Keith Pines Apt. 832|Buford|GA|30518|34.1124|-83.9965|85023|Chief Marketing Officer|1936-05-14|827205386114|adults_50up_male_urban.json
-557-42-5181|4451895202845763|Gina|Bartlett|F|28338 Robert Club|Fort Walton Beach|FL|32548|30.4206|-86.6286|51828|Commercial horticulturist|1961-09-08|145250832177|adults_50up_female_urban.json
-492-45-5105|3527985240132233|Eric|Clark|M|1107 Williams Coves|San Ramon|CA|94583|37.7562|-121.9522|73396|Amenity horticulturist|1961-08-03|724960651796|adults_50up_male_urban.json
-608-08-7686|2250140119393251|Allen|Thomas|M|552 William Cliff Apt. 908|Levittown|NY|11756|40.7254|-73.5166|42791|Engineer, water|1983-06-21|213527785060|adults_2550_male_urban.json
-176-97-8801|060413875927|Jessica|Rosario|F|6638 Rick Trace|Newaygo|MI|49337|43.4198|-85.7594|12088|Interior and spatial designer|1998-08-03|511632032337|adults_2550_female_urban.json
-533-18-8124|378015716479474|Courtney|Russell|F|17520 Powers Locks Suite 811|Dayton|OH|45429|39.6841|-84.1633|479994|Customer service manager|1980-10-02|439782366510|adults_2550_female_urban.json
-605-14-2765|2283539613674994|Don|Clarke|M|7967 Hernandez Motorway Apt. 147|Louisville|KY|40229|38.0891|-85.6548|736284|Research scientist (medical)|1996-08-25|688186139417|adults_2550_male_urban.json
-031-13-0866|2502695249911872|Rebecca|Harris|F|8485 Stephanie Bypass Suite 167|Tucson|AZ|85719|32.2474|-110.9491|865276|International aid/development worker|1988-07-30|415979927589|adults_2550_female_urban.json
-471-05-0539|4276246719788976|John|Dickerson|M|4796 Miranda Haven|La Moille|IL|61330|41.5376|-89.297|1483|IT sales professional|1942-01-21|30328585053|adults_50up_male_rural.json
-047-17-6004|345616556503339|Matthew|Watkins|M|1520 Johnson Shoals|Sterling|VA|20164|39.023|-77.3994|79651|Pharmacist, hospital|1933-02-03|565080469383|adults_50up_male_urban.json
-274-03-7696|3556965917135788|Roberta|Contreras|F|456 Tyler Vista|Somerville|MA|02145|42.3907|-71.0929|73844|Call centre manager|1950-05-01|935617309923|adults_50up_female_urban.json
-220-37-4345|579639191959|Denise|Knight|F|3514 Reynolds Plains Suite 366|South Orange|NJ|07079|40.7465|-74.2575|16316|Food technologist|2003-03-26|565324915175|young_adults_female_urban.json
-688-98-8972|4829737489690832|Jackson|Hernandez|M|466 Dalton Circles|Mahwah|NJ|07430|41.0817|-74.1861|25890|Engineer, electronics|1981-06-03|454604966623|adults_2550_male_urban.json
-844-37-2632|4631230347786603246|Breanna|Green|F|820 Casey Centers Apt. 594|Rocky Mount|NC|27803|35.9238|-77.835|72025|Bonds trader|1997-01-30|985295591878|adults_2550_female_urban.json
-688-85-1480|6011319818984716|Cynthia|Martinez|F|9636 Drew Extensions Apt. 476|Lakeland|FL|33803|28.014|-81.9523|237282|Forest/woodland manager|1980-05-13|647951221385|adults_2550_female_urban.json
-503-69-6140|3558673425754094|Amanda|Stevenson|F|348 Parker Squares|Port Charlotte|FL|33948|26.9827|-82.1412|79008|Medical laboratory scientific officer|1968-11-26|892937260466|adults_50up_female_urban.json
-125-69-3873|36064413432752|Shawn|Wang|M|41776 Love Wells Apt. 248|San Francisco|CA|94114|37.7587|-122.433|805301|Brewing technologist|1990-04-25|461072712167|adults_2550_male_urban.json
-747-71-5354|30002720634591|Bradley|Moore|M|657 Russo Dale|Greenville|SC|29607|34.8285|-82.3516|201862|Gaffer|1999-06-26|752364363524|adults_2550_male_urban.json
-847-42-4617|4652669300893|Mark|Meadows|M|42069 Burke Drive Apt. 529|Spring Grove|PA|17362|39.8572|-76.8774|13397|Commercial/residential surveyor|1983-03-05|786039638224|adults_2550_male_urban.json
-446-99-7434|4133344762639346|Monica|Lopez|F|2044 Christine Gateway|Arvada|CO|80003|39.8286|-105.0655|122111|Merchant navy officer|1954-11-21|754122826432|adults_50up_female_urban.json
-470-11-0170|30256366941187|Amy|Cook|F|5990 Jon River|Staten Island|NY|10304|40.6102|-74.0878|468730|Museum/gallery curator|1937-01-08|736134617514|adults_50up_female_urban.json
-136-72-0674|3542875721586240|Bruce|Williams|M|4564 Austin Trace|Virginia Beach|VA|23452|36.8348|-76.0961|437994|Geneticist, molecular|2000-08-14|345817764459|adults_2550_male_urban.json
-169-41-8050|4032032074276178|Andrew|Kelly|M|7121 Davis Ways Suite 228|Mc Arthur|OH|45651|39.28|-82.4753|6047|Government social research officer|1975-10-29|981671672588|adults_50up_male_urban.json
-600-28-9561|676192613716|Stephen|Johnson|M|5915 Anthony Mount|Albuquerque|NM|87122|35.1787|-106.5102|641349|Quantity surveyor|1938-07-25|689144920939|adults_50up_male_urban.json
-609-85-0096|349759230450182|Tiffany|James|F|2361 Melissa Estates Suite 642|Edwardsville|IL|62025|38.805|-89.9637|33748|Community arts worker|1994-02-28|538153160157|adults_2550_female_urban.json
-754-40-9888|4158377674996164|Robert|Austin|M|610 Mcpherson Springs Apt. 278|Daly City|CA|94015|37.6787|-122.478|107941|Scientist, water quality|1979-09-17|318188228747|adults_2550_male_urban.json
-448-11-7826|4243864908108186611|John|Cortez|M|4918 Daniel Shore Suite 226|Bakersfield|CA|93314|35.3863|-119.17|520197|Armed forces technical officer|2011-12-06|455624263623|young_adults_male_urban.json
-305-41-9621|3579452321941682|Alicia|Foster|F|77697 Montgomery Ridges|Waxhaw|NC|28173|34.9251|-80.7278|45097|Media planner|1996-12-19|741700746879|adults_2550_female_urban.json
-692-51-4959|5520310303723681|Connor|Turner|M|76012 Joanne Mills Suite 707|Chula Vista|CA|91910|32.6371|-117.0676|239879|Textile designer|1984-06-27|220085418516|adults_2550_male_urban.json
-584-51-0835|341667998407674|Kayla|Hardy|F|08069 Tran Grove Suite 717|Saginaw|MI|48638|43.4343|-84.0091|135669|Writer|1951-01-12|712702425539|adults_50up_female_urban.json
-460-90-7148|503843757389|Daniel|Stout|M|724 Moyer Village Suite 729|Tulsa|OK|74119|36.1407|-95.9902|413574|Engineer, maintenance (IT)|1981-10-19|757127388601|adults_2550_male_urban.json
-089-86-7912|4329716743380054|Shirley|Kelly|F|80156 Christina Crest|Lancaster|PA|17602|40.0335|-76.2844|164596|Surveyor, planning and development|1957-06-29|533538428144|adults_50up_female_urban.json
-349-46-0765|180028910771198|Lisa|Garrison|F|081 Crystal Ways|Wilton|CT|06897|41.2018|-73.4383|18071|Engineer, land|1932-10-09|399049645339|adults_50up_female_urban.json
-746-38-7234|180012552137603|David|Lamb|M|8214 Espinoza Mall Suite 328|Mount Prospect|IL|60056|42.0624|-87.9377|55219|Pharmacist, community|1963-05-05|252489169043|adults_50up_male_urban.json
-822-55-6774|6585072081155623|Jeffrey|Long|M|290 Barnes Springs|Goode|VA|24556|37.3755|-79.4039|3053|Surgeon|1956-09-10|334464334871|adults_50up_male_urban.json
-761-41-5639|578926738993|Matthew|Terry|M|41085 Hardy Streets Apt. 884|South Berwick|ME|03908|43.2292|-70.7859|7233|Engineer, production|1974-07-20|558744405500|adults_50up_male_urban.json
-320-67-5583|4008943468105486|Heather|Williams|F|4907 Bird Valley|Marstons Mills|MA|02648|41.6703|-70.4163|7301|Television camera operator|1981-10-10|784113269443|adults_2550_female_urban.json
-682-69-9758|4449268315897|Corey|Osborne|M|26611 Roger Curve Suite 371|Needham|MA|02494|42.2997|-71.2321|28886|Merchant navy officer|1969-05-11|578432547912|adults_50up_male_urban.json
-603-72-8503|6597677622827724|Walter|Palmer|M|377 Julie Points|Madison|NJ|07940|40.7599|-74.4179|17278|Merchant navy officer|1984-09-14|661935059927|adults_2550_male_urban.json
-113-16-6056|3508215454470225|Richard|Fisher|M|3270 Amy Cliff Apt. 679|Odebolt|IA|51458|42.3095|-95.25|1467|Insurance claims handler|1967-11-26|496351176830|adults_50up_male_rural.json
-801-49-7787|3528777251996633|Stephanie|Morgan|F|741 Jasmine Ports|Kernersville|NC|27284|36.1165|-80.0831|51136|Insurance broker|1961-06-30|711079270988|adults_50up_female_urban.json
-660-72-1396|4983780182047|Rachel|Sanchez|F|89569 Travis Brooks Suite 626|Washington|UT|84780|37.1364|-113.505|18756|Aeronautical engineer|1993-03-18|583512746771|adults_2550_female_urban.json
-392-33-1492|5482422412462097|Tyrone|White|M|6152 Orozco Green|Columbus|OH|43224|40.0425|-82.9689|783285|Mining engineer|1986-10-19|910282144077|adults_2550_male_urban.json
-054-26-3926|3578861405786170|Allen|Schultz|M|8913 Kevin Lodge|Elmhurst|NY|11373|40.7351|-73.8776|100820|Product designer|1998-02-12|928073319573|adults_2550_male_urban.json
-513-27-2333|343868700794205|Antonio|Weeks|M|465 Brenda Pass Suite 028|Honolulu|HI|96819|21.3488|-157.8759|403114|Surveyor, quantity|1973-08-19|326717883990|adults_50up_male_urban.json
-405-90-2015|4639855474355375|Tyler|Murphy|M|097 Rachel Spring|Chillicothe|OH|45601|39.338|-82.9895|57842|Early years teacher|1970-01-19|611659877737|adults_50up_male_urban.json
-721-63-6436|213118071569563|Christopher|Tate|M|75370 Julia Trace|Chino Hills|CA|91709|33.9797|-117.7308|74796|Health visitor|1966-09-12|393888005209|adults_50up_male_urban.json
-093-79-4968|3537504793036143|Laura|Snyder|F|999 Cameron Crossroad|Crowley|TX|76036|32.5814|-97.3703|22352|Bookseller|1957-07-08|284015153138|adults_50up_female_urban.json
-877-30-8571|3530894870605663|Denise|Frazier|F|5803 Joshua Manor Suite 506|Chicago|IL|60614|41.9229|-87.6483|2680484|Engineer, broadcasting (operations)|1971-05-23|87336896474|adults_50up_female_urban.json
-828-04-3697|3513325411076099|Rebecca|Mcconnell|F|17350 Stone Freeway Apt. 997|South El Monte|CA|91733|34.0557|-118.0444|43896|Chief of Staff|1990-06-16|492312124212|adults_2550_female_urban.json
-128-11-0995|630451207041|Leslie|Reynolds|M|080 Horn Locks|Fort Smith|AR|72901|35.3653|-94.411|90141|Chief Operating Officer|1954-09-12|827285012637|adults_50up_male_urban.json
-239-77-0174|36769915078594|Corey|Garcia|M|392 Kelly Orchard|California|MO|65018|38.6224|-92.5456|7714|Web designer|1972-12-27|203773109823|adults_50up_male_urban.json
-141-06-0992|4968549822749543|Jacob|Smith|M|38806 Gonzalez Flats|Blair|NE|68008|41.5454|-96.1617|12285|Engineer, drilling|1979-04-09|76387126423|adults_2550_male_urban.json
-194-86-7795|3595995946521701|Kathleen|Mora|F|379 John Street|Springfield|MO|65803|37.2593|-93.2912|219752|Learning disability nurse|1995-08-15|815216022800|adults_2550_female_urban.json
-211-52-3019|580150812478|Cheyenne|Willis|F|03342 Nicole Stravenue Apt. 583|Albany|GA|31721|31.5105|-84.3087|101511|Editor, magazine features|1992-10-15|22316596654|adults_2550_female_urban.json
-864-34-1658|676326153472|Cynthia|Pacheco|F|961 Drew Curve|Brooklyn|NY|11221|40.6907|-73.9274|2504700|Energy manager|1934-12-28|584938817144|adults_50up_female_urban.json
-712-48-5210|3530993842530429|Sarah|Schmitt|F|17912 Potter Rue Suite 787|Rancho Palos Verdes|CA|90275|33.7515|-118.367|41804|Editorial assistant|2003-11-13|783066267688|young_adults_female_urban.json
-539-89-7919|3574969033373636|Eric|Oneal|M|4812 Kenneth Path|Ione|CA|95640|38.3324|-120.9418|11353|Management consultant|1960-09-20|640938732280|adults_50up_male_urban.json
-477-66-5512|6576657546027341|Matthew|Howard|M|8881 House Courts|Midvale|UT|84047|40.6152|-111.8851|28936|Commissioning editor|1961-05-26|395443431480|adults_50up_male_urban.json
-560-26-5469|4444392840449|Samantha|Logan|F|9078 Michelle Forks Apt. 373|Boise|ID|83714|43.7318|-116.2797|255947|Scientist, clinical (histocompatibility and immunogenetics)|1950-04-20|865809587905|adults_50up_female_urban.json
-776-60-7560|345366377805295|Shane|Torres|M|5536 Jennings Lodge|Hopkinsville|KY|42240|36.8621|-87.4851|42479|Soil scientist|1948-10-20|357769217573|adults_50up_male_urban.json
-024-73-0528|4599996636186379|Brian|Hudson|M|412 Emily Fall Apt. 970|Saint Clairsville|OH|43950|40.0778|-80.9788|16762|Embryologist, clinical|1972-12-21|73869137112|adults_50up_male_urban.json
-291-27-3819|4705802566212867162|Troy|Glenn|M|46729 Matthews Parkway|Greensboro|NC|27410|36.1032|-79.8794|305168|Proofreader|1982-02-16|220226342085|adults_2550_male_urban.json
-147-58-1049|6011859777901474|Gregory|Kirby|M|9263 Rachel Street Suite 762|Dresher|PA|19025|40.1431|-75.1624|5395|Teacher, adult education|1969-04-02|429907045757|adults_50up_male_urban.json
-045-31-2588|4137681511856724388|Andrew|Johnson|M|5636 Alex Crescent Apt. 577|Gastonia|NC|28054|35.2495|-81.133|102620|Psychologist, clinical|1981-10-09|90487389653|adults_2550_male_urban.json
-673-32-7172|4422091241862102|Michael|Hernandez|M|30837 Mary Valleys Apt. 647|Orem|UT|84058|40.2818|-111.7209|88528|Associate Professor|1934-08-29|6864239738|adults_50up_male_urban.json
-791-49-3306|4331060053134|Tina|Davis|F|206 Lisa Islands|Loveland|OH|45140|39.2445|-84.2588|53267|Surveyor, planning and development|2006-08-27|208850457458|young_adults_female_urban.json
-213-70-6473|6011331552065065|Daniel|Robinson|M|950 Nicole Loop Suite 971|Shelton|CT|06484|41.3047|-73.1294|39559|Software engineer|1976-04-03|935968824759|adults_50up_male_urban.json
-176-33-1553|3562525715099768|Kayla|Harmon|F|09143 Todd River|Luling|LA|70070|29.9251|-90.3693|12471|Cartographer|1957-05-14|150581222763|adults_50up_female_urban.json
-511-38-3310|4303975245086409|Daryl|Quinn|M|38033 Boyd Falls Suite 017|Greenville|SC|29607|34.8285|-82.3516|201862|Building control surveyor|1956-09-28|214549341145|adults_50up_male_urban.json
-650-19-3346|4298338167423364|Cassandra|Wright|F|734 Miller Lake Suite 627|Clarkston|MI|48346|42.7239|-83.4232|45954|Prison officer|1960-10-09|555866252092|adults_50up_female_urban.json
-753-56-2554|30066149828241|Jamie|Torres|F|8971 Taylor Mountains Apt. 230|Fort Wayne|IN|46835|41.1371|-85.0685|305409|Administrator, Civil Service|1970-09-25|553456594481|adults_50up_female_urban.json
-743-48-8052|6565674916016922|Cory|Graham|M|587 Horton Run Suite 633|Philadelphia|PA|19145|39.9227|-75.1812|1526206|Purchasing manager|1944-11-06|398629342571|adults_50up_male_urban.json
-724-87-0463|3549724399201166|James|Willis|M|362 King Hollow|Toccoa|GA|30577|34.5665|-83.3114|22230|Restaurant manager, fast food|1990-06-20|588271720953|adults_2550_male_urban.json
-392-76-5046|3511952436402703|Brent|Ayala|M|646 Gregory Ferry Apt. 372|Cassville|MO|65625|36.6784|-93.8467|8328|Retail buyer|1958-05-28|124332789091|adults_50up_male_urban.json
-581-28-3042|4234679121419|Jamie|Hill|F|93771 Bruce Terrace Apt. 901|Phoenix|AZ|85016|33.5021|-112.0305|1312922|Engineer, mining|1960-05-02|869826803572|adults_50up_female_urban.json
-385-78-8521|4759655553566905512|April|Harrell|F|209 Misty Harbors Apt. 579|Manlius|NY|13104|42.9904|-75.9703|15567|Public relations officer|2009-03-31|453183104890|young_adults_female_urban.json
-193-01-5279|676350573975|James|Salazar|M|6716 Lawson Station|Lewisville|TX|75057|33.0532|-96.9999|109212|Customer service manager|1940-06-19|574966665129|adults_50up_male_urban.json
-804-92-8268|503871487271|Tina|Olson|F|32116 Ethan Islands|Maryville|IL|62062|38.7138|-89.9658|7658|Music therapist|1935-06-17|308233949370|adults_50up_female_urban.json
-737-33-7804|4287153991566863|Robert|Walker|M|1115 Julie Crescent|Sherman|NY|14781|42.1631|-79.5857|2225|Teacher, primary school|2001-07-01|139018371982|adults_2550_male_rural.json
-390-74-0028|4983665528993160877|Ethan|Cabrera|M|77294 Julie Vista Apt. 954|Owens Cross Roads|AL|35763|34.6215|-86.4644|14216|Retail buyer|1975-08-30|760167701011|adults_50up_male_urban.json
-281-91-9404|30374605233025|Scott|Luna|M|208 Rogers Springs Suite 566|Chaska|MN|55318|44.8061|-93.6083|25493|Building surveyor|1992-03-14|801130991631|adults_2550_male_urban.json
-290-90-3197|3512590472927743|Steven|Clark|M|059 Erika Walks|Franklin|TN|37069|35.9796|-86.9106|90669|Data scientist|2005-08-18|472372101972|young_adults_male_urban.json
-862-22-0923|2287201859626305|Barbara|Sanders|F|926 Kimberly Way Suite 475|Sheboygan|WI|53081|43.741|-87.7247|63491|Administrator, arts|1967-02-12|125069449315|adults_50up_female_urban.json
-125-63-8352|4999741926769|Elizabeth|Martinez|F|82606 Brown Villages Apt. 312|Waltham|MA|02453|42.3654|-71.2316|60632|Tour manager|1953-10-23|200554425137|adults_50up_female_urban.json
-569-58-5150|5229321840118453|Tracy|Jackson|F|40848 Taylor Overpass|Union City|TN|38261|36.4263|-89.0667|16919|Intelligence analyst|1944-03-07|667232262429|adults_50up_female_urban.json
-523-27-1623|4303243298395429|Monica|Henderson|F|6267 Shirley Springs Suite 283|Oxnard|CA|93030|34.2141|-119.175|211523|Building services engineer|1946-04-24|805862859182|adults_50up_female_urban.json
-649-90-3157|3598926256609312|Debra|Schmidt|F|51554 Misty Fork Suite 016|Atlanta|GA|30306|33.786|-84.3514|900273|Environmental education officer|1988-03-01|859444442469|adults_2550_female_urban.json
-180-68-5023|3518594849102562|Christopher|Shaffer|M|9240 Diane Divide Suite 940|Brooklyn|NY|11237|40.7006|-73.918|2504700|Metallurgist|2010-03-14|857737191645|young_adults_male_urban.json
-695-78-6853|3527578446834148|Jennifer|Edwards|F|113 Frederick Centers|Jackson|OH|45640|39.0428|-82.6472|15960|Chartered accountant|1983-06-22|316725531904|adults_2550_female_urban.json
-505-02-6947|4778816093068535|Zachary|Guerrero|M|728 Gregory Lakes|Redding|CA|96001|40.5605|-122.4116|111719|Contracting civil engineer|1975-11-08|388753314711|adults_50up_male_urban.json
-433-64-6212|4153814474430965|Claudia|Torres|F|9705 Christina Isle|Lafayette|CA|94549|37.8961|-122.1119|26864|Hydrogeologist|1983-09-24|117484074773|adults_2550_female_urban.json
-359-93-3051|6501673188261700|Christopher|Douglas|M|6545 Mcclain Plain|Truman|MN|56088|43.82|-94.4319|1946|Geophysical data processor|1967-03-05|723438158429|adults_50up_male_rural.json
-166-18-5796|3505313402665021|Melvin|Vaughan|M|67872 Potter Tunnel Suite 862|Little Rock|AR|72205|34.751|-92.3455|214454|Clinical molecular geneticist|1979-12-13|120077315263|adults_2550_male_urban.json
-130-20-5639|213130569067448|Katelyn|Hodges|F|282 Juan Crescent|Austin|TX|78723|30.3085|-97.6849|940359|General practice doctor|1979-09-19|773069447547|adults_2550_female_urban.json
-683-55-3251|30189239231264|Andrew|Mooney|M|0931 Omar Pine|Monroe|UT|84754|38.6578|-112.1261|3652|Information officer|1946-06-01|698791861372|adults_50up_male_urban.json
-228-44-6981|30086041454565|Danielle|Jacobson|F|00534 Ramirez Rest|Winder|GA|30680|33.9985|-83.7115|37837|Chiropractor|2006-11-16|203714196644|young_adults_female_urban.json
-504-47-5477|4108255598953439611|Stacy|Anderson|F|93371 Shelly River|Lafayette|IN|47905|40.4001|-86.8602|98078|Lobbyist|1984-08-01|795863781117|adults_2550_female_urban.json
-780-26-8742|3502368485571614|Karen|Mills|F|94240 Laura Square|Lake Worth|FL|33467|26.6104|-80.1683|215808|Energy manager|1957-02-19|896534545111|adults_50up_female_urban.json
-507-88-8724|213127868669437|Clinton|Moore|M|087 Turner Forges|Uhrichsville|OH|44683|40.3905|-81.3374|8550|Housing manager/officer|1973-07-10|295099706923|adults_50up_male_urban.json
-122-22-3669|676134024246|Shane|Williams|M|81059 Nguyen Squares|Lemon Grove|CA|91945|32.7332|-117.0326|25460|Stage manager|2006-10-14|791408017807|young_adults_male_urban.json
-419-79-4832|340534240891645|Sergio|Walters|M|3543 Moore Fort|Havre|MT|59501|48.5561|-109.688|12638|Politician's assistant|1995-07-18|160497086732|adults_2550_male_urban.json
-096-64-2974|30223972404224|Robert|Mcdaniel|M|21637 Garcia Pine|Charleston|SC|29414|32.8215|-80.0568|195110|Copywriter, advertising|2007-04-18|827755151135|young_adults_male_urban.json
-618-13-6192|6011100231429004|Tyler|Rodriguez|M|132 Malone Mills Apt. 457|Hickory|KY|42051|36.8478|-88.6788|2840|Designer, fashion/clothing|1962-05-26|61176693233|adults_50up_male_urban.json
-709-35-8907|5101841862030362|James|Gomez|M|61721 Cristian Haven Suite 195|New York City|NY|10032|40.8382|-73.942|1577385|Commissioning editor|1987-06-29|983911742501|adults_2550_male_urban.json
-620-20-2918|6592624945147542|Rita|Dawson|F|22526 Griffith Turnpike|Carlisle|PA|17013|40.2417|-77.1983|55373|Purchasing manager|1987-06-22|76513338142|adults_2550_female_urban.json
-592-55-4563|4522655767695234|Janet|Dunn|F|836 Bianca Manor Apt. 135|West Covina|CA|91790|34.0673|-117.9366|108175|Accountant, chartered|1967-11-07|20833147382|adults_50up_female_urban.json
-572-61-2189|5255247286333024|Bruce|Dominguez|M|0650 Elizabeth Cliffs|Green Bay|WI|54311|44.4914|-87.9267|179116|Publishing rights manager|1965-04-30|656431794367|adults_50up_male_urban.json
-031-19-5985|4310962272847656|Jill|Newman|F|1200 Wesley Branch|Donaldsonville|LA|70346|30.1018|-90.997|10925|Occupational hygienist|1974-05-19|467432801736|adults_50up_female_urban.json
-897-59-9080|3598436241862364|Manuel|Robinson|M|891 Woods Shoal|Los Angeles|CA|90066|34.003|-118.4298|2383912|Ophthalmologist|1987-02-18|420164855200|adults_2550_male_urban.json
-056-48-6951|4111595034282|Ashley|Lewis|F|3830 Joseph Port|Fairlee|VT|05045|43.901|-72.1902|1758|Systems analyst|1961-08-10|618668025286|adults_50up_female_rural.json
-496-06-0788|344054683565214|Erin|Mosley|F|209 Woods Ways|Richmond|VA|23294|37.6329|-77.5451|536907|Applications developer|1963-11-20|177339712408|adults_50up_female_urban.json
-699-60-1291|4332288985725458|Loretta|Bentley|F|633 Susan Port|Ann Arbor|MI|48104|42.2694|-83.7282|158345|Research scientist (medical)|1978-02-26|885181618728|adults_2550_female_urban.json
-147-99-5072|213171752421497|Jack|Davis|M|747 Hines Mills|Quebeck|TN|38579|35.8303|-85.552|1063|Counselling psychologist|1969-07-04|137180523039|adults_50up_male_rural.json
-500-06-5956|4692758955168740909|Patrick|Sanchez|M|14629 Nash Fork|Roxboro|NC|27574|36.3942|-78.9863|25787|Network engineer|2006-05-08|510560624736|young_adults_male_urban.json
-096-45-7633|38112166365154|Grace|Munoz|F|714 Johnson Drives|Sun City|CA|92585|33.7467|-117.1721|54287|Psychotherapist, dance movement|1982-10-07|700704646267|adults_2550_female_urban.json
-328-73-0514|3505673030644213|Charles|Hill|M|7683 White Center|Waverly|VA|23891|37.0508|-77.2124|6607|Chief Executive Officer|1994-04-06|991686287359|adults_2550_male_urban.json
-351-97-4865|4567782659608939|Blake|Contreras|M|5027 Victor Island|Canton|GA|30115|34.1993|-84.4199|85446|Clothing/textile technologist|1967-07-31|449571171860|adults_50up_male_urban.json
-534-93-0061|30279103368290|James|Bailey|M|905 Smith Inlet|El Paso|TX|79924|31.9021|-106.4149|749635|Retail buyer|1976-12-09|957000539170|adults_50up_male_urban.json
-717-64-7472|6555868512765286|Kurt|Daniels|M|6491 Linda Cove Apt. 096|Wyoming|MI|49519|42.8977|-85.7186|27424|Civil Service administrator|1974-03-30|822470796467|adults_50up_male_urban.json
-639-70-1634|4890463378613710|Gregory|Leon|M|6053 Adams Shoals Suite 463|Houston|TX|77091|29.8534|-95.4435|2906700|Accountant, chartered management|1997-07-30|36140245674|adults_2550_male_urban.json
-027-20-6135|180052963863967|Sandra|Solis|F|62658 Samuel Courts Apt. 819|Delmont|NJ|08314|39.2023|-74.9705|2511|Nurse, children's|1981-07-12|841139412121|adults_2550_female_urban.json
-267-71-2606|341106092098196|James|Newton|M|5233 Lee Ville|Crossville|TN|38571|36.0527|-85.0138|50276|Financial trader|1987-05-06|857817980840|adults_2550_male_urban.json
-388-99-4268|4412091179112449|Stephanie|Davis|F|3617 Robert Oval Apt. 366|Port Byron|IL|61275|41.6013|-90.3263|4347|Interior and spatial designer|1994-09-29|999153496912|adults_2550_female_urban.json
-828-21-2946|4299015579980284137|Larry|Herrera|M|51305 Jeffrey Stream|Van Nuys|CA|91406|34.2006|-118.4868|166616|Computer games developer|1972-05-05|301797003309|adults_50up_male_urban.json
-205-12-5711|3577686342346197|Rebecca|Matthews|F|76769 Cabrera Road|Owens Cross Roads|AL|35763|34.6215|-86.4644|14216|Clinical cytogeneticist|1983-05-20|423515109958|adults_2550_female_urban.json
-205-73-5783|347208496498560|Amanda|White|F|2531 Diane Landing Apt. 510|Tawas City|MI|48763|44.2675|-83.5449|5012|Investment banker, operational|1962-08-10|11546128003|adults_50up_female_urban.json
-337-28-7625|3538164938318499|Theresa|Aguirre|F|665 Gonzalez Causeway|Redondo Beach|CA|90277|33.8307|-118.3832|75364|Research officer, political party|1991-05-22|49386329864|adults_2550_female_urban.json
-432-16-2034|30295963904099|Victoria|Buck|F|60880 Newman Cliff Suite 164|Kapaa|HI|96746|22.0868|-159.3448|18319|Haematologist|1957-05-03|825996040059|adults_50up_female_urban.json
-410-11-9117|379064771591038|Amber|Smith|F|6321 Jennifer Valleys|Conover|NC|28613|35.7313|-81.2165|22759|Merchandiser, retail|1998-10-07|995642772692|adults_2550_female_urban.json
-006-89-0861|4104145964229712525|Nicole|Barron|F|718 Becky Shore Suite 457|Stow|OH|44224|41.1748|-81.438|38742|Equities trader|1961-04-16|288157084137|adults_50up_female_urban.json
-304-92-1357|343117030376378|Brian|Clark|M|7281 Jeffery Lakes Suite 798|Mora|MN|55051|45.8958|-93.2942|9719|Engineer, electrical|1957-01-26|441436829150|adults_50up_male_urban.json
-071-36-6932|4912711307240789|Jodi|Baker|F|6326 Romero Center|Harrison|AR|72601|36.2417|-93.1062|30163|Prison officer|2002-05-24|404897686089|young_adults_female_urban.json
-051-84-6268|3534362948978617|Michael|Lucas|M|10094 Cameron Courts|Hillsboro|OH|45133|39.1679|-83.6064|23900|Health and safety adviser|1981-04-30|967340301412|adults_2550_male_urban.json
-717-92-6629|6513473235494016|Cody|Velez|M|432 Maldonado Expressway Apt. 572|Corpus Christi|TX|78410|27.8458|-97.596|306433|Administrator, Civil Service|1973-02-06|522551625808|adults_50up_male_urban.json
-343-03-2909|4209579073710094385|Kathy|Fischer|F|45775 Alvarado Glen|Hemet|CA|92543|33.7416|-116.973|117746|Medical sales representative|1970-07-24|14855221420|adults_50up_female_urban.json
-309-91-5468|180014802632573|Andre|Lane|M|3136 Tammy Wells Suite 824|Clymer|PA|15728|40.6688|-79.0119|3701|Magazine journalist|1972-12-31|364591161923|adults_50up_male_urban.json
-604-54-4527|4098591679541072720|Joseph|Roberts|M|7414 Shawn Forge|Sparta|GA|31087|33.2571|-83.0892|9656|Heritage manager|1954-04-21|652085430929|adults_50up_male_urban.json
-055-63-5011|630450042548|Rachel|Shaw|F|42369 Kelly Bypass|Livingston|TN|38570|36.389|-85.3205|9898|Public librarian|1954-03-14|390553980933|adults_50up_female_urban.json
-832-87-6329|6514494296592349|Chad|Spencer|M|1497 Nicholas Wells Suite 128|Granbury|TX|76048|32.425|-97.7742|47119|Private music teacher|1994-06-18|346578663878|adults_2550_male_urban.json
-702-92-5859|30567667080610|Nicole|Gilbert|F|98529 Brown Vista Suite 260|Pittsburg|CA|94565|38.0031|-121.9172|84641|Psychologist, counselling|1946-02-21|840986727306|adults_50up_female_urban.json
-472-07-1388|571591497508|Barbara|Richards|F|382 Taylor Spring|Brooklyn|NY|11230|40.6225|-73.965|2504700|Designer, fashion/clothing|1963-08-16|688487089537|adults_50up_female_urban.json
-737-01-7946|3511029181331708|Sandra|Wallace|F|46723 Underwood Springs|Germantown|MD|20876|39.188|-77.2358|82863|Print production planner|2002-07-30|725245230756|young_adults_female_urban.json
-127-56-2397|4223288377441971|Jacob|Hill|M|176 Hernandez Haven Suite 196|Kissimmee|FL|34741|28.3051|-81.4242|228365|Administrator, arts|1959-12-30|333205873837|adults_50up_male_urban.json
-661-84-7283|582774025883|Christine|Orr|F|122 Rios Port Suite 724|Novato|CA|94945|38.1163|-122.5714|58652|Immunologist|1990-02-27|433463032839|adults_2550_female_urban.json
-860-83-7926|6592988425995997|Ronald|Jones|M|231 Victor Springs|Green Castle|MO|63544|40.2703|-92.878|818|Publishing copy|1983-04-27|834613761882|adults_2550_male_rural.json
-791-94-3877|2227610941017591|Mark|Johnson|M|1762 James Overpass|Mount Airy|MD|21771|39.3881|-77.1723|29563|Primary school teacher|1966-11-17|316448246954|adults_50up_male_urban.json
-207-95-2656|6011190130205696|Joshua|Jones|M|873 Ashley Mountains|Norwood|PA|19074|39.887|-75.2972|5890|Restaurant manager, fast food|1942-09-03|392354307922|adults_50up_male_urban.json
-573-18-1101|36619128411738|Amber|Fernandez|F|44651 Tammy Club|O Fallon|MO|63368|38.7513|-90.7296|89535|Social researcher|1950-01-16|264464139737|adults_50up_female_urban.json
-626-65-5116|6011819740056434|Felicia|Hubbard|F|85037 Linda Port|West Palm Beach|FL|33411|26.6644|-80.1741|459921|Travel agency manager|1934-08-13|917847786168|adults_50up_female_urban.json
-827-05-5667|2399187240107839|Marie|Reynolds|F|00038 Fleming Street Apt. 870|Bellevue|MI|49021|42.4525|-85.0489|6182|Naval architect|1970-01-18|415605437488|adults_50up_female_urban.json
-129-56-6994|213117195535609|David|Davis|M|68900 Lisa Club|Boise|ID|83709|43.5741|-116.2941|255947|Barista|1978-08-30|481580577776|adults_2550_male_urban.json
-290-06-5147|344296711148378|Michael|Li|M|4584 Alison Grove|Orleans|MA|02653|41.7792|-69.9822|5911|Investment banker, operational|2003-02-22|595702393429|young_adults_male_urban.json
-107-07-5680|6541328348315209|Vanessa|Hale|F|07044 Evans Corner Apt. 496|Homestead|FL|33030|25.4766|-80.4839|155317|Research scientist (life sciences)|1973-02-16|944973758696|adults_50up_female_urban.json
-394-57-0728|4626804085098|Paul|Rogers|M|305 Glenn Tunnel Apt. 186|Chicago|IL|60609|41.8097|-87.6533|2680484|Holiday representative|2005-01-06|588144128828|young_adults_male_urban.json
-435-74-9312|180026732044133|Raymond|Phillips|M|94544 David Port Suite 427|Florence|SC|29506|34.2153|-79.6468|88459|Psychologist, counselling|1976-10-09|481110497017|adults_50up_male_urban.json
-478-05-5878|30360914985173|Christopher|Miranda|M|7232 Monica Shoal Apt. 310|Murfreesboro|TN|37128|35.8454|-86.4867|158701|Educational psychologist|1996-04-20|556990434553|adults_2550_male_urban.json
-594-41-0688|213104405809354|Brian|Hunter|M|133 Hudson Village|Baltimore|MD|21206|39.3365|-76.5411|635495|Pathologist|1995-12-24|704681267877|adults_2550_male_urban.json
-897-37-2345|589556574905|Caitlin|Williams|F|019 Lindsey Pass|Makawao|HI|96768|20.8469|-156.3327|17668|Rural practice surveyor|1945-07-06|639020125593|adults_50up_female_urban.json
-353-28-6207|3526113989868187|Robert|Lawson|M|4394 Mark Union Suite 375|Dallas|TX|75238|32.877|-96.708|1263321|Commercial art gallery manager|1995-04-02|264969731495|adults_2550_male_urban.json
-751-53-5930|2288815793763921|Tammy|Sanchez|F|929 Flynn Junctions Suite 116|Miami|FL|33143|25.7022|-80.2978|1737737|Pharmacist, community|1978-02-21|631997559540|adults_2550_female_urban.json
-648-99-3246|4021648712060212|Brandi|Camacho|F|5268 Jennifer Crest Suite 599|Fairfield|CA|94533|38.2671|-122.0356|105693|Warehouse manager|1932-10-24|50346377953|adults_50up_female_urban.json
-757-46-7355|6564722981209954|Michael|Chavez|M|2894 Jesse Park Suite 098|Spartanburg|SC|29303|34.9803|-81.9168|129573|Scientist, water quality|1957-07-05|560836091655|adults_50up_male_urban.json
-293-42-6293|342036849951547|Christopher|Roberts|M|3244 Sandra Shores Suite 213|Kansas City|MO|64114|38.9621|-94.5959|545147|Sub|1971-07-08|561948324082|adults_50up_male_urban.json
-173-04-9805|676183070538|Douglas|Gould|M|782 Phillips Creek Apt. 767|Unionville|CT|06085|41.7477|-72.8874|7276|General practice doctor|1981-09-07|949560849705|adults_2550_male_urban.json
-286-94-1909|343152854781502|Jessica|Randolph|F|80032 Wiggins Forges Apt. 472|Sugar Land|TX|77479|29.5785|-95.6066|149159|Radio producer|1996-08-27|205359003028|adults_2550_female_urban.json
-509-37-2160|4830617893207|Jason|Baker|M|935 Moreno Falls Suite 347|Lees Summit|MO|64063|38.912|-94.3517|96149|Recruitment consultant|1953-12-16|694911733425|adults_50up_male_urban.json
-613-46-8904|30413146753610|Christopher|Huber|M|6277 Mcdaniel Burgs|Syracuse|NY|13203|43.0607|-76.1369|229807|Horticultural therapist|1949-05-06|555201505411|adults_50up_male_urban.json
-872-53-0997|180045667664046|Karla|Robinson|F|7639 Amanda Tunnel|Dallas|TX|75227|32.7672|-96.6836|1263321|Clinical molecular geneticist|1984-04-27|672649018684|adults_2550_female_urban.json
-133-78-8844|060406155816|Mary|Stone|F|328 Heath Forks Suite 255|Meridian|ID|83646|43.6498|-116.4306|84106|Patent attorney|1951-03-21|606516448533|adults_50up_female_urban.json
-255-02-0592|639081867025|Douglas|Johnson|M|41662 Atkins Club|New York City|NY|10033|40.8496|-73.9356|1577385|Buyer, retail|1981-12-13|792440834950|adults_2550_male_urban.json
-781-94-6806|501889219637|Sandra|Villarreal|F|8044 Harris Greens Suite 646|Charleston|SC|29412|32.718|-79.9537|195110|Chief Financial Officer|1978-12-08|615925500452|adults_2550_female_urban.json
-495-37-8737|213160765817395|Vanessa|Sanders|F|5791 Cook Valleys|Copperas Cove|TX|76522|31.2029|-97.9301|35534|Charity officer|1972-06-23|614590016113|adults_50up_female_urban.json
-213-63-9723|4269789307466|Eric|Morgan|M|59960 Vaughn Throughway|Needville|TX|77461|29.4116|-95.8273|10679|Surveyor, planning and development|1962-10-04|540284104445|adults_50up_male_urban.json
-512-41-3863|377881161620289|Paul|Martin|M|06728 Taylor Well Suite 604|Lebanon|MO|65536|37.685|-92.655|28874|Commercial/residential surveyor|1962-07-25|791537663426|adults_50up_male_urban.json
-278-67-5282|3592248395894770|Christine|Rivera|F|87056 Edward Cliff|Del Rio|TX|78840|29.4102|-100.8932|48149|Accountant, chartered public finance|1934-01-09|770138490771|adults_50up_female_urban.json
-205-89-1538|180051097921584|Sophia|Cooper|F|44694 Weber Lodge|Stockton|CA|95209|38.0377|-121.3445|357430|Forest/woodland manager|1951-05-21|595115445810|adults_50up_female_urban.json
-676-26-1270|3513424912896590|Patricia|Vargas|F|973 Aaron Fort Apt. 192|Chico|CA|95973|39.8032|-121.8673|106193|Customer service manager|2000-10-30|520398932410|adults_2550_female_urban.json
-332-10-0856|4675481386667545|Sara|Stewart|F|324 Mary Points|Oakville|IA|52646|41.1003|-91.0439|376|Private music teacher|1969-01-04|762314146965|adults_50up_female_rural.json
-257-88-1971|180052057563986|Shawn|Knapp|M|5203 Ward Fields|North Royalton|OH|44133|41.3232|-81.7457|30394|Accountant, chartered public finance|1964-11-04|341820076425|adults_50up_male_urban.json
-097-48-4158|213194047604404|Tricia|Morrow|F|772 Brady Rue Apt. 050|Amarillo|TX|79118|35.0763|-101.8349|220580|Video editor|2002-03-05|785524887377|young_adults_female_urban.json
-723-95-2899|4610705184390555|Steven|Jackson|M|066 Calvin Views Apt. 412|Queen Creek|AZ|85140|33.2286|-111.5322|120596|Producer, radio|1965-03-18|300838872962|adults_50up_male_urban.json
-204-89-8282|6011044851579195|Timothy|Davis|M|12590 Kristina Forge|Pullman|WA|99163|46.7352|-117.1729|31404|Minerals surveyor|1969-09-14|87876530253|adults_50up_male_urban.json
-253-40-3131|3540642429563349|Stephen|Thompson|M|7417 Lane Keys Suite 209|League City|TX|77573|29.5173|-95.0963|71580|Musician|2001-08-22|589079264101|adults_2550_male_urban.json
-216-90-7109|373588418343748|Amanda|Wilson|F|2795 Elliott Shoals|Hinesville|GA|31313|31.8513|-81.6072|40302|Theatre stage manager|1952-05-08|38230684579|adults_50up_female_urban.json
-719-14-5880|503867551254|Elizabeth|Owens|F|79799 Simon Mountains|New Market|AL|35761|34.9|-86.4487|11630|Financial planner|1945-12-20|795653750123|adults_50up_female_urban.json
-616-44-7907|4403816649690280|Carol|Turner|F|225 Tara Inlet|Brockton|MA|02302|42.0848|-71.0002|93766|Counsellor|1995-09-12|381399493771|adults_2550_female_urban.json
-406-22-7547|676323244126|David|Harris|M|328 Smith Estate|North Las Vegas|NV|89081|36.2583|-115.1068|214518|Local government officer|2002-08-10|515825200638|young_adults_male_urban.json
-704-51-3482|36731625265465|Linda|Ferguson|F|9039 Katrina Land Suite 580|Gadsden|AL|35903|33.9845|-85.9077|67082|Tree surgeon|1968-09-16|827207137194|adults_50up_female_urban.json
-080-83-3770|4303461562624460|Megan|Castillo|F|2268 Steven Corner Suite 160|Angleton|TX|77515|29.181|-95.4467|30309|Designer, multimedia|1969-07-19|138809158775|adults_50up_female_urban.json
-520-50-7450|675966046418|Lindsey|Lang|F|575 Rodriguez Fall Suite 861|Cleveland|OH|44111|41.4571|-81.7844|769341|Dealer|1958-07-21|369397066379|adults_50up_female_urban.json
-605-34-3238|180060740177502|Stacy|Parks|F|5408 White Knolls Suite 075|Lexington|KY|40504|38.0406|-84.5433|296965|Human resources officer|2004-01-28|41386230573|young_adults_female_urban.json
-115-46-0600|180032181227641|Gregory|Ellis|M|897 Charles Landing|Scottsboro|AL|35768|34.7507|-86.1422|21118|Arboriculturist|1944-04-09|666350219258|adults_50up_male_urban.json
-654-13-6258|213154660241611|Rebecca|Duncan|F|883 Nicholas Mountains Apt. 642|Holland|MI|49424|42.8135|-86.1426|89737|Health and safety inspector|1981-08-17|736593604664|adults_2550_female_urban.json
-620-52-2970|4406306244795137|Danny|Fletcher|M|94979 Walters Isle|Alto|MI|49302|42.8243|-85.4256|7585|Special educational needs teacher|1984-07-22|521361954789|adults_2550_male_urban.json
-013-44-5581|377277382646098|Tracy|Welch|F|38544 Hayes Mountain Apt. 299|Fair Lawn|NJ|07410|40.9343|-74.1166|32457|Dietitian|1993-12-22|389228254993|adults_2550_female_urban.json
-442-54-0384|4368269116331942265|Krista|Bell|F|9455 Elizabeth Spur|Oshkosh|WI|54902|43.9946|-88.526|80708|Investment banker, corporate|1970-03-22|590567901690|adults_50up_female_urban.json
-402-29-6619|38472264085728|Melinda|Garcia|F|6309 Dillon River Apt. 996|Hawley|TX|79525|32.6423|-99.9239|2842|Advice worker|2002-02-12|671410849783|young_adults_female_urban.json
-171-73-7732|4509688327532735|Frank|Carter|M|97739 Fritz Underpass|Union City|GA|30291|33.5832|-84.5499|21010|Editor, film/video|2003-07-03|510984307820|young_adults_male_urban.json
-657-15-9897|343710068761642|Stephen|Medina|M|7046 Michael Stravenue|Southern Pines|NC|28387|35.1697|-79.3957|13921|Sales promotion account executive|2002-01-07|715667257444|young_adults_male_urban.json
-439-16-1698|4912565237341517|Judy|Fletcher|F|5475 Lyons Port|Iola|KS|66749|37.8858|-95.3911|7974|Haematologist|1964-12-21|41207755049|adults_50up_female_urban.json
-144-19-8549|4359544294774222945|Shannon|Scott|F|39429 Jordan Stravenue|San Diego|CA|92154|32.5753|-117.0707|1241364|Rural practice surveyor|1975-11-26|956684454164|adults_50up_female_urban.json
-416-62-2792|349858567287272|Steven|Smith|M|3433 Joshua Tunnel|Miami|FL|33179|25.9571|-80.1814|1737737|Communications engineer|2002-08-01|217540079219|young_adults_male_urban.json
-511-59-9330|4833506158148883|Shelia|Waller|F|9833 Robles Falls|Bronx|NY|10473|40.8194|-73.8606|1382480|Financial risk analyst|1975-02-17|756894956612|adults_50up_female_urban.json
-468-23-0660|3584131284033397|Philip|Woods|M|051 Timothy Mills|Littleton|CO|80121|39.6111|-104.9532|320420|Charity officer|1997-05-29|216792923029|adults_2550_male_urban.json
-556-76-3523|3549096173997040|Paul|Guzman|M|258 Palmer Rue Suite 483|Manhattan|KS|66502|39.1938|-96.5858|60892|Licensed conveyancer|1966-05-26|744211696670|adults_50up_male_urban.json
-516-40-7210|2228058772216412|Tammy|Ramos|F|13348 Flores Pines|Memphis|TN|38116|35.0303|-90.0123|697385|Public house manager|1989-02-05|752061302446|adults_2550_female_urban.json
-625-27-9356|4523622925879646|Darryl|Baker|M|2455 Cole Manors Suite 606|Sauk Rapids|MN|56379|45.604|-94.1591|16163|Automotive engineer|1962-03-18|450837047509|adults_50up_male_urban.json
-662-18-7486|4334450566588339873|Selena|Rodriguez|F|57970 Watts Squares|Flatwoods|KY|41139|38.5188|-82.7212|8271|Radiographer, therapeutic|1959-01-12|306015758969|adults_50up_female_urban.json
-601-49-0972|5254857417215626|Shane|Lawrence|M|173 Armstrong Track|Fulton|MD|20759|39.1502|-76.93|3355|Gaffer|1992-08-22|582211483454|adults_2550_male_urban.json
-707-03-2302|2275732573755347|Dawn|Adkins|F|16667 Marie Circle|Columbus|MS|39705|33.5508|-88.4865|50547|Science writer|2002-11-30|18783929373|young_adults_female_urban.json
-448-05-8262|374951191818287|Sarah|Miller|F|316 Owens Streets Apt. 512|Hampstead|NH|03841|42.882|-71.1758|6334|Teaching laboratory technician|1965-04-01|499675677956|adults_50up_female_urban.json
-800-89-7085|630494096005|Courtney|Simmons|F|95873 Barry Stravenue Apt. 323|Seattle|WA|98155|47.7559|-122.3003|837792|Insurance account manager|1947-12-15|108154091440|adults_50up_female_urban.json
-547-78-0647|4155333426433504|Brenda|Nolan|F|60736 Sean Locks Apt. 369|Ector|TX|75439|33.5819|-96.2735|868|Company secretary|1999-11-21|554802816141|adults_2550_female_rural.json
-742-67-1994|4179556331857480|Ashley|Bryant|F|6615 Bautista Villages|Chico|CA|95973|39.8032|-121.8673|106193|Bookseller|1953-09-04|716605879433|adults_50up_female_urban.json
-235-90-1384|4704502329028225|Michael|Farmer|M|345 Morrow Manor|Chula Vista|CA|91910|32.6371|-117.0676|239879|Drilling engineer|2003-03-25|812398993234|young_adults_male_urban.json
-186-47-1793|4734654950050707|Nicholas|Thomas|M|86982 Craig Keys Apt. 161|Tomball|TX|77377|30.0615|-95.6821|68059|Clinical scientist, histocompatibility and immunogenetics|1971-10-01|523851708213|adults_50up_male_urban.json
-426-69-7216|4477425859177938|Calvin|Robertson|M|11649 John Glen|South El Monte|CA|91733|34.0557|-118.0444|43896|Electrical engineer|1993-10-20|724689961870|adults_2550_male_urban.json
-337-91-7572|4256529060320208|Russell|Young|M|0977 Lopez Ways Suite 737|Sugar Land|TX|77478|29.6196|-95.607|149159|Wellsite geologist|1962-03-31|598129191464|adults_50up_male_urban.json
-121-96-4577|4524578715841569|Martin|Oconnell|M|37118 Martinez Key|Indianapolis|IN|46226|39.8326|-86.0836|910148|Information systems manager|2000-12-19|478685120976|adults_2550_male_urban.json
-085-65-2992|6011230358929880|Amber|Patel|F|825 Craig Expressway|Lithia|FL|33547|27.8293|-82.1357|19813|Water engineer|1935-10-29|924389737162|adults_50up_female_urban.json
-734-20-8861|3534064686775243|Aaron|King|M|99106 Douglas View Apt. 362|Portland|OR|97219|45.458|-122.7074|841711|Personnel officer|1963-07-22|650219392478|adults_50up_male_urban.json
-255-45-1156|4261923724508|Mark|Meyer|M|973 Evans Crossing|Canton|MI|48187|42.332|-83.4695|90173|Special educational needs teacher|1975-07-31|673205679749|adults_50up_male_urban.json
-158-10-5594|4641769274381199537|Sean|Ortega|M|0144 Bowman Isle Suite 451|Cadiz|OH|43907|40.2632|-81.0307|6008|Administrator, Civil Service|1960-06-17|782118402127|adults_50up_male_urban.json
-249-75-8110|4417899698601|Lindsay|Garza|F|113 Carpenter Station|Davenport|CA|95017|37.0423|-122.2137|834|Trade mark attorney|1953-07-09|895164940732|adults_50up_female_rural.json
-736-96-0654|377980660392059|Annette|Knapp|F|745 Gomez Gateway|El Macero|CA|95618|38.5462|-121.6676|27281|Health and safety inspector|1988-05-25|860909044631|adults_2550_female_urban.json
-333-59-4312|4885652715598355|Ronald|Garcia|M|659 Fowler Throughway|Pleasant Hill|CA|94523|37.954|-122.0737|33569|Museum/gallery exhibitions officer|1992-08-17|288631032701|adults_2550_male_urban.json
-498-45-5522|30522501394883|Elizabeth|Castro|F|9131 Jennifer Wells|Kingston|GA|30145|34.2501|-84.9973|8378|Ophthalmologist|2001-01-26|291423017823|adults_2550_female_urban.json
-734-44-8730|372614991537034|Kimberly|Contreras|F|73333 Wong Forge Apt. 043|Hermitage|TN|37076|36.1848|-86.6002|35230|Advertising art director|1972-12-16|673697967247|adults_50up_female_urban.json
-859-57-6792|213162896964542|Jessica|Diaz|F|8512 Heath Squares|Coolidge|AZ|85128|32.9574|-111.5344|14823|Fine artist|1970-06-10|591827411184|adults_50up_female_urban.json
-132-13-8315|3585193583749072|Malik|Crawford|M|20878 Paula Neck Apt. 151|Louisville|KY|40245|38.2683|-85.4845|736284|Health and safety adviser|1999-09-13|277324980156|adults_2550_male_urban.json
-029-92-9794|36263748453984|Tracy|Thomas|M|90591 Christina Pines Suite 233|Bethlehem|PA|18018|40.6278|-75.3928|123241|Tourist information centre manager|1999-10-05|836546818497|adults_2550_male_urban.json
-856-24-0484|4151169666725215|Emily|Thompson|F|7124 Gonzalez Keys Apt. 571|Tenafly|NJ|07670|40.9216|-73.9659|14573|Scientist, research (physical sciences)|1964-02-06|22581940865|adults_50up_female_urban.json
-063-72-0970|4120800564099513|Tyler|Lopez|M|83512 Berry Mill Apt. 827|Ithaca|NY|14850|42.4028|-76.484|66641|Airline pilot|1962-08-16|41326530154|adults_50up_male_urban.json
-813-16-5107|4529821739295786713|Mary|Jones|F|2373 Williams Circle|Compton|CA|90220|33.8748|-118.2402|134901|Quantity surveyor|1942-04-16|926900789232|adults_50up_female_urban.json
-725-97-9686|2615899886834520|Jo|Gonzalez|F|6617 Travis Islands Suite 964|San Francisco|CA|94112|37.7195|-122.4411|805301|Research scientist (medical)|1960-06-11|867550268238|adults_50up_female_urban.json
-295-99-0904|213131499825087|Alyssa|Rasmussen|F|58068 William Springs Apt. 317|Verona|NJ|07044|40.8319|-74.2428|13584|Electronics engineer|1998-03-23|244350808753|adults_2550_female_urban.json
-328-10-3336|30399006314033|Mary|Herman|F|63560 Donald Gateway Suite 694|Boise|ID|83703|43.6601|-116.2524|255947|Engineer, energy|1991-03-28|966111115187|adults_2550_female_urban.json
-755-35-6705|3566643749060726|Matthew|Walker|M|27128 Jackson Streets|Peoria|AZ|85383|33.7169|-112.238|158093|Furniture conservator/restorer|1931-03-25|751427365638|adults_50up_male_urban.json
-712-51-4667|180049411631871|Curtis|Holmes|M|7113 Marissa Ferry|Scottsville|KY|42164|36.7614|-86.1929|16277|Charity officer|1984-04-30|763484301797|adults_2550_male_urban.json
-248-56-6077|30279083350904|Travis|Peterson|M|57306 Hernandez Highway Apt. 323|Liberty Hill|TX|78642|30.663|-97.9316|9467|Legal executive|1966-04-17|793100123412|adults_50up_male_urban.json
-026-57-1137|4822850116883|Alan|Le|M|0213 Patrick Port Apt. 691|Waldorf|MD|20603|38.6294|-76.9769|78078|Environmental manager|1978-12-07|690468289425|adults_2550_male_urban.json
-578-70-1212|676379649673|Susan|Young|F|457 Calhoun Drives Suite 853|Louisville|KY|40202|38.2507|-85.7476|736284|Cytogeneticist|1986-03-13|701311738632|adults_2550_female_urban.json
-179-50-4215|4064207683625368|Jason|Butler|M|6755 Ortega Dale Apt. 333|Marietta|GA|30064|33.9343|-84.6076|302309|Teacher, adult education|1981-11-14|802616026842|adults_2550_male_urban.json
-803-80-5955|36543627187492|Jason|Gonzalez|M|268 White Mills Apt. 369|Pinehurst|NC|28374|35.1884|-79.4732|15990|Drilling engineer|1975-06-07|750528233547|adults_50up_male_urban.json
-788-20-6585|3526573275998016|Richard|Miller|M|51553 Susan Inlet|Foster|RI|02825|41.7815|-71.7187|5377|Brewing technologist|1991-03-03|684458615763|adults_2550_male_urban.json
-598-58-7784|344418222618968|Christopher|Tran|M|431 Regina Court Apt. 267|Ghent|MN|56239|44.5078|-95.8936|596|Museum education officer|2008-09-25|186731777944|young_adults_male_rural.json
-021-76-5938|30270795515124|Chad|Evans|M|13541 Morrison Union Suite 099|Eureka|CA|95501|40.7938|-124.1573|48128|Pensions consultant|1972-02-06|188942920570|adults_50up_male_urban.json
-872-33-3147|180080752034474|Whitney|Morgan|F|715 David Road Apt. 904|Seattle|WA|98198|47.3929|-122.3129|837792|Museum/gallery conservator|2005-06-04|992994902922|young_adults_female_urban.json
-390-50-0590|3565586652548370|Douglas|Miller|M|158 Andrew Crossroad Apt. 312|Calhoun City|MS|38916|33.8408|-89.3178|5049|Midwife|1956-12-30|167782722059|adults_50up_male_urban.json
-821-31-1432|5105912975191023|Christina|Reese|F|11063 Brendan Common|Reston|VA|20191|38.9318|-77.3527|59822|Naval architect|1975-06-17|688570896156|adults_50up_female_urban.json
-198-61-3233|3592749072801236|Dennis|Humphrey|M|113 Melinda Throughway|Taylors|SC|29687|34.9245|-82.3197|39561|Estate agent|1968-01-04|434489300853|adults_50up_male_urban.json
-857-76-4862|3584364538044213|Antonio|Snyder|M|617 Tiffany Spring|Saint Joseph|MO|64503|39.734|-94.8171|87116|Chartered management accountant|1976-08-13|645612603613|adults_50up_male_urban.json
-371-90-9921|4945757574758335|Kevin|Williams|M|7756 Melton Mountain Suite 226|Vansant|VA|24656|37.1738|-82.1277|3404|Personnel officer|1993-03-31|29848451208|adults_2550_male_urban.json
-808-41-6250|4650622923106724|Devin|Gonzalez|M|2484 James Rest Suite 662|Elyria|OH|44035|41.3724|-82.1051|64263|Ranger/warden|1988-09-28|734306692746|adults_2550_male_urban.json
-362-14-1097|379423873670423|Gina|Collins|F|192 Peterson Landing Apt. 597|Danbury|CT|06810|41.3917|-73.4532|80882|Biomedical scientist|1989-01-12|489702334696|adults_2550_female_urban.json
-428-32-3432|345748595325935|Michelle|Lynch|F|9705 Patrick Drive|Houston|TX|77099|29.6709|-95.5866|2906700|Youth worker|1971-08-03|87280843357|adults_50up_female_urban.json
-503-60-9873|3517634250733058|Henry|Oliver|M|5759 Madison Rue|Wolfforth|TX|79382|33.5304|-102.0261|6291|Emergency planning/management officer|1979-01-03|663991581013|adults_2550_male_urban.json
-303-94-0993|3588436604432401|Alyssa|Schneider|F|57276 Brittney Trace Suite 147|Lakeland|FL|33810|28.1479|-82.0372|237282|Health and safety adviser|1986-02-04|773943574861|adults_2550_female_urban.json
-465-37-2669|3550105875256807|Lori|Lucas|F|59045 Nicole Centers Apt. 711|Elgin|TX|78621|30.3231|-97.3737|21659|Counselling psychologist|1999-08-20|112320137593|adults_2550_female_urban.json
-168-92-3851|2285516517680861|Maria|Foster|F|137 Darius Ways|Albuquerque|NM|87121|35.0512|-106.7269|641349|Games developer|1977-10-14|262969664109|adults_2550_female_urban.json
-661-88-9138|501837003323|Tiffany|Taylor|F|6608 Vasquez Skyway Suite 810|Alameda|CA|94501|37.7706|-122.2648|73812|Engineer, communications|1995-12-03|41187313288|adults_2550_female_urban.json
-236-75-8053|581958263286|Adam|Burton|M|8586 Mary Throughway Suite 535|Elkton|MD|21921|39.6264|-75.8458|44471|Gaffer|1936-02-08|130535362395|adults_50up_male_urban.json
-293-58-0473|36321061339436|Stephen|Meyers|M|0394 William Inlet Apt. 325|Reading|PA|19607|40.2995|-75.9876|213013|Engineer, maintenance|1968-02-17|428293890109|adults_50up_male_urban.json
-336-59-6403|3577894319100908|Shannon|Arroyo|F|7692 Brian Forge|Paramount|CA|90723|33.8969|-118.1632|54099|Engineer, aeronautical|1996-06-30|468026624377|adults_2550_female_urban.json
-898-48-1247|4040142473107201139|Jordan|Tanner|F|0971 Jason Locks Suite 007|Burnsville|MN|55337|44.7609|-93.2753|60291|Podiatrist|1940-03-29|514667869039|adults_50up_female_urban.json
-180-02-9450|676314473403|Michael|Richmond|M|70096 Conner Stravenue|Park Hill|OK|74451|35.7977|-94.9822|4283|Art gallery manager|1968-01-12|400662540142|adults_50up_male_urban.json
-613-48-7476|30255882556297|Jennifer|Mcdonald|F|2786 Ali Corners Suite 255|Monticello|FL|32344|30.5197|-83.8925|13193|Psychologist, prison and probation services|1994-01-03|826569757851|adults_2550_female_urban.json
-883-88-2692|588295829232|Samantha|Sanders|F|88081 Jonathan Plaza Apt. 357|Greenville|SC|29601|34.8472|-82.406|201862|Commercial horticulturist|1962-05-07|804556841663|adults_50up_female_urban.json
-562-51-8571|4395613723081720|Sydney|Neal|F|64381 Andrew Burgs Suite 132|Hixson|TN|37343|35.1591|-85.2182|40042|Building surveyor|2004-09-13|275165763588|young_adults_female_urban.json
-122-55-5858|4094565346997993|Andrew|Henry|M|5504 Callahan Lights|Ramona|OK|74061|36.5752|-95.8962|2095|Solicitor|1985-05-26|110680394106|adults_2550_male_rural.json
-706-76-5752|4060717481131769|Paul|Allen|M|54873 Davis Spur Apt. 908|Corona|CA|92879|33.8797|-117.5354|233717|Producer, television/film/video|1995-05-20|550052594447|adults_2550_male_urban.json
-475-36-9258|6011491872742049|Lindsay|Simmons|F|37730 Parsons Valley|Apex|NC|27502|35.7225|-78.8408|49523|Editor, commissioning|1987-03-02|415634562309|adults_2550_female_urban.json
-310-24-3661|373711222990773|Jacob|Hale|M|858 Robert Bypass|Bowie|MD|20721|38.9194|-76.7871|95216|Health promotion specialist|1955-06-29|611759212133|adults_50up_male_urban.json
-433-09-1068|2255768321021925|Matthew|Griffin|M|471 Brandi Crescent Apt. 332|Triangle|VA|22172|38.5509|-77.3229|8699|Hydrologist|1991-11-20|820910906832|adults_2550_male_urban.json
-401-02-6093|676101849807|Eric|Cain|M|73377 Lewis Extensions Suite 881|Chicago|IL|60657|41.9399|-87.6528|2680484|Dancer|1978-11-13|140304050339|adults_2550_male_urban.json
-149-98-1115|30192365346062|Amanda|Flores|F|35679 Kaitlyn Crossroad Suite 986|Coal Valley|IL|61240|41.4351|-90.4652|5870|Designer, industrial/product|1981-05-07|658166546297|adults_2550_female_urban.json
-295-64-1230|6011618120546471|Marie|Hatfield|F|8954 Dixon Lights Apt. 751|Weaver|AL|36277|33.7563|-85.8107|5420|Recruitment consultant|1932-09-25|377850721341|adults_50up_female_urban.json
-530-79-1032|4449835539354358643|Deborah|Coleman|F|243 Marquez Plaza|Elizabeth City|NC|27909|36.2951|-76.2445|40699|IT sales professional|1972-02-15|877051496663|adults_50up_female_urban.json
-596-67-2842|2263395275367490|Jimmy|Peterson|M|141 Li Lock Apt. 134|Palmetto|FL|34221|27.5429|-82.563|39457|Research officer, trade union|1961-09-29|605551105914|adults_50up_male_urban.json
+115-04-4507|4218196001337|Jonathan|Johnson|M|863 Lawrence Valleys|Dewitt|MI|48820|42.8428|-84.5797|16641|Accounting technician|1977-10-03|888022315787|adults_2550_male_urban.json
+715-55-5575|4351161559407816183|Edward|Fuller|M|310 Kendra Common Apt. 164|Talladega|AL|35160|33.4354|-86.1134|26822|Professor Emeritus|1963-06-07|917558277935|adults_50up_male_urban.json
+167-48-5821|4192832764832|Melinda|Cameron|F|05641 Robin Port|Elkland|MO|65644|37.4336|-93.021|2759|International aid/development worker|1980-05-30|718172762479|adults_2550_female_urban.json
+406-83-7518|4238849696532874|Brandon|Williams|M|26916 Carlson Mountain|Bailey|CO|80421|39.4482|-105.4693|8042|Seismic interpreter|1983-12-26|947268892251|adults_2550_male_urban.json
+697-93-1877|4514627048281480|Lisa|Hernandez|F|809 Burns Creek|Warren|PA|16365|41.8436|-79.1726|18579|Medical laboratory scientific officer|1975-05-22|888335239225|adults_50up_female_urban.json
+246-08-3947|3517182278248964|Vincent|Hickman|M|465 Lam Mission|San Antonio|TX|78228|29.4589|-98.5699|1595797|Community arts worker|1977-06-18|245877882397|adults_2550_male_urban.json
+347-03-9639|213193010310510|Kayla|Ramirez|F|82997 Kristen Valley Suite 311|La Crescenta|CA|91214|34.2316|-118.2457|30356|Plant breeder/geneticist|1987-03-06|465378164447|adults_2550_female_urban.json
+479-94-0888|4065133387262473|Danielle|Leblanc|F|108 Tanya Terrace Apt. 267|Camden|NJ|08105|39.9484|-75.0864|75683|Quarry manager|2003-12-27|950105810049|young_adults_female_urban.json
+061-22-6210|630447468723|Colton|Robinson|M|805 Brendan Neck|Nashville|TN|37206|36.1798|-86.7411|431336|Retail buyer|1944-08-23|940251608167|adults_50up_male_urban.json
+162-08-8321|2222913619399092|Bradley|Sandoval|M|3534 Anderson Rue Suite 751|Idaho Falls|ID|83401|43.5518|-111.8919|101543|Acupuncturist|1975-01-26|684868121383|adults_50up_male_urban.json
+103-10-8809|4251354278496|Victoria|Roman|F|841 Joseph Coves|Emeryville|CA|94608|37.8365|-122.2804|28019|Surgeon|1987-02-26|297020387114|adults_2550_female_urban.json
+620-27-5618|4874016400529|Mark|Green|M|680 Charles Spurs Apt. 805|Mount Holly|NC|28120|35.3119|-81.0306|19807|Television floor manager|1965-08-02|161286867170|adults_50up_male_urban.json
+131-06-5051|345331586923222|Stanley|Johnson|M|3421 Brennan Walks Suite 337|Pomona|CA|91767|34.0812|-117.7362|154204|Maintenance engineer|2002-08-16|903253916954|young_adults_male_urban.json
+229-04-3165|6541458685014295|Tonya|Baker|F|655 Obrien Pass|Charleston|SC|29401|32.7795|-79.9371|195110|Commercial art gallery manager|1999-09-29|989496879843|adults_2550_female_urban.json
+195-33-0728|3508835615951480|Ellen|Ortiz|F|482 Robert Light Apt. 994|Marianna|FL|32447|30.7603|-85.2022|19837|Optician, dispensing|2007-08-14|917181406434|young_adults_female_urban.json
+312-37-3444|6577738721489511|Robert|Potter|M|32003 Carr Trafficway Apt. 769|Westwood|NJ|07675|41.0092|-74.0041|26339|Engineer, broadcasting (operations)|1971-01-06|767589450881|adults_50up_male_urban.json
+507-52-3998|4163287083172781|Victoria|Larson|F|868 Merritt Summit Suite 743|Vincentown|NJ|08088|39.8604|-74.6693|24664|Health and safety inspector|2002-01-23|857987636625|young_adults_female_urban.json
+497-81-3920|4143455812236231660|Gary|Owens|M|66909 Woods Knoll|Baton Rouge|LA|70816|30.4273|-91.0356|378909|Hydrogeologist|2004-09-26|428437913341|young_adults_male_urban.json
+552-96-8948|3573467065627293|Joseph|Meadows|M|62720 Gray Forest|Winder|GA|30680|33.9985|-83.7115|37837|Programme researcher, broadcasting/film/video|1957-04-04|370770979513|adults_50up_male_urban.json
+389-36-6907|4708053100330923275|Maureen|Elliott|F|4529 Kimberly Estates|Gainesville|FL|32606|29.6954|-82.4023|197025|Insurance risk surveyor|1953-11-25|636119440405|adults_50up_female_urban.json
+320-74-6150|6011193149190586|Jessica|Wood|F|67165 Zimmerman Mews Apt. 849|Littleton|CO|80126|39.5437|-104.9691|320420|Solicitor|1981-11-15|531608037091|adults_2550_female_urban.json
+447-94-9708|4314737996507527356|Robert|Peterson|M|083 John Lodge Suite 837|Cortland|IL|60112|41.9262|-88.684|4560|Recycling officer|1994-10-26|869508288813|adults_2550_male_urban.json
+096-38-3631|6011495788568554|Michele|Nelson|F|13518 James Streets Suite 498|Sacramento|CA|95822|38.5091|-121.4935|757530|Therapist, speech and language|1934-08-02|915259790398|adults_50up_female_urban.json
+304-30-5913|4082400842710944|John|Alexander|M|47116 Jones Roads|Houston|TX|77044|29.8635|-95.1976|2906700|Astronomer|1954-08-09|163860419795|adults_50up_male_urban.json
+312-11-4067|2706999386774968|Eric|Oliver|M|34123 Andrea Estate|Hay Springs|NE|69347|42.6401|-102.6756|1249|Accountant, chartered|1996-02-24|495675808653|adults_2550_male_rural.json
+609-61-4772|564471349360|Ashley|Walker|F|2102 Larson Views|Iva|SC|29655|34.3198|-82.6574|7796|Teacher, adult education|2003-06-16|317489104406|young_adults_female_urban.json
+128-60-4983|3548877190659403|Brandon|Hayden|M|490 Thomas Run|Fort Wayne|IN|46825|41.1465|-85.1232|305409|Private music teacher|1961-12-10|308877180672|adults_50up_male_urban.json
+600-56-8057|2556551256746807|Jordan|Edwards|F|68087 Brown Path Suite 977|Tatum|TX|75691|32.3266|-94.596|4219|Arts development officer|1951-03-05|292932052116|adults_50up_female_urban.json
+135-37-7179|3510932480861310|Julia|Wilson|F|4846 Baird Gardens|Bronx|NY|10457|40.8486|-73.8999|1382480|Programmer, multimedia|1934-09-08|161281455424|adults_50up_female_urban.json
+196-77-8328|3514658404499723|Jill|Washington|F|867 Kane Square Apt. 963|Raleigh|NC|27613|35.8949|-78.7051|489514|Paediatric nurse|1984-01-19|348079814698|adults_2550_female_urban.json
+485-91-6247|6011702895171879|Alexis|Thomas|F|74596 Melissa Walk|Wood Ridge|NJ|07075|40.8493|-74.0878|7626|Social research officer, government|2010-05-03|688554816658|young_adults_female_urban.json
+778-63-8865|676213431619|Philip|Padilla|M|2400 Flynn Hill|Dekalb|IL|60115|41.9008|-88.7548|46272|Mechanical engineer|1974-06-14|474056332778|adults_50up_male_urban.json
+251-68-6752|3522196937923745|Julia|Estrada|F|8217 Huerta Hills Suite 474|Allen|TX|75002|33.0934|-96.6454|93487|Engineer, civil (contracting)|2003-12-14|425199071794|young_adults_female_urban.json
+110-31-6249|3594406409097438|Lisa|Gomez|F|421 Kyle Mill|New Britain|CT|06053|41.6867|-72.7908|73240|Analytical chemist|2005-06-10|401921209060|young_adults_female_urban.json
+135-12-4836|372328588424742|Nicole|Morgan|F|1236 Davis Locks|Olin|IA|52320|41.9954|-91.1409|1203|Administrator, education|1968-12-01|589546360500|adults_50up_female_rural.json
+466-48-4296|3551370985931744|Matthew|Wilson|M|47113 Paul Land|Kennewick|WA|99336|46.2109|-119.168|90153|Sound technician, broadcasting/film/video|1950-03-15|646045230097|adults_50up_male_urban.json
+745-20-6798|4796405377351581|Steven|Newman|M|4317 Elizabeth Row|Provo|UT|84604|40.2607|-111.6549|112922|Therapist, speech and language|1998-04-03|25645650502|adults_2550_male_urban.json
+806-43-3991|4183933529042288|David|Thompson|M|05395 Grant Center|Stevensville|MT|59870|46.5267|-114.0478|9617|Computer games developer|1961-09-20|462747155483|adults_50up_male_urban.json
+117-96-1042|38589178390843|Judith|Maynard|F|6617 Jones Common|Greenwood|SC|29646|34.1758|-82.1562|54394|IT technical support officer|1944-11-24|161526407509|adults_50up_female_urban.json
+130-36-9591|180069847896112|Samuel|Curtis|M|7365 Ross Stream|South Boston|VA|24592|36.6963|-78.9188|13934|Chief of Staff|2002-03-27|469493820213|young_adults_male_urban.json
+682-33-6133|4111161528098856|Michael|Jenkins|M|049 Bell Ports Apt. 273|Daly City|CA|94014|37.6875|-122.4388|107941|Clinical cytogeneticist|1961-08-19|929216664078|adults_50up_male_urban.json
+377-15-4565|3568998094024455|Gregory|White|M|612 Christopher Pines|Ozone Park|NY|11416|40.6838|-73.8514|53828|Engineer, structural|1989-12-05|461177243339|adults_2550_male_urban.json
+350-21-6063|4991022901476797641|Daniel|Hunt|M|1497 Williams Locks Apt. 034|Pottsville|PA|17901|40.684|-76.2123|23990|Engineer, mining|2004-06-08|153619596480|young_adults_male_urban.json
+262-38-5376|5176226838851606|Jeffrey|Stevens|M|9696 Roberts Lodge|Boston|MA|02124|42.2868|-71.071|386505|Advertising art director|1934-12-31|360632081634|adults_50up_male_urban.json
+821-80-7539|3516136968164536|Felicia|Jackson|F|835 Luna Viaduct|San Marcos|CA|92069|33.1444|-117.1697|89275|Data scientist|1987-11-05|112683916677|adults_2550_female_urban.json
+263-26-2843|3512779979955279|Andrea|Ramos|F|9058 Lance Mission Apt. 054|Elk Grove|CA|95758|38.4243|-121.437|162646|Camera operator|1991-12-24|951956593813|adults_2550_female_urban.json
+630-77-8308|6598079359782074|Brian|Nolan|M|182 John Mill Suite 889|Midland|MI|48642|43.6375|-84.1979|64967|Designer, interior/spatial|1933-01-27|409584822948|adults_50up_male_urban.json
+397-53-5544|4515186449251922|Sydney|Collins|F|91486 Li Skyway Apt. 685|Vermontville|NY|12989|44.4601|-74.0573|1010|Adult nurse|1974-08-16|340859761513|adults_50up_female_rural.json
+220-44-7968|4221418880595|Bonnie|Bennett|F|92706 Rhodes Freeway|Jacksonville|FL|32244|30.2231|-81.7556|847415|Producer, radio|1937-02-18|311860132678|adults_50up_female_urban.json
+767-58-3834|213147359774686|Joseph|Burch|M|240 Sawyer Plaza|Gilbert|AZ|85233|33.3354|-111.8153|211167|Civil engineer, contracting|1980-08-07|930768379867|adults_2550_male_urban.json
+872-16-4671|2225782613750601|Jennifer|Brooks|F|53051 Moody Dam Apt. 472|Donna|TX|78537|26.1671|-98.0529|39454|Psychotherapist, child|1999-07-21|676236594141|adults_2550_female_urban.json
+082-03-4194|4898614341033|Jason|Bauer|M|17980 Jennifer Highway Suite 095|Ridgefield|NJ|07657|40.8326|-74.0015|11032|Financial adviser|1990-03-06|457717515381|adults_2550_male_urban.json
+681-86-1403|180018888806704|Mark|Zavala|M|051 Allen Shoals Apt. 952|Chicago|IL|60643|41.6996|-87.6628|2680484|Armed forces operational officer|1971-05-16|598513567016|adults_50up_male_urban.json
+834-83-2869|4722170430305482|James|Ochoa|M|0345 Michelle Isle Suite 156|Lithonia|GA|30038|33.6823|-84.161|90178|Office manager|1975-07-09|484228819436|adults_50up_male_urban.json
+348-24-8130|3558416169284518|Angela|Guerrero|F|9627 West Stream Suite 964|Pompano Beach|FL|33063|26.2674|-80.2092|425636|Barista|2000-02-26|734761706971|adults_2550_female_urban.json
+416-47-8407|3502970213556906|Larry|Shelton|M|7192 Sanders Run Suite 310|Fontana|CA|92335|34.0794|-117.4551|221665|Electronics engineer|1966-09-09|569079060568|adults_50up_male_urban.json
+576-16-4289|4394731217271551888|Dylan|Evans|M|258 David Flats|Brooklyn|NY|11222|40.7272|-73.9498|2504700|Corporate treasurer|1980-03-02|868600167952|adults_2550_male_urban.json
+027-47-9078|3578291146786695|Benjamin|Compton|M|7852 Katrina Curve|Bellevue|WA|98008|47.6115|-122.1162|131324|Police officer|1962-10-22|63858482694|adults_50up_male_urban.json
+531-20-4983|4535841438424981|Brandon|Davidson|M|99590 Christopher Row|College Station|TX|77845|30.5118|-96.3171|105109|Technical author|1988-03-23|714101259587|adults_2550_male_urban.json
+786-74-6826|3578447364710276|Jennifer|Marshall|F|255 Hester Curve Suite 881|Houston|TX|77095|29.8941|-95.6481|2906700|Investment banker, operational|1956-03-04|512139364441|adults_50up_female_urban.json
+274-58-4062|4046963259532783|Julie|Koch|F|16873 Brandy Causeway Apt. 479|Syracuse|NY|13207|43.0195|-76.165|229807|Psychotherapist, dance movement|1976-03-02|589637799519|adults_50up_female_urban.json
+868-14-7061|4565060983584163|Kathy|Duran|F|912 Phillip Underpass Suite 852|Santa Cruz|CA|95062|36.9721|-121.9881|97900|Engineer, civil (contracting)|1986-04-11|560933307161|adults_2550_female_urban.json
+513-06-0743|503857872983|Brenda|Velazquez|F|69495 Erickson Hills Suite 055|Silver Spring|MD|20901|39.0191|-77.0076|282095|Clinical molecular geneticist|1983-08-28|459475163381|adults_2550_female_urban.json
+316-93-0437|3549930972896237|Andre|Vaughan|M|07562 Vaughn Loop|Indianapolis|IN|46234|39.8088|-86.3163|910148|Retail banker|2005-11-10|673343378855|young_adults_male_urban.json
+894-95-1021|3583857865278586|Hector|Ingram|M|733 Grant Fork Suite 437|Toledo|OH|43605|41.6525|-83.5085|316948|Investment analyst|1951-01-17|384312829345|adults_50up_male_urban.json
+815-93-4481|4986652404157473381|Denise|Hoffman|F|19933 Elizabeth Pines Apt. 301|Mounds|OK|74047|35.8896|-96.0887|7163|Patent attorney|1977-01-26|787397615467|adults_2550_female_urban.json
+103-88-2253|676126773453|Dustin|Brown|M|938 Robin Extensions|Chicago|IL|60616|41.8426|-87.6306|2680484|Pensions consultant|1999-01-27|922912214634|adults_2550_male_urban.json
+038-51-8117|4004991547887289|Julie|Lee|F|2742 Jill Turnpike|Oneill|NE|68763|42.4857|-98.6456|4887|Hotel manager|1958-12-24|741172976688|adults_50up_female_urban.json
+198-23-6644|6516122753046370|Paul|Finley|M|904 Schwartz Circle Apt. 742|Houston|TX|77034|29.6364|-95.2216|2906700|Optician, dispensing|1998-10-07|552702477657|adults_2550_male_urban.json
+789-40-1924|4593327279568788|Rebecca|Petersen|F|918 Rice Lake|Salem|OR|97317|44.9026|-122.9074|249657|Careers adviser|2004-12-09|622414826633|young_adults_female_urban.json
+064-71-8282|4258713971877|Robert|Chavez|M|9087 Cummings Locks Suite 039|Sarasota|FL|34238|27.2427|-82.4751|232625|Buyer, industrial|1996-10-26|464050986189|adults_2550_male_urban.json
+718-09-8867|502070462267|Jacqueline|Vance|F|6182 Wilson Plain Suite 823|Madison Heights|MI|48071|42.5016|-83.1027|29694|Accountant, chartered certified|1951-09-21|24722602367|adults_50up_female_urban.json
+475-87-8921|6533752431069037|Daniel|Garcia|M|9030 Gonzales Plains|Omaha|NE|68104|41.2919|-95.9999|518429|Engineer, water|1970-02-24|952427834357|adults_50up_male_urban.json
+058-18-8256|4959953428364408925|Lori|Simmons|F|56856 Hernandez Lane Apt. 873|Denver|CO|80219|39.6956|-105.0341|990452|Equality and diversity officer|1995-05-28|941889490881|adults_2550_female_urban.json
+148-60-0945|180068826343518|Thomas|Boone|M|304 Nunez Rapids|Middletown|NY|10940|41.4512|-74.4701|62197|Archaeologist|2001-01-28|81061582626|adults_2550_male_urban.json
+824-98-9627|3573540331739363|Thomas|Arnold|M|7854 Ward Parks Suite 175|Hialeah|FL|33013|25.8594|-80.2725|347944|Engineer, electronics|1993-05-27|345189549205|adults_2550_male_urban.json
+047-73-3626|3504899642353692|Sandra|Porter|F|7772 Jackson Stravenue Suite 280|Oak Lawn|IL|60453|41.7143|-87.7516|56855|Scientist, research (physical sciences)|1977-01-31|919268273279|adults_2550_female_urban.json
+838-86-0795|630423120389|Jesus|Brown|M|700 Smith Pines Suite 840|Arlington|VA|22203|38.8738|-77.1142|207410|Retail buyer|2007-07-12|767996662339|young_adults_male_urban.json
+441-23-1754|2623398454615676|Krystal|Branch|F|1016 Bennett Mountains|Tracy|MN|56175|44.2342|-95.6213|3085|Banker|1970-12-07|11324746755|adults_50up_female_urban.json
+176-11-8190|6591803397401489|Justin|Johnson|M|39261 Martin Garden Suite 856|Saint Cloud|MN|56301|45.541|-94.1819|74438|Counselling psychologist|1994-11-30|797529515996|adults_2550_male_urban.json
+513-96-5667|502063159995|James|Ayala|M|477 Michael Lane|Sturgis|MI|49091|41.8089|-85.4264|19872|Podiatrist|1978-09-01|748122047461|adults_2550_male_urban.json
+677-49-1405|3531142626551107|Tommy|Wallace|M|21267 Garcia Corners Suite 819|Jackson|OH|45640|39.0428|-82.6472|15960|Therapist, sports|1997-12-08|359851424229|adults_2550_male_urban.json
+013-38-6780|6011839826224441|Johnny|Brown|M|6471 King Gateway Suite 993|Marion|IA|52302|42.0411|-91.5941|36980|Programmer, systems|1964-02-08|146488330909|adults_50up_male_urban.json
+007-51-5444|3557569245937524|Vincent|Novak|M|793 Bennett Viaduct Suite 519|Oceanside|CA|92054|33.2072|-117.3573|188742|Engineer, communications|1952-05-14|199911954718|adults_50up_male_urban.json
+787-71-0441|3537416724342666|Angela|Ewing|F|688 Stephens Turnpike Suite 891|Beaumont|TX|77705|30.0211|-94.1157|142692|Clinical embryologist|1966-03-13|273885572142|adults_50up_female_urban.json
+681-46-2726|4965610143888999|Connie|Brooks|F|982 Cuevas Orchard Apt. 461|Clarion|IA|50525|42.7271|-93.7277|3583|Commercial art gallery manager|1973-05-17|157754796139|adults_50up_female_urban.json
+320-44-7461|4571775140102|Samuel|Wong|M|382 Mark Meadow|Richmond Hill|NY|11418|40.6982|-73.8345|36256|Psychologist, counselling|1969-11-07|877169140360|adults_50up_male_urban.json
+645-24-3054|4609379660334199|Ashley|Wiggins|F|5371 Lambert Overpass|Lawrenceville|GA|30043|34.0031|-84.0126|228867|Secretary, company|1980-10-12|704228248578|adults_2550_female_urban.json
+612-50-6432|3555792499125131|Elizabeth|White|F|669 Bailey Manors|Pride|LA|70770|30.6133|-90.9943|2923|Electronics engineer|1970-08-30|697874934613|adults_50up_female_urban.json
+711-83-2839|213174225790506|Kari|Lee|F|876 Perry Ville Suite 721|Orlando|FL|32811|28.5163|-81.4516|878243|Systems analyst|1984-04-14|872010906800|adults_2550_female_urban.json
+226-38-0536|4842797881914858072|Kimberly|Fritz|F|340 Baker Wall|Fort Worth|TX|76137|32.8664|-97.2891|813980|Chartered loss adjuster|1975-11-23|951073563273|adults_50up_female_urban.json
+795-31-3439|3596292330958494|Kimberly|Morris|F|9481 Sydney Turnpike Suite 042|Detroit|MI|48223|42.3945|-83.2454|673342|Consulting civil engineer|1978-12-29|159986145546|adults_2550_female_urban.json
+330-32-6435|30294667116845|Melissa|Wiley|F|5901 Reid Square Suite 186|Buffalo|NY|14216|42.9499|-78.8599|564824|Engineering geologist|1962-03-15|472309515869|adults_50up_female_urban.json
+507-35-5290|4892975001701277068|Dale|Barker|M|424 Diamond Glen|Fort Mill|SC|29708|35.0502|-80.9908|67600|Charity fundraiser|1966-03-17|731741497149|adults_50up_male_urban.json
+170-07-6494|4361103712938700|Aimee|Cooper|F|2713 Davis Valley|Millersburg|PA|17061|40.5587|-76.9305|7157|Civil engineer, consulting|1966-01-29|344040630909|adults_50up_female_urban.json
+307-18-6271|4189092753269739|Brandon|Garcia|M|656 Moody Gateway|Rohnert Park|CA|94928|38.347|-122.6941|43170|Health and safety inspector|1953-07-03|92962937500|adults_50up_male_urban.json
+567-77-9831|3504389836403768|Ashley|Porter|F|055 Paul Villages|Rainbow City|AL|35906|33.9318|-86.0898|9897|Teacher, adult education|1968-06-11|401239553647|adults_50up_female_urban.json
+700-23-7718|5191043006848665|Michael|Miller|M|1418 Terri Drives|Hardy|VA|24101|37.2145|-79.8127|6132|Software engineer|1996-08-03|430900111440|adults_2550_male_urban.json
+650-98-1084|4303161799042102026|Jon|Reed|M|52410 Roman Groves Apt. 491|Seattle|WA|98102|47.6302|-122.321|837792|Research scientist (maths)|1979-12-14|560300808050|adults_2550_male_urban.json
+057-64-9288|4241913800030756|James|Hernandez|M|635 Robert Stravenue|Fairmount|GA|30139|34.4652|-84.7669|3845|IT consultant|1939-04-02|907403143513|adults_50up_male_urban.json
+586-48-1957|213123806174457|Angelica|Bryant|F|49493 Richardson Park Apt. 832|Lewisburg|TN|37091|35.4596|-86.7812|21005|Accounting technician|1974-08-25|450681215698|adults_50up_female_urban.json
+239-70-5676|4506413836702411|Amanda|Hall|F|571 William Route Suite 199|Allison Park|PA|15101|40.57|-79.9665|24292|Biomedical engineer|1980-10-24|727717710246|adults_2550_female_urban.json
+243-38-4277|375574313291214|Christopher|Owens|M|85374 Baker Crest Apt. 249|Waco|TX|76705|31.6403|-97.0963|148766|Architect|1983-06-12|915751541289|adults_2550_male_urban.json
+152-12-4067|378044206788319|Joel|Lara|M|00323 Watson Roads|Ann Arbor|MI|48103|42.2794|-83.784|158345|Chartered accountant|1987-02-25|646746156066|adults_2550_male_urban.json
+833-10-0358|2237215107029667|Jon|Reyes|M|53244 Stephenson Bypass Apt. 476|Hilton Head Island|SC|29928|32.1665|-80.7569|39852|Statistician|1997-10-21|66481931623|adults_2550_male_urban.json
+287-50-2249|6011838065787597|Jonathan|Price|M|59304 Lindsey Mountains|Queen Creek|AZ|85142|33.2848|-111.6561|120596|Senior tax professional/tax inspector|1948-12-26|843348752593|adults_50up_male_urban.json
+239-21-1641|4480396522393|Emily|Rojas|F|059 Anna Field Suite 842|Green Bay|WI|54304|44.4975|-88.0324|179116|Recycling officer|1983-11-14|98947300855|adults_2550_female_urban.json
+239-78-3585|676170593252|Mitchell|Sellers|M|02921 Yu Landing Suite 915|Bay Shore|NY|11706|40.7051|-73.243|62543|Immigration officer|1972-11-29|147414458291|adults_50up_male_urban.json
+750-56-7983|4289539264422099|Jenna|Gamble|F|95939 Sharon Divide|Cleveland|OH|44129|41.3897|-81.7351|769341|Learning disability nurse|1992-05-11|84805603866|adults_2550_female_urban.json
+356-41-2751|4570433154100676|Morgan|Costa|F|6586 Maria Turnpike Apt. 271|Memphis|TN|38119|35.0821|-89.8501|697385|Analytical chemist|2005-02-05|22741459331|young_adults_female_urban.json
+268-14-1216|346218159970624|Lisa|Hamilton|F|53368 Guerrero Hills|Port Royal|SC|29935|32.3874|-80.6844|3685|Field seismologist|2006-11-04|51951563323|young_adults_female_urban.json
+586-71-8044|4506149731032419|Kara|Wilson|F|7418 Lopez Light Suite 270|Howell|MI|48843|42.6159|-83.9248|57683|General practice doctor|1972-05-14|512989778945|adults_50up_female_urban.json
+232-35-9245|503811586935|Juan|Randall|M|793 Evans Locks Apt. 898|Summerville|SC|29485|32.9756|-80.1831|111788|Teacher, music|1962-12-17|161577842715|adults_50up_male_urban.json
+776-58-2833|4320616329451163|Kristie|Arnold|F|709 Rodriguez Drive Apt. 999|Jenison|MI|49428|42.9104|-85.8276|25420|Chiropodist|2006-02-03|119936653222|young_adults_female_urban.json
+799-13-4688|180064679970242|Jennifer|Montgomery|F|65307 Prince Brooks Suite 444|Oklahoma City|OK|73162|35.5806|-97.6419|640470|Regulatory affairs officer|1985-02-22|768190268997|adults_2550_female_urban.json
+101-30-2202|4546913736785082143|Michelle|Powell|F|33030 Williams Lake|Pittsburgh|PA|15241|40.3323|-80.081|687276|Engineer, civil (contracting)|1964-04-21|404903650217|adults_50up_female_urban.json
+518-51-2030|4357972798552411|Dominique|Hughes|F|333 Joseph Lodge|Austin|TX|78705|30.2896|-97.7396|940359|Scientific laboratory technician|1997-10-18|949273896633|adults_2550_female_urban.json
+786-88-0146|30229034944669|Samuel|Stevens|M|4896 Adrian Shore|Pittsburgh|PA|15215|40.5048|-79.9138|687276|Minerals surveyor|1993-07-20|711081043785|adults_2550_male_urban.json
+624-37-4891|4715454443283095|Jennifer|Flores|F|074 Meadows Lodge|Aston|PA|19014|39.8643|-75.4332|21206|Network engineer|1979-03-15|41818945944|adults_2550_female_urban.json
+726-74-3112|348758428241727|Natalie|Hardy|F|513 Walker Well|Gilmer|TX|75644|32.7246|-94.9714|21222|Information systems manager|1996-11-02|865094342411|adults_2550_female_urban.json
+381-34-9594|4170999173816846021|Brenda|Gonzalez|F|725 Kimberly Oval Suite 250|Scottsdale|AZ|85251|33.4936|-111.9167|268597|Accountant, chartered management|1967-04-10|302589264556|adults_50up_female_urban.json
+780-22-9442|4129666676008358|Tiffany|Mcclain|F|03354 Curtis Parkway|Encino|CA|91436|34.151|-118.4882|41270|Theatre stage manager|1986-02-15|181703380754|adults_2550_female_urban.json
+844-06-4886|4898562575326033234|Nicholas|Lawrence|M|50648 Brittney Causeway|Salem|OR|97305|44.9961|-122.9124|249657|Clinical cytogeneticist|2009-03-22|921930052878|young_adults_male_urban.json
+050-89-1898|6561847230461842|Marcus|Haynes|M|89141 Tyler Rest Apt. 483|Redwood City|CA|94062|37.4245|-122.296|104429|Materials engineer|1964-09-02|449697836618|adults_50up_male_urban.json
+165-06-8981|30375300119724|Tiffany|Chan|F|143 Hinton Hill|Mc Kenzie|TN|38201|36.1272|-88.5134|10093|Geneticist, molecular|1953-01-18|53533663636|adults_50up_female_urban.json
+833-23-0647|4561100225579415521|Brian|Ross|M|6762 David Stream Apt. 216|Fountain Valley|CA|92708|33.7102|-117.9503|56004|Therapeutic radiographer|1965-05-25|882541368367|adults_50up_male_urban.json
+695-57-2970|3559027716701455|Adam|Oneill|M|588 Ryan Stream|Cleveland|OH|44134|41.3853|-81.7044|769341|Fish farm manager|1964-05-11|380026994241|adults_50up_male_urban.json
+693-83-6306|4028772175354087|Courtney|Schneider|F|17797 Melissa Mission Suite 170|Euless|TX|76040|32.8264|-97.0972|60449|Civil engineer, contracting|1975-08-01|452704326218|adults_50up_female_urban.json
+571-71-0003|2720948837550370|Gary|Saunders|M|571 Katherine Forges Apt. 554|Los Angeles|CA|90061|33.9245|-118.2716|2383912|Sports development officer|1982-03-21|410263801993|adults_2550_male_urban.json
+109-06-2690|30261493316378|Roger|Lee|M|60917 Barrett Parkways Apt. 708|Coos Bay|OR|97420|43.2151|-124.1984|27473|Art therapist|1985-11-21|920981907761|adults_2550_male_urban.json
+495-66-2904|3521699586693460|Victor|Waller|M|26984 Joseph Plaza Apt. 339|Massapequa|NY|11758|40.6682|-73.4588|53804|Horticultural therapist|1960-11-28|380906095118|adults_50up_male_urban.json
+136-91-2914|180015879968469|Robert|Mills|M|2003 Christensen Estates|Waterbury Center|VT|05677|44.3828|-72.708|2232|Historic buildings inspector/conservation officer|1964-11-16|277813046063|adults_50up_male_rural.json
+860-08-4836|4571983863842|Melissa|Williams|F|6580 Julia Flats Suite 359|Bolingbrook|IL|60440|41.6976|-88.0873|73374|Sports coach|1972-12-24|664596582306|adults_50up_female_urban.json
+795-93-3171|4212281606484229407|Erin|Mckinney|F|25909 Henry Ports|Eureka|CA|95503|40.7592|-124.1593|48128|Statistician|1939-09-07|78847377226|adults_50up_female_urban.json
+725-41-8609|4818268861532|Sophia|Alvarado|F|4398 Barajas View Apt. 157|Springfield|VA|22152|38.7757|-77.2337|104396|Financial adviser|1961-09-04|708259419260|adults_50up_female_urban.json
+637-32-0654|4616484085887705|Elizabeth|Pearson|F|112 Courtney Fords Apt. 613|Germantown|WI|53022|43.2189|-88.1165|18920|Soil scientist|1943-11-17|772358594412|adults_50up_female_urban.json
+794-56-1182|3507501102481933|Susan|Russell|F|665 Perry Crest Apt. 919|Minersville|PA|17954|40.6904|-76.2597|4564|Armed forces technical officer|1974-03-23|935018168609|adults_50up_female_urban.json
+367-65-1739|4914766072832684246|Megan|Sloan|F|88210 Ashley Lock Apt. 435|Flint|MI|48532|43.0111|-83.803|162969|Engineer, mining|1951-06-21|993909782929|adults_50up_female_urban.json
+872-66-2334|4394312908781417|David|Gonzalez|M|5231 Harvey Fields Suite 775|Northfield|NJ|08225|39.3703|-74.5552|8659|Warehouse manager|1953-12-23|337839646089|adults_50up_male_urban.json
+599-20-9267|3556205336452575|Julie|Howard|F|8129 Meagan Walks Apt. 834|Salt Lake City|UT|84118|40.6504|-112.0054|594043|Camera operator|1976-08-05|84728646799|adults_50up_female_urban.json
+870-65-0512|3593084887256395|Nicholas|Carter|M|816 Shaw Shore Apt. 928|Granite Bay|CA|95746|38.7435|-121.1897|21460|Counselling psychologist|1975-08-19|173715194068|adults_50up_male_urban.json
+580-73-2396|3550373145303854|James|Hardin|M|51844 Nicholas Lane|Cape Girardeau|MO|63703|37.2844|-89.5715|44994|Medical secretary|1974-02-04|719783599768|adults_50up_male_urban.json
+530-33-6166|4557790827237|Angela|Schneider|F|22591 Robert Isle|Saint Cloud|MN|56303|45.5713|-94.2036|74438|Clothing/textile technologist|1991-08-25|740802473168|adults_2550_female_urban.json
+491-27-9680|4030299228092023|David|White|M|904 Jay Rest Suite 723|Avon Park|FL|33825|27.6001|-81.5015|24942|Paediatric nurse|1939-04-16|157199405309|adults_50up_male_urban.json
+841-99-2980|3525799136621031|Kelly|Blankenship|F|91279 Natalie Place Apt. 172|Centreville|MD|21617|39.0564|-76.045|9907|Toxicologist|1965-10-28|908554315130|adults_50up_female_urban.json
+794-87-7070|180050863765993|Brent|Anderson|M|14986 Lopez Station Apt. 981|Houston|TX|77093|29.8617|-95.3403|2906700|Scientist, product/process development|1985-01-15|412347758641|adults_2550_male_urban.json
+211-89-5176|6512694486959461|Nicole|Gutierrez|F|58874 Lane Trail Suite 213|Columbus|OH|43211|40.0118|-82.9732|783285|Product manager|1998-04-09|772162574642|adults_2550_female_urban.json
+103-28-8329|6589026012796117|Dennis|Wood|M|669 Dawson Ranch|Staunton|VA|24401|38.1574|-79.0651|35499|Barista|1965-07-03|854465343288|adults_50up_male_urban.json
+656-64-7193|568430988390|Christopher|Johnson|M|021 Chan Knoll|Kennewick|WA|99336|46.2109|-119.168|90153|Nutritional therapist|1971-12-18|645986493050|adults_50up_male_urban.json
+531-02-1125|2704895543937690|Aaron|Thompson|M|184 Arroyo Unions|White Lake|MI|48386|42.641|-83.4738|30135|Scientific laboratory technician|2006-10-25|283281909609|young_adults_male_urban.json
+833-74-4099|3569735779071412|James|Kramer|M|356 Black Branch|Monte Rio|CA|95462|38.4706|-123.0172|1417|General practice doctor|1980-04-20|314598870934|adults_2550_male_rural.json
+409-87-5604|2702755394237339|Nicolas|Salas|M|33952 David Common|Memphis|TN|38116|35.0303|-90.0123|697385|Research officer, government|1973-03-01|6931334095|adults_50up_male_urban.json
+878-70-0693|30595794728462|Courtney|Ray|F|678 Wayne Lock|Leonardtown|MD|20650|38.2774|-76.638|13717|Ecologist|1965-01-01|765021156073|adults_50up_female_urban.json
+472-41-0138|676336915597|Scott|Lopez|M|47955 Victor Fords Suite 556|Menominee|MI|49858|45.1343|-87.6215|12088|Health service manager|1989-08-19|199504361911|adults_2550_male_urban.json
+135-74-3745|2253866322702675|Chad|Barry|M|4489 Raymond Spurs Apt. 034|Camden|NJ|08104|39.9186|-75.1078|75683|Publishing copy|1982-06-11|695093090711|adults_2550_male_urban.json
+461-96-5484|4588450615939982450|Frederick|Dixon|M|69472 Danielle Junction Suite 996|Cleveland|OH|44128|41.4416|-81.5486|769341|Building surveyor|1975-04-11|176433442284|adults_50up_male_urban.json
+234-41-5192|4496475987622021|Nicholas|Stanley|M|26111 Kelley Burg|Cincinnati|OH|45224|39.1991|-84.5251|795220|Occupational psychologist|1971-09-10|839769111668|adults_50up_male_urban.json
+107-34-2545|2294334722820051|Shannon|Nguyen|F|8487 Tara Square Apt. 997|Woonsocket|RI|02895|41.9846|-71.5194|41186|Surveyor, rural practice|1954-10-31|577393831250|adults_50up_female_urban.json
+655-69-5074|378317456424003|Joseph|Chang|M|4780 Arroyo Neck|Sylmar|CA|91342|34.3054|-118.4322|91725|Hydrographic surveyor|1935-10-07|841852814217|adults_50up_male_urban.json
+818-38-9782|4853686632660|Connie|Miller|F|944 Gutierrez Walk|Harvard|MA|01451|42.4986|-71.5753|4747|Broadcast presenter|1997-08-24|146812320931|adults_2550_female_urban.json
+114-82-7461|3549735020802149|Debra|Espinoza|F|12073 Fisher Turnpike|Lorain|OH|44055|41.4361|-82.135|67952|Research scientist (physical sciences)|1970-11-07|412308113485|adults_50up_female_urban.json
+714-05-5411|5504618723460134|Janice|Proctor|F|037 Adriana Fords|Liverpool|NY|13090|43.1528|-76.2235|52280|Public librarian|1975-10-11|748995579879|adults_50up_female_urban.json
+331-21-0692|3547435031365028|Robert|Richards|M|00979 Nathan Corners Apt. 271|Ashland|KY|41102|38.4218|-82.7173|40470|Water engineer|1989-08-14|690457053414|adults_2550_male_urban.json
+062-46-2522|3527358573065240|Stephanie|Washington|F|487 Ashley Plains Suite 574|Canton|GA|30114|34.2505|-84.4909|85446|Tour manager|2001-01-16|948820441042|adults_2550_female_urban.json
+165-09-8703|4448570862095936|Erica|Brown|F|87829 Morris Row Suite 118|El Cerrito|CA|94530|37.9156|-122.2985|23877|Broadcast engineer|1972-11-13|915016055940|adults_50up_female_urban.json
+183-05-3311|2531096789940535|Lisa|Jones|F|717 Michael Summit|Austin|TX|78750|30.4224|-97.7967|940359|Pathologist|1985-05-31|407257502832|adults_2550_female_urban.json
+060-79-4356|213114138113867|Collin|Fox|M|288 Reese Trafficway|Perris|CA|92570|33.7852|-117.3166|106213|Technical author|1961-02-08|740271815861|adults_50up_male_urban.json
+720-86-6998|2223868528975581|Wendy|Nguyen|F|6593 Nicholas Plaza Suite 577|Sterling Heights|MI|48314|42.6124|-83.0345|129683|Occupational psychologist|1971-08-10|794569789978|adults_50up_female_urban.json
+292-77-0268|213140433504880|Kristie|Howe|F|07522 Richardson Prairie|Prattville|AL|36067|32.4715|-86.4831|46043|Fisheries officer|1991-03-06|280173576486|adults_2550_female_urban.json
+095-74-6551|3515727919409615|Richard|Weeks|M|6613 Cynthia Roads Suite 048|Roanoke|VA|24015|37.2584|-79.9807|165571|Architectural technologist|1983-03-21|594076940942|adults_2550_male_urban.json
+154-42-8232|3520679981364629|Brandi|Miller|F|641 Shaw Trail|Ballston Spa|NY|12020|43.005|-73.8486|31192|Conservator, furniture|1962-03-22|149301794538|adults_50up_female_urban.json
+573-26-7994|6011898331465915|Brian|Gutierrez|M|3559 Kayla Extension Suite 979|Paris|TX|75460|33.6581|-95.5379|34942|Dancer|2002-05-12|49136416256|young_adults_male_urban.json
+205-88-6125|4103924051477056|Daniel|Medina|M|848 Dean Divide|Calverton|NY|11933|40.9297|-72.7423|6844|Adult nurse|1993-12-11|641567640429|adults_2550_male_urban.json
+540-06-4186|4439407016451049|Sharon|Banks|F|8157 Jacob Parkway|Tulsa|OK|74129|36.1259|-95.8654|413574|Programmer, systems|1977-07-30|24534868377|adults_2550_female_urban.json
+254-68-4996|376205554384041|Shawn|Zamora|M|432 Prince Shoals|Lawrenceville|GA|30044|33.9418|-84.0706|228867|Copywriter, advertising|1970-05-09|799240993760|adults_50up_male_urban.json
+534-87-3727|6011926495782328|Kevin|Sutton|M|48262 Lonnie Point|Stratford|CT|06614|41.216|-73.1304|51382|Site engineer|1968-01-01|794348195155|adults_50up_male_urban.json
+189-41-2385|3556647423122092|Lisa|Obrien|F|330 Miller Tunnel|Millis|MA|02054|42.1669|-71.3607|7891|Publishing rights manager|1997-01-11|550331711552|adults_2550_female_urban.json
+481-92-6127|4772233060463333|Austin|Ho|M|757 Ronald Trail Apt. 965|Sebastopol|CA|95472|38.3941|-122.8433|28255|Nurse, mental health|1972-07-29|630254100367|adults_50up_male_urban.json
+550-68-0631|213177038860861|Kelli|Mccoy|F|47644 Jackson Hill|Concord|NH|03303|43.2817|-71.6595|48532|Video editor|1979-03-15|59781790776|adults_2550_female_urban.json
+530-19-7596|4181298266570277|Leslie|Marquez|F|1452 Christopher Squares|Cranford|NJ|07016|40.6554|-74.3057|22625|Production assistant, television|1988-06-23|397860311539|adults_2550_female_urban.json
+537-91-6293|3568602592222062|Elizabeth|Cross|F|2123 Cindy Glen Apt. 777|Salisbury|MD|21804|38.3508|-75.5338|68541|Speech and language therapist|1934-11-26|7762958252|adults_50up_female_urban.json
+506-31-3554|3576719903849837|Anthony|Hernandez|M|20994 Knapp Causeway Apt. 622|Austin|TX|78717|30.506|-97.7472|940359|Higher education careers adviser|2002-09-07|728474083546|young_adults_male_urban.json
+717-77-9377|213179501455617|Peter|Bridges|M|7214 Rose Pine|Wallingford|CT|06492|41.46|-72.8222|45241|Engineer, manufacturing systems|1965-07-12|230621831621|adults_50up_male_urban.json
+060-14-9362|3579469548995291|Kristine|Stone|F|2934 Aaron Burg Suite 139|Johnson|VT|05656|44.642|-72.6712|3508|Patent examiner|1943-10-28|49022933417|adults_50up_female_urban.json
+359-72-3479|676334414486|Krista|Wang|F|556 Marilyn Fields|Mt Zion|IL|62549|39.7705|-88.8659|6269|Lawyer|2000-05-11|372948439863|adults_2550_female_urban.json
+491-61-0583|4727857608495880|Alicia|Ray|F|1240 Terrell Road Apt. 996|Mason|OH|45040|39.3357|-84.3149|50627|Embryologist, clinical|1939-11-18|127110381193|adults_50up_female_urban.json
+770-40-5153|3546173574384210|Jacqueline|Johnson|F|78078 James Orchard|Honolulu|HI|96816|21.2887|-157.8006|403114|Scientist, research (physical sciences)|1944-08-14|851736505116|adults_50up_female_urban.json
+147-99-1610|213130768104091|Shelby|Cook|F|84094 Manuel Fields|Powell|OH|43065|40.1834|-83.0912|38821|Historic buildings inspector/conservation officer|1995-02-20|585303752969|adults_2550_female_urban.json
+792-57-1928|4241098813858542496|David|Jones|M|702 Thomas Spring Apt. 160|Summit|NJ|07901|40.7149|-74.3642|22806|Chartered legal executive (England and Wales)|1971-11-10|431328386041|adults_50up_male_urban.json
+722-77-9712|4954538179217176|Emily|Newman|F|3329 Durham Lock Apt. 557|Gainesville|FL|32641|29.6824|-82.2014|197025|Ranger/warden|1931-02-02|68849460206|adults_50up_female_urban.json
+116-45-7843|30245992816152|Kristi|Jones|F|769 Allen Gardens Apt. 761|League City|TX|77573|29.5173|-95.0963|71580|Librarian, public|1980-03-04|894247573582|adults_2550_female_urban.json
+606-56-7133|3583219719975810|Samantha|Thompson|F|91965 Newman Circle Apt. 329|Gilbert|AZ|85234|33.3527|-111.7809|211167|Academic librarian|1952-08-13|162165414008|adults_50up_female_urban.json
+153-58-8705|4997335494651909867|Ryan|Phelps|M|8008 Rodriguez Haven|Cleveland|OH|44104|41.4809|-81.6245|769341|Airline pilot|1970-06-27|473456755696|adults_50up_male_urban.json
+605-51-5213|3566683272386569|Brittany|Bright|F|01027 Proctor Dale|Pittsburgh|PA|15214|40.4865|-80.014|687276|Chartered accountant|1976-11-22|704963993110|adults_50up_female_urban.json
+881-59-9903|6011786876532696|Adam|Jimenez|M|846 Johnson Camp|Morrilton|AR|72110|35.1692|-92.7354|11498|Tax inspector|1948-02-24|775169734100|adults_50up_male_urban.json
+116-75-7890|3528478189137180|Rebecca|Edwards|F|8077 Berry Isle|Norfolk|VA|23513|36.8914|-76.2396|242803|Pharmacist, community|1978-07-16|880372777813|adults_2550_female_urban.json
+297-22-0579|3594079290490473|Bradley|Wagner|M|2944 Smith Creek Apt. 927|Trumbull|CT|06611|41.2564|-73.2111|36091|Merchant navy officer|2006-01-09|192448210387|young_adults_male_urban.json
+802-90-3870|30280512927668|David|Alexander|M|95041 Gary Locks|Louisville|KY|40215|38.1913|-85.7847|736284|Publishing copy|1972-11-20|520985404788|adults_50up_male_urban.json
+771-69-3829|6574286047658016|Thomas|Walsh|M|454 Lang Glens Suite 739|Orono|ME|04473|44.8865|-68.7172|10362|Engineer, broadcasting (operations)|1983-05-21|371600365664|adults_2550_male_urban.json
+707-24-5133|213101061817531|Nicholas|King|M|91093 Jean Crest|Bronx|NY|10461|40.8465|-73.841|1382480|Chartered legal executive (England and Wales)|1987-01-22|665103348898|adults_2550_male_urban.json
