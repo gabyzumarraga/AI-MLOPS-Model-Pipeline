@@ -17,22 +17,18 @@ Sparkov permite definir distintos perfiles de personas y simular transacciones c
 ## Estructura del Proyecto
 
 ```
-DS-Fraud-Detection/
+Deber #1/
 │
 ├── data/
-│   ├── generated/
-│   │   └── Sparkov_Data_Generation/   # Scripts y datos generados con Sparkov
-│   └── ...
-├── notebooks/
-│   └── 1_EDA_Sparkov.ipynb            # Notebook principal de EDA y modelado
-├── notes/
-├── prompts/
-│   └── 1_EDAprompt.md         
-│   └── 2_Presentacion.md                  
-├── reportes/
-│   └── *.html                         # Reportes y presentaciones
-├── resources/
-│   └── figures/                       # Figuras y visualizaciones
+│   ├── generated/                     # 61 archivos CSV generados
+│   └── Sparkov_Data_Generation/       # Código y recursos del generador Sparkov
+├── mlartifacts/                       # Artefactos registrados por MLflow
+├── reports/                           # Gráficos de resultados (archivos PNG)
+├── 1_FraudDetection.ipynb             # Notebook de análisis y modelado
+├── mlflow.db                          # Base de datos local de MLflow
+├── requirements.txt                  # Rangos de dependencias del proyecto
+├── requirements-lock.txt             # Versiones fijadas para reproducibilidad
+├── .gitignore
 └── README.md
 ```
 
