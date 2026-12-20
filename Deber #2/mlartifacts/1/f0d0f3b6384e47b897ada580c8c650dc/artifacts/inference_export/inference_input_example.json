@@ -1,0 +1,21 @@
+[
+  {
+    "city_pop": 564824,
+    "amt": 22.37,
+    "month": 11,
+    "day": 17,
+    "hour": 18,
+    "minute": 23,
+    "weekday": 6,
+    "is_weekend": 1,
+    "age": 62,
+    "is_outlier_amt": 0,
+    "distance_km": 62.6741383946,
+    "gender_encoded": 0,
+    "state_encoded": 26,
+    "zip_encoded": 13,
+    "job_encoded": 62,
+    "profile_encoded": 4,
+    "category_encoded": 7
+  }
+]

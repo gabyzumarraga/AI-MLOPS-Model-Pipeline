@@ -1,0 +1,10 @@
+{
+  "run_id": "f0d0f3b6384e47b897ada580c8c650dc",
+  "run_name": "XGB-SMOTE",
+  "selection_basis": "mayor F1 de validaci?n cruzada entre los runs candidatos",
+  "cv_f1": 0.9096931979719493,
+  "cv_precision": 0.9209021150807122,
+  "cv_recall": 0.8995410358565736,
+  "training_performed_during_inference": false,
+  "input_scope": "17 features num?ricas ya transformadas; no es una transacci?n cruda"
+}
