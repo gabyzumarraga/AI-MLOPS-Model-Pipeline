@@ -1,0 +1,8 @@
+.git
+.venv
+exports
+data
+mlartifacts
+*.db
+__pycache__
+.env

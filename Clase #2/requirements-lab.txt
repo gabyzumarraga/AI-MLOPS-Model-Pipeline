@@ -1,0 +1,4 @@
+-r requirements.txt
+mlflow>=3,<4
+dvc>=3,<4
+jupyterlab
