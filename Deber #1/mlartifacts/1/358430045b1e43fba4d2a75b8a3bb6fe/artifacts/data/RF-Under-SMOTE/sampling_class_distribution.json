@@ -1,0 +1,14 @@
+{
+  "train_original": {
+    "0": 117684,
+    "1": 1254
+  },
+  "train_after_undersample": {
+    "0": 2508,
+    "1": 1254
+  },
+  "train_after_smote": {
+    "0": 2508,
+    "1": 2508
+  }
+}

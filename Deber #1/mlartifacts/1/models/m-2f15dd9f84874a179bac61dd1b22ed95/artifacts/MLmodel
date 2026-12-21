@@ -1,0 +1,45 @@
+artifact_path: mlflow-artifacts:/1/models/m-2f15dd9f84874a179bac61dd1b22ed95/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-2f15dd9f84874a179bac61dd1b22ed95
+model_size_bytes: 5670997
+model_uuid: m-2f15dd9f84874a179bac61dd1b22ed95
+prompts: null
+run_id: 0944bb0114034ed39bd9574a1b7a7b98
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "city_pop", "required": true}, {"type": "double",
+    "name": "amt", "required": true}, {"type": "integer", "name": "month", "required":
+    true}, {"type": "integer", "name": "day", "required": true}, {"type": "integer",
+    "name": "hour", "required": true}, {"type": "integer", "name": "minute", "required":
+    true}, {"type": "integer", "name": "weekday", "required": true}, {"type": "long",
+    "name": "is_weekend", "required": true}, {"type": "integer", "name": "age", "required":
+    true}, {"type": "long", "name": "is_outlier_amt", "required": true}, {"type":
+    "double", "name": "distance_km", "required": true}, {"type": "long", "name": "gender_encoded",
+    "required": true}, {"type": "long", "name": "state_encoded", "required": true},
+    {"type": "long", "name": "zip_encoded", "required": true}, {"type": "long", "name":
+    "job_encoded", "required": true}, {"type": "long", "name": "profile_encoded",
+    "required": true}, {"type": "long", "name": "category_encoded", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-21 02:51:30.116043'

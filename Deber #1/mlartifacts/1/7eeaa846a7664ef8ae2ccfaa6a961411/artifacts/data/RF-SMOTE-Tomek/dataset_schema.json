@@ -1,0 +1,29 @@
+{
+  "source": "data/generated/*.csv",
+  "target": "is_fraud",
+  "train_rows": 118938,
+  "test_rows": 50974,
+  "features": {
+    "city_pop": "int64",
+    "amt": "float64",
+    "month": "int32",
+    "day": "int32",
+    "hour": "int32",
+    "minute": "int32",
+    "weekday": "int32",
+    "is_weekend": "int64",
+    "age": "int32",
+    "is_outlier_amt": "int64",
+    "distance_km": "float64",
+    "gender_encoded": "int64",
+    "state_encoded": "int64",
+    "zip_encoded": "int64",
+    "job_encoded": "int64",
+    "profile_encoded": "int64",
+    "category_encoded": "int64"
+  },
+  "train_class_distribution": {
+    "0": 117684,
+    "1": 1254
+  }
+}
