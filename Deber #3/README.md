@@ -156,6 +156,20 @@ El test termina con error si no logra construir la imagen, cargar el release o r
 
 La ficha [MODEL_CARD.md](./MODEL_CARD.md) registra el uso previsto y excluido, el linaje y métricas del release, los riesgos de datos sintéticos y de fuga por partición, las limitaciones de evaluación y las condiciones para cualquier promoción del modelo. El modelo permanece como candidato; esta ficha no constituye aprobación para decisiones financieras automatizadas ni certifica cumplimiento normativo.
 
+### Workflows de GitHub Actions
+
+Los archivos de automatización están en `../.github/workflows`, en la raíz del repositorio:
+
+| Workflow | Cuándo se ejecuta | Qué hace y qué evidencia conserva |
+|---|---|---|
+| [ci-fraud-deber3.yml](../.github/workflows/ci-fraud-deber3.yml) | En `push` y `pull_request` hacia `main`, si cambia `Deber #3/**` o el propio workflow. | Configura Python 3.12.9, instala `requirements-serving.lock`, compila `app`, `scripts` y `tests`, y ejecuta `tests/test_contract_schema.py`. Esta prueba valida el esquema OpenAPI de `/health` y `/predict` sin cargar el modelo privado. Sube `contract.xml` como el artefacto `fraud-deber3-ci-<run_id>`, con retención de 30 días. |
+| [deploy-fraud-deber3.yml](../.github/workflows/deploy-fraud-deber3.yml) | Manualmente desde `main` (`workflow_dispatch`), proporcionando el SHA-256 del bundle privado. | Valida la configuración del entorno `production`, autentica en Google Cloud mediante Workload Identity Federation, recupera y verifica el bundle, ejecuta la suite completa, publica la imagen y despliega Cloud Run con acceso autenticado. Añade un resumen de despliegue y conserva el XML JUnit como artefacto por 30 días. |
+| [docker-image.yml](../.github/workflows/docker-image.yml) | En `push` y `pull_request` hacia `main` si cambia `Deber #3/**` o el workflow. | Construye la imagen desde el contexto y el Dockerfile de `Deber #3`; no publica en un registro ni sustituye las pruebas de contrato del workflow CI. |
+
+Para revisar la CI, abre **Actions** en GitHub, selecciona la ejecución y confirma que los pasos de compilación y prueba hayan terminado correctamente. Descarga el artefacto de esa ejecución para conservar el XML JUnit; si necesitas guardar evidencia por más de 30 días, archívalo fuera del repositorio. La presencia del YAML por sí sola no demuestra que haya ocurrido una ejecución exitosa.
+
+La CI del contrato no necesita secretos ni artefactos del modelo. No agregues credenciales, bundles privados ni pesos serializados al repositorio; el workflow de despliegue recupera el bundle desde el almacenamiento privado usando la identidad federada configurada para `production`. El directorio local `test-results/` y los pesos `.joblib` están excluidos por el [`.gitignore`](./.gitignore).
+
 ### Restaurar el Registry versionado
 
 El backend SQLite local está en `mlflow.db` y los artefactos de tracking en `mlartifacts/`. Los pesos serializados (`*.joblib` y `model.pkl`) se excluyen con `.gitignore` y no se deben versionar; la copia portable para serving se recupera desde el bundle privado descrito en **Automatización, release y evaluación**. El Registry `DS-Fraud-Detection-Deber_2`, versión `1`, corresponde al run `f0d0f3b6384e47b897ada580c8c650dc` y al alias `candidate`.
