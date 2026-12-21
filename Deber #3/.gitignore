@@ -1,2 +1,19 @@
 # Folders
 ./Sparkov_Data_Generation/
+
+# Generated bundle and benchmark output
+/.artifacts/
+/test-results/
+/.pytest_cache/
+**/__pycache__/
+
+# Model weights stay in private object storage, not Git
+**/*.joblib
+**/model.pkl
+
+# Local credentials
+/.env
+/.env.*
+**/service-account*.json
+**/*credentials*.json
+*.pem

@@ -40,7 +40,7 @@ git lfs pull
 ## Estructura del Proyecto
 
 ```
-Deber #2/
+Deber #3/
 │
 ├── app/
 │   ├── __init__.py
@@ -53,18 +53,23 @@ Deber #2/
 │   ├── inference_input_example.json
 │   ├── inference_schema.json
 │   ├── model_metadata.json
-│   └── xgb_smote_inference_pipeline.joblib
-├── mlartifacts/                       # Artefactos registrados por MLflow
+│   └── xgb_smote_inference_pipeline.joblib  # Local; excluido de Git
+├── mlartifacts/                       # Artefactos locales de MLflow
 ├── reports/                           # Gráficos de resultados (archivos PNG)
 ├── release/
 │   └── DS-Fraud-Detection-Deber_2/v1/
 │       ├── manifest.json
 │       ├── requirements-serving.lock
 │       ├── registry_model/
-│       └── xgb_smote_inference_pipeline.joblib
+│       └── xgb_smote_inference_pipeline.joblib  # Local; excluido de Git
 ├── tests/
 │   ├── test_api.py                    # Contrato y validaciones de la API
-│   └── docker_smoke.py                # Smoke test en contenedor Docker
+│   ├── test_contract_schema.py        # OpenAPI sin modelo privado
+│   ├── docker_smoke.py                # Smoke test en contenedor Docker
+│   └── benchmark_api.py               # Latencia y carga local controlada
+├── scripts/
+│   ├── release_bundle.py              # Empaquetar, verificar y restaurar release
+│   └── smoke_url.py                   # Smoke test HTTP autenticado
 ├── MODEL_CARD.md                      # Riesgos, límites y condiciones de uso
 ├── .dvc/                              # Configuración y caché local de DVC
 ├── 1_FraudDetection.ipynb             # Análisis, tracking, release y despliegue
@@ -78,6 +83,8 @@ Deber #2/
 ├── .gitignore
 └── README.md
 ```
+
+Los workflows de GitHub Actions están en la raíz del repositorio, fuera de esta carpeta: `../.github/workflows/ci-fraud-deber3.yml` y `../.github/workflows/deploy-fraud-deber3.yml`.
 
 ## Requisitos
 
@@ -93,7 +100,7 @@ Deber #2/
 
 ### Instalación y verificación sin servidor
 
-Desde la carpeta `Deber #2`, crea un entorno con Python 3.12 (el modelo fue serializado con Python 3.12.9), instala las dependencias fijadas de serving y ejecuta la prueba. `TestClient` prueba la aplicación ASGI dentro del proceso: no inicia Uvicorn ni requiere abrir un puerto HTTP.
+Desde la carpeta `Deber #3`, crea un entorno con Python 3.12 (el modelo fue serializado con Python 3.12.9), instala las dependencias fijadas de serving y ejecuta la prueba. `TestClient` prueba la aplicación ASGI dentro del proceso: no inicia Uvicorn ni requiere abrir un puerto HTTP.
 
 ```powershell
 py -3.12 -m venv .venv
@@ -130,7 +137,7 @@ python -m pytest -q
 
 ### Pruebas y gobernanza
 
-La suite automatizada de [test_api.py](./tests/test_api.py) comprueba `/health`, inferencias válidas en los máximos codificados y el rechazo HTTP 422 de códigos categóricos fuera del dominio, límites temporales inválidos, valores no finitos, monto negativo y campos adicionales. Usa `TestClient` directamente sobre la aplicación ASGI; no requiere iniciar Uvicorn ni levantar un servidor HTTP. Desde la carpeta `Deber #2`, activa el entorno creado con [requirements-serving.lock](./requirements-serving.lock) y ejecútala con:
+La suite automatizada de [test_api.py](./tests/test_api.py) comprueba `/health`, inferencias válidas en los máximos codificados y el rechazo HTTP 422 de códigos categóricos fuera del dominio, límites temporales inválidos, valores no finitos, monto negativo y campos adicionales. Usa `TestClient` directamente sobre la aplicación ASGI; no requiere iniciar Uvicorn ni levantar un servidor HTTP. Desde la carpeta `Deber #3`, activa el entorno creado con [requirements-serving.lock](./requirements-serving.lock) y ejecútala con:
 
 ```powershell
 python -m pytest -q tests/test_api.py
@@ -139,7 +146,7 @@ python -m pytest -q tests/test_api.py
 La prueba carga el artefacto serializado con scikit-learn 1.7.2; por ello, ejecútala con el entorno fijado y no con un entorno global que pueda tener otra versión de scikit-learn.
 Validación realizada en un entorno temporal instalado desde el lock: **13 passed** con scikit-learn 1.7.2. Persisten 2 advertencias deprecadas de OpenTelemetry y Starlette/httpx; no se reportaron advertencias de incompatibilidad del modelo.
 
-El [smoke test Docker](./tests/docker_smoke.py) construye la imagen, inicia un contenedor aislado en un puerto local disponible, valida `/health` y `/predict` con el ejemplo exportado y elimina el contenedor e imagen temporales al terminar. Requiere Docker Desktop activo. Desde la carpeta `Deber #2`, ejecútalo con el mismo Python:
+El [smoke test Docker](./tests/docker_smoke.py) construye la imagen, inicia un contenedor aislado en un puerto local disponible, valida `/health` y `/predict` con el ejemplo exportado y elimina el contenedor e imagen temporales al terminar. Requiere Docker Desktop activo. Desde la carpeta `Deber #3`, ejecútalo con el mismo Python:
 
 ```powershell
 python .\tests\docker_smoke.py
@@ -151,9 +158,9 @@ La ficha [MODEL_CARD.md](./MODEL_CARD.md) registra el uso previsto y excluido, e
 
 ### Restaurar el Registry versionado
 
-El backend SQLite del proyecto está en `mlflow.db` y los artefactos en `mlartifacts/`. Versiona ambos junto con el release: no inicialices una base nueva si necesitas resolver los mismos IDs. El Registry `DS-Fraud-Detection-Deber_2`, versión `1`, corresponde al run `f0d0f3b6384e47b897ada580c8c650dc` y al alias `candidate`.
+El backend SQLite local está en `mlflow.db` y los artefactos de tracking en `mlartifacts/`. Los pesos serializados (`*.joblib` y `model.pkl`) se excluyen con `.gitignore` y no se deben versionar; la copia portable para serving se recupera desde el bundle privado descrito en **Automatización, release y evaluación**. El Registry `DS-Fraud-Detection-Deber_2`, versión `1`, corresponde al run `f0d0f3b6384e47b897ada580c8c650dc` y al alias `candidate`.
 
-Desde la carpeta `Deber #2`, inicia el servidor contra esos archivos:
+Desde la carpeta `Deber #3`, inicia el servidor contra esos archivos:
 
 ```powershell
 mlflow server --backend-store-uri "sqlite:///mlflow.db" --registry-store-uri "sqlite:///mlflow.db" --serve-artifacts --artifacts-destination ".\mlartifacts" --host 127.0.0.1 --port 5000
@@ -170,12 +177,12 @@ La referencia `models:/DS-Fraud-Detection-Deber_2/1` se verificó a través de e
 
 ### Levantar el contenedor y usar FastAPI
 
-Con Docker Desktop en ejecución, desde la carpeta `Deber #2` construye la imagen e inicia el servicio:
+Con Docker Desktop en ejecución, desde la carpeta `Deber #3` construye la imagen e inicia el servicio:
 
 ```powershell
 docker build -t ds-fraud-api:latest .
-docker run -d --name deber2-fraud-api -p 8001:8000 ds-fraud-api:latest
-docker ps --filter "name=deber2-fraud-api"
+docker run -d --name deber3-fraud-api -p 8001:8000 ds-fraud-api:latest
+docker ps --filter "name=deber3-fraud-api"
 ```
 
 Para una verificación automatizada y autocontenida que también comprueba `POST /predict`, usa `python .\tests\docker_smoke.py` como se describe en **Pruebas y gobernanza**.
@@ -183,8 +190,8 @@ Para una verificación automatizada y autocontenida que también comprueba `POST
 La API queda disponible en `http://127.0.0.1:8001`; la interfaz interactiva de FastAPI está en `http://127.0.0.1:8001/docs`. Si ya existe un contenedor con ese nombre y se desea recrearlo, deténlo y elimínalo antes de ejecutar `docker run`:
 
 ```powershell
-docker stop deber2-fraud-api
-docker rm deber2-fraud-api
+docker stop deber3-fraud-api
+docker rm deber3-fraud-api
 ```
 
 #### Endpoints de inferencia
@@ -249,7 +256,7 @@ $transaction = (Get-Content .\exports\inference_input_example.json -Raw | Conver
 Invoke-RestMethod -Uri "http://127.0.0.1:8001/predict" -Method Post -ContentType "application/json" -Body ($transaction | ConvertTo-Json -Depth 10)
 ```
 
-## Evidencias del Deber 2
+## Evidencias del Deber 3
 
 | Criterio | Archivos y resultados |
 |---|---|
@@ -259,12 +266,13 @@ Invoke-RestMethod -Uri "http://127.0.0.1:8001/predict" -Method Post -ContentType
 | Docker | [Dockerfile](./Dockerfile) · [Smoke test](./tests/docker_smoke.py) · [Lock de serving](./requirements-serving.lock) · [Lock incluido en el release](./release/DS-Fraud-Detection-Deber_2/v1/requirements-serving.lock) |
 | Reportes | [Ejecuciones MLflow](./reports/1.Ejecuciones.png) · [RF-SMOTE](./reports/2.RF_SMOTE.png) · [RF-SMOTE-Tomek](./reports/2.RF_SMOTE_TOMEK.png) · [RF-Under-SMOTE](./reports/2.RF_UNDER_SMOTE.png) · [XGB-SMOTE](./reports/3.XGB_SMOTE.png) · [XGB-SMOTE-Tomek](./reports/3.XGB_SMOTE_TOMEK.png) · [XGB-Under-SMOTE](./reports/3.XGB_UNDER_SMOTE.png) · [Logs Docker](./reports/4.Docker_Logs.png) · [Documentación API](./reports/5.APIs.png) |
 | Pruebas y gobernanza | [Prueba sin servidor](./tests/test_api.py) · [Ficha del modelo](./MODEL_CARD.md) · Las tres peticiones HTTP y su tabla comparativa están en la sección **Despliegue** del [notebook](./1_FraudDetection.ipynb). |
+| CI/CD y rendimiento | [Workflow CI](../.github/workflows/ci-fraud-deber3.yml) · [Workflow CD](../.github/workflows/deploy-fraud-deber3.yml) · [Empaquetado/verificación del release](./scripts/release_bundle.py) · [Prueba de contrato sin modelo privado](./tests/test_contract_schema.py) · [Benchmark local controlado](./tests/benchmark_api.py) |
 
 ## Notas y Comandos Útiles
 
 - Pipeline reproducible
 ```bash
-cd "C:\Users\gabyz\Downloads\AI-MLOPS-Model-Pipeline\Deber #1"
+cd "C:\Users\gabyz\Downloads\AI-MLOPS-Model-Pipeline\Deber #3"
 mlflow server --backend-store-uri sqlite:///mlflow.db --artifacts-destination .\mlartifacts --host 127.0.0.1 --port 5000```
 
 - Se recomienda monitorear recursos al ejecutar procesos pesados. Comandos útiles:
@@ -289,3 +297,136 @@ mlflow server --backend-store-uri sqlite:///mlflow.db --artifacts-destination .\
 ## Uso de inteligencia artificial generativa
 
 Se utilizó IA generativa como apoyo para estructurar el código, preparar visualizaciones, y revisar la metodología.
+
+## Automatización, release y evaluación
+
+La automatización sigue el patrón del [Laboratorio de Semana 3](../Clase%20%233/03_Laboratorio_Semana3_Actualizado.ipynb), adaptado al release existente `DS-Fraud-Detection-Deber_2/v1`. La configuración de CI/CD ya está en el repositorio, pero **no se ejecutó contra GitHub Actions ni se desplegó en un proveedor de nube**. No hay un servicio externo, objeto GCS ni digest de imagen de registro que se pueda reportar.
+
+### Release, hashes y linaje
+
+El release contiene el modelo, su manifiesto, el lock de serving, el esquema y el ejemplo de inferencia. [release_bundle.py](./scripts/release_bundle.py) comprueba primero los SHA-256 del manifiesto, modelo y dependencias; produce un ZIP con rutas estables; y vuelve a verificar el ZIP antes de darlo por válido. El bundle queda en `.artifacts/`, ignorado por Git. Los pesos `*.joblib` y `registry_model/model.pkl` también están excluidos del repositorio; no se deben subir credenciales, tokens ni archivos de claves.
+
+Desde PowerShell, en la carpeta `Deber #3`:
+
+```powershell
+py -3.12 scripts\release_bundle.py build
+$bundle = ".artifacts\fraud-detection-v1.zip"
+$bundleSha = (Get-FileHash $bundle -Algorithm SHA256).Hash.ToLowerInvariant()
+py -3.12 scripts\release_bundle.py verify --bundle $bundle --sha256 $bundleSha
+```
+
+Para publicar el bundle, configura `RELEASE_BUCKET` con un bucket privado ya creado. Comprueba en Cloud Storage que tenga **Public Access Prevention** y **Uniform bucket-level access** activos; autentícate con una identidad autorizada y sube con precondición de no sobrescritura:
+
+```powershell
+$env:RELEASE_BUCKET = "<bucket-privado-autorizado>"
+gcloud storage cp $bundle "gs://$env:RELEASE_BUCKET/releases/$bundleSha.zip" --if-generation-match=0
+gcloud storage objects describe "gs://$env:RELEASE_BUCKET/releases/$bundleSha.zip"
+```
+
+Esta publicación no se ejecutó; el hash abajo identifica el ZIP local generado, no un objeto confirmado en GCS. Para recuperarlo, descarga el objeto y exige el mismo SHA antes de extraerlo:
+
+```powershell
+gcloud storage cp "gs://$env:RELEASE_BUCKET/releases/$bundleSha.zip" .artifacts\fraud-release.zip
+py -3.12 scripts\release_bundle.py restore --root . --bundle .artifacts\fraud-release.zip --sha256 $bundleSha
+```
+
+El linaje registrado en `manifest.json` enlaza el modelo versión `1`, alias `candidate`, run MLflow `f0d0f3b6384e47b897ada580c8c650dc`, el hash del modelo y el manifiesto SHA-256 de los 61 archivos de datos. El identificador del run y los hashes permiten relacionar datos, modelo, bundle y futuras imágenes sin publicar los pesos.
+
+| Elemento | Evidencia actual |
+|---|---|
+| Versión del modelo | `DS-Fraud-Detection-Deber_2`, versión `1` |
+| SHA-256 de `manifest.json` | `f9aed9c0faffaccc87cc3bc8827ff18b694e140f773c9c6fe9679bd006115df8` |
+| SHA-256 del modelo | `b00cd0fd07978233afc56aa532a83a0eccd394369ab37475732a16e745e1463c` |
+| SHA-256 del bundle ZIP local | `7b9827b27f24906407f3433f2fe349e908d24a2e28925fbeffc0ea472334fbe1` |
+| Digest de imagen en Artifact Registry | Pendiente: no se publicó una imagen en un registro |
+| URL de servicio de nube | No existe: no se desplegó el servicio |
+
+### GitHub Actions: CI y CD
+
+1. Sube el código, tests y workflows a GitHub; confirma que pesos, bundles, credenciales y tokens no estén en el commit.
+2. El workflow [ci-fraud-deber3.yml](../.github/workflows/ci-fraud-deber3.yml) se activa en `push` y `pull_request` a `main`. Instala el lock, compila `app`, `scripts` y `tests`, y valida el contrato OpenAPI sin descargar el modelo privado. Guarda el XML JUnit como artifact de la ejecución para conservar la evidencia.
+3. En Google Cloud crea un pool/proveedor de **Workload Identity Federation** y restringe su condición al repositorio y la rama `main`. Vincula el principal federado con la cuenta de despliegue; no crees ni guardes una clave JSON de service account en GitHub.
+4. Crea el environment `production` en GitHub y configura estas variables (no son secretos): `GCP_PROJECT_ID`, `GCP_REGION`, `RELEASE_BUCKET`, `ARTIFACT_REGISTRY_REPOSITORY`, `CLOUD_RUN_SERVICE`, `RUNTIME_SERVICE_ACCOUNT`, `WIF_PROVIDER` y `DEPLOY_SERVICE_ACCOUNT`. Protege el environment con aprobación de un revisor.
+5. Asigna permisos mínimos y acotados: lectura de objetos al bucket, escritura en el repositorio Artifact Registry, permisos de despliegue Cloud Run, `Service Account User` sobre la cuenta runtime y `Service Account Token Creator` sobre la cuenta de despliegue solo para emitir el token del smoke test. Restringe WIF al repo/branch. Concede `roles/run.invoker` a la cuenta de despliegue para el smoke test y al docente autorizado; nunca a `allUsers`.
+6. Publica el bundle desde una identidad autorizada, copia su SHA-256 exacto y ejecuta manualmente [deploy-fraud-deber3.yml](../.github/workflows/deploy-fraud-deber3.yml) desde `main`. El workflow recupera y verifica el bundle, corre la suite completa, construye y publica la imagen, captura su digest y despliega Cloud Run con autenticación requerida. Registra hash, digest, revisión previa (si existe) y URL privada en el resumen; conserva el JUnit como artifact.
+
+El workflow CD es una plantilla operativa pendiente de variables, permisos y aprobación. **No se ha ejecutado**, por lo que la URL del docente, la ejecución de GitHub Actions y el digest de registro aún no existen. Cuando haya despliegue, se debe dar al docente acceso autenticado con su identidad autorizada y `roles/run.invoker`; no publicar tokens ni habilitar acceso anónimo.
+
+### Arquitectura híbrida
+
+```mermaid
+flowchart LR
+    subgraph Local["Entorno local (implementado)"]
+        N["Notebook: análisis y selección"]
+        M["MLflow: run y Registry"]
+        R["Release v1 + manifiesto"]
+        P["Empaquetar y validar SHA-256"]
+        D["FastAPI en Docker :8001"]
+        N --> M --> R --> P
+        R --> D
+    end
+
+    subgraph GitHub["GitHub (workflows configurados; pendientes de ejecución)"]
+        Repo["Código, tests y YAML<br/>sin pesos ni secretos"]
+        CI["CI: contrato en push/PR"]
+        CD["CD manual: WIF + verificación"]
+        Repo --> CI
+        Repo --> CD
+    end
+
+    subgraph Cloud["Proveedor cloud (destino propuesto; no desplegado)"]
+        GCS["Bucket privado<br/>bundle por SHA-256"]
+        AR["Artifact Registry<br/>imagen por digest"]
+        CR["Cloud Run privado<br/>acceso por IAM"]
+        GCS --> CD
+        CD --> AR --> CR
+    end
+
+    P -. "publicación pendiente" .-> GCS
+    CI -. "sin artefactos privados" .-> Repo
+    classDef pending fill:#fff,stroke:#777,stroke-dasharray:5 5;
+    class GCS,AR,CR pending;
+```
+
+Las cajas punteadas representan arquitectura objetivo, no recursos actualmente creados. La inferencia demostrada y medida es local; no se presenta como servicio accesible desde Internet.
+
+### Pruebas, smoke test y carga controlada
+
+| Validación local | Resultado |
+|---|---|
+| Suite `pytest` | **14 passed, 2 advertencias deprecadas** dentro del contenedor Python 3.12.9 con `requirements-serving.lock`. El Python global tenía scikit-learn 1.6.1 y generaba 27 advertencias de compatibilidad; la ejecución fijada no reportó ese desajuste. |
+| Smoke test del contenedor | **OK**, `/health` reportó `model_version=1`; `/predict` devolvió clase `0` y probabilidad `0.000847`. |
+| Bundle | ZIP construido, verificado por hash y restaurado en un directorio temporal; versión `1`, 13 archivos incluyendo el manifiesto. |
+| Carga local | 12 solicitudes por escenario, 1 solicitud de calentamiento excluida de las métricas; concurrencias 1 y 4; **0 errores**. |
+
+El benchmark reproducible está en [benchmark_api.py](./tests/benchmark_api.py). Construye e inicia el contenedor en un puerto local temporal, ejecuta la medición y deténlo al terminar:
+
+```powershell
+docker build -t ds-fraud-api:latest .
+docker run --rm -d --name fraud-deber3-benchmark -p 18001:8000 ds-fraud-api:latest
+py -3.12 tests\benchmark_api.py --url http://127.0.0.1:18001 --requests 12 --concurrency 1 4
+docker stop fraud-deber3-benchmark
+```
+
+| Concurrencia | Solicitudes | Errores | Latencia media | p50 | p95 | Rendimiento |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 12 | 0 | 57.27 ms | 56.49 ms | 66.65 ms | 17.41 req/s |
+| 4 | 12 | 0 | 45.42 ms | 49.25 ms | 57.15 ms | 78.17 req/s |
+
+Es una prueba pequeña de un solo ejemplo y una máquina local; no es una prueba de capacidad, SLA ni estimación de rendimiento en nube. No se midieron costos por solicitud ni comportamiento con varias instancias.
+
+### Costos, endpoint y rollback
+
+No se desplegó en ninguna nube de proveedor y no se incurrió en costos de nube. El endpoint de la prueba fue local (`http://127.0.0.1:18001`), no es una URL del docente. La URL externa y la identidad autorizada solo podrán documentarse tras un despliegue aprobado; el servicio debe permanecer privado.
+
+Antes de cada despliegue, guarda la revisión activa y el digest actual. Si falla el smoke test o la revisión presenta errores, reasigna todo el tráfico a la revisión anterior verificada:
+
+```bash
+gcloud run revisions list --service "$CLOUD_RUN_SERVICE" \
+  --project "$GCP_PROJECT_ID" --region "$GCP_REGION"
+gcloud run services update-traffic "$CLOUD_RUN_SERVICE" \
+  --project "$GCP_PROJECT_ID" --region "$GCP_REGION" \
+  --to-revisions "$PREVIOUS_REVISION=100"
+```
+
+Después valida `/health` y `/predict` con identidad autorizada y confirma la versión del manifiesto restaurado. En despliegues posteriores, el workflow conserva la revisión anterior para esta operación; el primer despliegue no tiene revisión previa. **No hace rollback automático**. En el estado actual no hay revisión cloud a la cual volver.

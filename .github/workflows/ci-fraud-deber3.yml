@@ -1,0 +1,53 @@
+name: Fraud Detection Deber 3 - CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Deber #3/**'
+      - '.github/workflows/ci-fraud-deber3.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'Deber #3/**'
+      - '.github/workflows/ci-fraud-deber3.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 'Deber #3'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.9'
+          cache: pip
+          cache-dependency-path: 'Deber #3/requirements-serving.lock'
+
+      - name: Install serving dependencies
+        run: python -m pip install -r requirements-serving.lock
+
+      - name: Compile application and tests
+        run: python -m compileall -q app scripts tests
+
+      - name: Test API contract without private model files
+        run: |
+          mkdir -p test-results
+          python -m pytest -q tests/test_contract_schema.py --junitxml=test-results/contract.xml
+
+      - name: Preserve CI evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fraud-deber3-ci-${{ github.run_id }}
+          path: 'Deber #3/test-results/contract.xml'
+          if-no-files-found: warn
+          retention-days: 30

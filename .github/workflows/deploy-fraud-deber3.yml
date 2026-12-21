@@ -1,0 +1,184 @@
+name: Fraud Detection Deber 3 - Deploy approved release
+
+on:
+  workflow_dispatch:
+    inputs:
+      bundle_sha256:
+        description: SHA-256 del bundle privado previamente publicado en GCS
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    defaults:
+      run:
+        working-directory: 'Deber #3'
+    env:
+      GCP_PROJECT_ID: ${{ vars.GCP_PROJECT_ID }}
+      GCP_REGION: ${{ vars.GCP_REGION }}
+      RELEASE_BUCKET: ${{ vars.RELEASE_BUCKET }}
+      ARTIFACT_REGISTRY_REPOSITORY: ${{ vars.ARTIFACT_REGISTRY_REPOSITORY }}
+      CLOUD_RUN_SERVICE: ${{ vars.CLOUD_RUN_SERVICE }}
+      RUNTIME_SERVICE_ACCOUNT: ${{ vars.RUNTIME_SERVICE_ACCOUNT }}
+      WIF_PROVIDER: ${{ vars.WIF_PROVIDER }}
+      DEPLOY_SERVICE_ACCOUNT: ${{ vars.DEPLOY_SERVICE_ACCOUNT }}
+      BUNDLE_SHA256: ${{ inputs.bundle_sha256 }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate release and cloud configuration
+        shell: bash
+        run: |
+          for name in GCP_PROJECT_ID GCP_REGION RELEASE_BUCKET ARTIFACT_REGISTRY_REPOSITORY CLOUD_RUN_SERVICE RUNTIME_SERVICE_ACCOUNT WIF_PROVIDER DEPLOY_SERVICE_ACCOUNT; do
+            if [[ -z "${!name}" ]]; then
+              echo "::error::Falta configurar la variable de entorno production: $name"
+              exit 1
+            fi
+          done
+          if [[ ! "$BUNDLE_SHA256" =~ ^[0-9a-f]{64}$ ]]; then
+            echo "::error::bundle_sha256 debe ser un SHA-256 hexadecimal en minúsculas."
+            exit 1
+          fi
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.9'
+          cache: pip
+          cache-dependency-path: 'Deber #3/requirements-serving.lock'
+
+      - name: Authenticate to Google Cloud using Workload Identity Federation
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ env.WIF_PROVIDER }}
+          service_account: ${{ env.DEPLOY_SERVICE_ACCOUNT }}
+
+      - name: Set up Google Cloud CLI
+        uses: google-github-actions/setup-gcloud@v2
+
+      - name: Retrieve, verify, and restore private release
+        shell: bash
+        run: |
+          mkdir -p .artifacts
+          gcloud storage cp \
+            "gs://${RELEASE_BUCKET}/releases/${BUNDLE_SHA256}.zip" \
+            .artifacts/fraud-release.zip
+          python scripts/release_bundle.py restore \
+            --root . \
+            --bundle .artifacts/fraud-release.zip \
+            --sha256 "$BUNDLE_SHA256"
+
+      - name: Install serving dependencies and run full tests
+        run: |
+          python -m pip install -r requirements-serving.lock
+          mkdir -p test-results
+          python -m pytest -q --junitxml=test-results/deploy.xml
+
+      - name: Authenticate Docker to Artifact Registry
+        run: gcloud auth configure-docker "${GCP_REGION}-docker.pkg.dev" --quiet
+
+      - name: Capture current revision for rollback
+        id: previous
+        shell: bash
+        run: |
+          services="$(gcloud run services list \
+            --project="$GCP_PROJECT_ID" \
+            --region="$GCP_REGION" \
+            --format='value(metadata.name)')"
+          revision=""
+          if printf '%s\n' "$services" | grep -Fxq "$CLOUD_RUN_SERVICE"; then
+            revision="$(gcloud run services describe "$CLOUD_RUN_SERVICE" \
+              --project="$GCP_PROJECT_ID" \
+              --region="$GCP_REGION" \
+              --format='value(status.latestReadyRevisionName)')"
+            if [[ -z "$revision" ]]; then
+              echo "::error::El servicio existe pero no tiene una revisión lista."
+              exit 1
+            fi
+          else
+            echo "::notice::Primer despliegue: aún no hay revisión previa para rollback."
+          fi
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+
+      - name: Build, publish, and capture immutable image digest
+        id: image
+        shell: bash
+        run: |
+          image="${GCP_REGION}-docker.pkg.dev/${GCP_PROJECT_ID}/${ARTIFACT_REGISTRY_REPOSITORY}/fraud-detection:${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          docker build --tag "$image" .
+          docker push "$image"
+          digest="$(docker inspect --format='{{index .RepoDigests 0}}' "$image")"
+          if [[ ! "$digest" =~ @sha256:[[:xdigit:]]{64}$ ]]; then
+            echo "::error::No se obtuvo un digest inmutable de Artifact Registry."
+            exit 1
+          fi
+          echo "digest=$digest" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy private Cloud Run revision by digest
+        env:
+          IMAGE_DIGEST: ${{ steps.image.outputs.digest }}
+        run: |
+          gcloud run deploy "$CLOUD_RUN_SERVICE" \
+            --image="$IMAGE_DIGEST" \
+            --project="$GCP_PROJECT_ID" \
+            --region="$GCP_REGION" \
+            --service-account="$RUNTIME_SERVICE_ACCOUNT" \
+            --port=8000 \
+            --memory=1Gi \
+            --min-instances=0 \
+            --max-instances=3 \
+            --concurrency=8 \
+            --no-allow-unauthenticated \
+            --quiet
+
+      - name: Smoke test authenticated service
+        id: smoke
+        shell: bash
+        run: |
+          service_url="$(gcloud run services describe "$CLOUD_RUN_SERVICE" \
+            --project="$GCP_PROJECT_ID" \
+            --region="$GCP_REGION" \
+            --format='value(status.url)')"
+          echo "url=$service_url" >> "$GITHUB_OUTPUT"
+          identity_token="$(gcloud auth print-identity-token \
+            --impersonate-service-account="$DEPLOY_SERVICE_ACCOUNT" \
+            --audiences="$service_url")"
+          echo "::add-mask::$identity_token"
+          SERVICE_URL="$service_url" IDENTITY_TOKEN="$identity_token" \
+            python scripts/smoke_url.py
+
+      - name: Record deployment evidence
+        if: always()
+        env:
+          PREVIOUS_REVISION: ${{ steps.previous.outputs.revision }}
+          IMAGE_DIGEST: ${{ steps.image.outputs.digest }}
+          SERVICE_URL: ${{ steps.smoke.outputs.url }}
+        shell: bash
+        run: |
+          {
+            echo "## Fraud Detection Deber 3 deployment"
+            echo "- Job result: \`${{ job.status }}\`"
+            echo "- Release bundle SHA-256: \`$BUNDLE_SHA256\`"
+            echo "- Image digest: \`$IMAGE_DIGEST\`"
+            echo "- Previous revision for rollback: \`$PREVIOUS_REVISION\`"
+            if [[ -n "$SERVICE_URL" ]]; then
+              echo "- Private Cloud Run URL: $SERVICE_URL"
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Preserve deployment test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fraud-deber3-deploy-${{ github.run_id }}
+          path: 'Deber #3/test-results/deploy.xml'
+          if-no-files-found: warn
+          retention-days: 30
