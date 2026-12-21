@@ -1,0 +1,88 @@
+{
+  "model_uri": "models:/m-e90f73027f714fb09910f01099a27174",
+  "input_features": [
+    {
+      "name": "city_pop",
+      "dtype": "int64"
+    },
+    {
+      "name": "amt",
+      "dtype": "float64"
+    },
+    {
+      "name": "month",
+      "dtype": "int32"
+    },
+    {
+      "name": "day",
+      "dtype": "int32"
+    },
+    {
+      "name": "hour",
+      "dtype": "int32"
+    },
+    {
+      "name": "minute",
+      "dtype": "int32"
+    },
+    {
+      "name": "weekday",
+      "dtype": "int32"
+    },
+    {
+      "name": "is_weekend",
+      "dtype": "int64"
+    },
+    {
+      "name": "age",
+      "dtype": "int32"
+    },
+    {
+      "name": "is_outlier_amt",
+      "dtype": "int64"
+    },
+    {
+      "name": "distance_km",
+      "dtype": "float64"
+    },
+    {
+      "name": "gender_encoded",
+      "dtype": "int64"
+    },
+    {
+      "name": "state_encoded",
+      "dtype": "int64"
+    },
+    {
+      "name": "zip_encoded",
+      "dtype": "int64"
+    },
+    {
+      "name": "job_encoded",
+      "dtype": "int64"
+    },
+    {
+      "name": "profile_encoded",
+      "dtype": "int64"
+    },
+    {
+      "name": "category_encoded",
+      "dtype": "int64"
+    }
+  ],
+  "output": {
+    "fraude_predicho": "int",
+    "probabilidad_fraude": "float"
+  },
+  "preprocessing_included": [
+    "StandardScaler",
+    "SMOTE",
+    "XGBClassifier"
+  ],
+  "preprocessing_not_included": [
+    "extracci?n de variables de fecha/hora y edad",
+    "c?lculo Haversine de distance_km",
+    "umbral IQR para is_outlier_amt",
+    "codificaci?n de gender, state, zip, job, profile y category"
+  ]
+}

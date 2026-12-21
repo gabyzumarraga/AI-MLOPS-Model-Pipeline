@@ -1,0 +1,112 @@
+{
+  "best_params": {
+    "smote_tomek__sampling_strategy": "auto",
+    "clf__n_estimators": "50",
+    "clf__max_depth": "10"
+  },
+  "selected_by": "recall",
+  "candidates": [
+    {
+      "rank_recall": 1,
+      "params": {
+        "smote_tomek__sampling_strategy": "auto",
+        "clf__n_estimators": "50",
+        "clf__max_depth": "10"
+      },
+      "metrics": {
+        "accuracy": {
+          "mean": 0.985311675266864,
+          "std": 0.001090634546317832
+        },
+        "precision": {
+          "mean": 0.40964910659191556,
+          "std": 0.018806638999126896
+        },
+        "recall": {
+          "mean": 0.8772175298804781,
+          "std": 0.02042170382721658
+        },
+        "f1": {
+          "mean": 0.5579624622008117,
+          "std": 0.014248273586160268
+        },
+        "roc_auc": {
+          "mean": 0.9919431298358619,
+          "std": 0.0015662701489317188
+        },
+        "pr_auc": {
+          "mean": 0.76161548993225,
+          "std": 0.019556190597208128
+        }
+      }
+    },
+    {
+      "rank_recall": 3,
+      "params": {
+        "smote_tomek__sampling_strategy": "0.1",
+        "clf__n_estimators": "100",
+        "clf__max_depth": "12"
+      },
+      "metrics": {
+        "accuracy": {
+          "mean": 0.9958381706107599,
+          "std": 0.00042286871881317426
+        },
+        "precision": {
+          "mean": 0.8305232708472465,
+          "std": 0.02715808684539851
+        },
+        "recall": {
+          "mean": 0.7615936254980079,
+          "std": 0.030701185912977862
+        },
+        "f1": {
+          "mean": 0.7940686597098758,
+          "std": 0.02161482135609531
+        },
+        "roc_auc": {
+          "mean": 0.9964917165351617,
+          "std": 0.0007966448248625243
+        },
+        "pr_auc": {
+          "mean": 0.869881742015747,
+          "std": 0.01907194315881385
+        }
+      }
+    },
+    {
+      "rank_recall": 2,
+      "params": {
+        "smote_tomek__sampling_strategy": "0.3",
+        "clf__n_estimators": "50",
+        "clf__max_depth": "10"
+      },
+      "metrics": {
+        "accuracy": {
+          "mean": 0.9904404038054537,
+          "std": 0.00044523549210774224
+        },
+        "precision": {
+          "mean": 0.5311258181717473,
+          "std": 0.013786093409123013
+        },
+        "recall": {
+          "mean": 0.8038565737051793,
+          "std": 0.022808650463360308
+        },
+        "f1": {
+          "mean": 0.6394398747393559,
+          "std": 0.013398605141091932
+        },
+        "roc_auc": {
+          "mean": 0.9936690021434437,
+          "std": 0.0015293909655676482
+        },
+        "pr_auc": {
+          "mean": 0.8096388691270706,
+          "std": 0.02008643435784858
+        }
+      }
+    }
+  ]
+}

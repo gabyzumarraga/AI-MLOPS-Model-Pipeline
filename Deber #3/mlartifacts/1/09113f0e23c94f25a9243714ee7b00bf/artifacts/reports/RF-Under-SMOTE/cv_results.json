@@ -1,0 +1,116 @@
+{
+  "best_params": {
+    "under__sampling_strategy": "0.5",
+    "smote__k_neighbors": "5",
+    "clf__n_estimators": "200",
+    "clf__max_depth": "10"
+  },
+  "selected_by": "recall",
+  "candidates": [
+    {
+      "rank_recall": 1,
+      "params": {
+        "under__sampling_strategy": "0.5",
+        "smote__k_neighbors": "5",
+        "clf__n_estimators": "200",
+        "clf__max_depth": "10"
+      },
+      "metrics": {
+        "accuracy": {
+          "mean": 0.9675293479052067,
+          "std": 0.0032546932783115473
+        },
+        "precision": {
+          "mean": 0.23677574142590463,
+          "std": 0.01908756415074458
+        },
+        "recall": {
+          "mean": 0.9250581673306773,
+          "std": 0.013824065475584004
+        },
+        "f1": {
+          "mean": 0.3767522548336557,
+          "std": 0.025367749721604976
+        },
+        "roc_auc": {
+          "mean": 0.9891596329967143,
+          "std": 0.0021466097605984374
+        },
+        "pr_auc": {
+          "mean": 0.7427625647349839,
+          "std": 0.03781219918923907
+        }
+      }
+    },
+    {
+      "rank_recall": 3,
+      "params": {
+        "under__sampling_strategy": "0.3",
+        "smote__k_neighbors": "3",
+        "clf__n_estimators": "100",
+        "clf__max_depth": "4"
+      },
+      "metrics": {
+        "accuracy": {
+          "mean": 0.9687064049020506,
+          "std": 0.0015187200444797483
+        },
+        "precision": {
+          "mean": 0.22128246610255048,
+          "std": 0.011811352931106906
+        },
+        "recall": {
+          "mean": 0.7791330677290838,
+          "std": 0.02268257863781665
+        },
+        "f1": {
+          "mean": 0.3446170703087798,
+          "std": 0.016323918248063424
+        },
+        "roc_auc": {
+          "mean": 0.9744499026873722,
+          "std": 0.0052972847125942225
+        },
+        "pr_auc": {
+          "mean": 0.646201697056759,
+          "std": 0.02373467872477071
+        }
+      }
+    },
+    {
+      "rank_recall": 2,
+      "params": {
+        "under__sampling_strategy": "0.3",
+        "smote__k_neighbors": "5",
+        "clf__n_estimators": "50",
+        "clf__max_depth": "4"
+      },
+      "metrics": {
+        "accuracy": {
+          "mean": 0.9676217890959554,
+          "std": 0.0008652753420692774
+        },
+        "precision": {
+          "mean": 0.21523809363277469,
+          "std": 0.005473683622347814
+        },
+        "recall": {
+          "mean": 0.7823266932270915,
+          "std": 0.024801871686654667
+        },
+        "f1": {
+          "mean": 0.33754357109892713,
+          "std": 0.008041552949063478
+        },
+        "roc_auc": {
+          "mean": 0.9711794903234592,
+          "std": 0.004779289880097501
+        },
+        "pr_auc": {
+          "mean": 0.6428140103993787,
+          "std": 0.012477460031309699
+        }
+      }
+    }
+  ]
+}
