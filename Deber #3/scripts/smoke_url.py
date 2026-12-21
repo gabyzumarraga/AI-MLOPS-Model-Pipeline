@@ -51,6 +51,11 @@ def main() -> None:
         )
         prediction_response.raise_for_status()
         prediction = prediction_response.json()
+        invalid_response = client.post(
+            f"{url.rstrip('/')}/predict",
+            json={**sample, "amt": -1},
+            headers=headers,
+        )
 
     if prediction.get("model_version") != expected_version:
         raise RuntimeError("La predicción reporta una versión distinta al release.")
@@ -59,12 +64,18 @@ def main() -> None:
     probability = prediction.get("probabilidad_fraude")
     if not isinstance(probability, (int, float)) or not 0 <= probability <= 1:
         raise RuntimeError("La respuesta no contiene una probabilidad válida.")
+    if invalid_response.status_code != 422:
+        raise RuntimeError(
+            f"Se esperaba HTTP 422 para una transacción inválida; "
+            f"se recibió {invalid_response.status_code}."
+        )
 
     print(
         "Smoke test OK:",
         f"model_version={expected_version}",
         f"fraude_predicho={prediction['fraude_predicho']}",
         f"probabilidad_fraude={probability:.6f}",
+        f"invalid_http={invalid_response.status_code}",
     )
 
 

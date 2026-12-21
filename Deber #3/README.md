@@ -69,7 +69,9 @@ Deber #3/
 │   └── benchmark_api.py               # Latencia y carga local controlada
 ├── scripts/
 │   ├── release_bundle.py              # Empaquetar, verificar y restaurar release
-│   └── smoke_url.py                   # Smoke test HTTP autenticado
+│   ├── smoke_url.py                   # Smoke test HTTP autenticado
+│   ├── s3_object_store_smoke.py       # Publicar/recuperar con S3 SigV4 local
+│   └── test_local_object_store.ps1    # Levantar RustFS efímero en loopback
 ├── MODEL_CARD.md                      # Riesgos, límites y condiciones de uso
 ├── .dvc/                              # Configuración y caché local de DVC
 ├── 1_FraudDetection.ipynb             # Análisis, tracking, release y despliegue
@@ -163,12 +165,11 @@ Los archivos de automatización están en `../.github/workflows`, en la raíz de
 | Workflow | Cuándo se ejecuta | Qué hace y qué evidencia conserva |
 |---|---|---|
 | [ci-fraud-deber3.yml](../.github/workflows/ci-fraud-deber3.yml) | En `push` y `pull_request` hacia `main`, si cambia `Deber #3/**` o el propio workflow. | Configura Python 3.12, instala `requirements-serving.lock`, compila `app`, `scripts` y `tests`, y ejecuta `tests/test_contract_schema.py`. Esta prueba valida el esquema OpenAPI de `/health` y `/predict` sin cargar el modelo privado. Sube `contract.xml` como el artefacto `fraud-deber3-ci-<run_id>`, con retención de 30 días. |
-| [deploy-fraud-deber3.yml](../.github/workflows/deploy-fraud-deber3.yml) | Manualmente desde `main` (`workflow_dispatch`), proporcionando el SHA-256 del bundle privado. | Valida la configuración del entorno `production`, autentica en Google Cloud mediante Workload Identity Federation, recupera y verifica el bundle, ejecuta la suite completa, publica la imagen y despliega Cloud Run con acceso autenticado. Añade un resumen de despliegue y conserva el XML JUnit como artefacto por 30 días. |
-| [docker-image.yml](../.github/workflows/docker-image.yml) | En `push` y `pull_request` hacia `main` si cambia `Deber #3/**` o el workflow. | Construye la imagen desde el contexto y el Dockerfile de `Deber #3`; no publica en un registro ni sustituye las pruebas de contrato del workflow CI. |
+| [deploy-fraud-deber3.yml](../.github/workflows/deploy-fraud-deber3.yml) | Manualmente desde `main` (`workflow_dispatch`), proporcionando el SHA-256 del bundle privado. | Valida la configuración del entorno `production`, autentica en Google Cloud mediante Workload Identity Federation, recupera y verifica el bundle, ejecuta la suite completa, publica la imagen y despliega Cloud Run con acceso autenticado. El smoke test comprueba salud, versión, inferencia válida y HTTP 422 para una entrada inválida. Añade un resumen de despliegue y conserva el XML JUnit como artefacto por 30 días. |
 
 Para revisar la CI, abre **Actions** en GitHub, selecciona la ejecución y confirma que los pasos de compilación y prueba hayan terminado correctamente. Descarga el artefacto de esa ejecución para conservar el XML JUnit; si necesitas guardar evidencia por más de 30 días, archívalo fuera del repositorio. La presencia del YAML por sí sola no demuestra que haya ocurrido una ejecución exitosa.
 
-La CI del contrato no necesita secretos ni artefactos del modelo. No agregues credenciales, bundles privados ni pesos serializados al repositorio; el workflow de despliegue recupera el bundle desde el almacenamiento privado usando la identidad federada configurada para `production`. El directorio local `test-results/` y los pesos `.joblib` están excluidos por el [`.gitignore`](./.gitignore).
+La CI del contrato no necesita secretos ni artefactos del modelo. El build de la imagen se ejecuta en CD, después de recuperar y verificar el bundle privado; por eso no hay un workflow Docker separado en los pull requests. No agregues credenciales, bundles privados ni pesos serializados al repositorio; el workflow de despliegue recupera el bundle desde el almacenamiento privado usando la identidad federada configurada para `production`. El directorio local `test-results/` y los pesos `.joblib` están excluidos por el [`.gitignore`](./.gitignore).
 
 ### Restaurar el Registry versionado
 
@@ -314,7 +315,7 @@ Se utilizó IA generativa como apoyo para estructurar el código, preparar visua
 
 ## Automatización, release y evaluación
 
-La automatización sigue el patrón del [Laboratorio de Semana 3](../Clase%20%233/03_Laboratorio_Semana3_Actualizado.ipynb), adaptado al release existente `DS-Fraud-Detection-Deber_2/v1`. La configuración de CI/CD ya está en el repositorio, pero **no se ejecutó contra GitHub Actions ni se desplegó en un proveedor de nube**. No hay un servicio externo, objeto GCS ni digest de imagen de registro que se pueda reportar.
+La automatización sigue el patrón del [Laboratorio de Semana 3](../Clase%20%233/03_Laboratorio_Semana3_Actualizado.ipynb), adaptado al release existente `DS-Fraud-Detection-Deber_2/v1`. La CI de contrato sí se ejecutó correctamente en [GitHub Actions, run #3](https://github.com/gabyzumarraga/AI-MLOPS-Model-Pipeline/actions/runs/50735546333), incluyendo la carga del JUnit. La CD no se ejecutó ni se desplegó en un proveedor de nube; no hay servicio externo, objeto GCS ni digest de imagen de registro que reportar.
 
 ### Release, hashes y linaje
 
@@ -337,7 +338,22 @@ gcloud storage cp $bundle "gs://$env:RELEASE_BUCKET/releases/$bundleSha.zip" --i
 gcloud storage objects describe "gs://$env:RELEASE_BUCKET/releases/$bundleSha.zip"
 ```
 
-Esta publicación no se ejecutó; el hash abajo identifica el ZIP local generado, no un objeto confirmado en GCS. Para recuperarlo, descarga el objeto y exige el mismo SHA antes de extraerlo:
+#### Demostración local de almacenamiento privado S3-compatible, sin proveedor cloud
+
+Para comprobar publicación, recuperación e integridad sin desplegar recursos facturables, ejecuta el smoke test local de [RustFS](./scripts/test_local_object_store.ps1). El script crea credenciales aleatorias de un solo uso, limita el servicio a loopback, publica el bundle con S3 SigV4, lo recupera, comprueba el SHA-256, valida otra vez el ZIP y confirma que una lectura anónima se rechaza. Al terminar, detiene y elimina el contenedor efímero.
+
+Resultado observado:
+
+```text
+OBJECT_URI=s3://fraud-release-194a6fe7da/releases/7b9827b27f24906407f3433f2fe349e908d24a2e28925fbeffc0ea472334fbe1.zip
+BUNDLE_SHA256=7b9827b27f24906407f3433f2fe349e908d24a2e28925fbeffc0ea472334fbe1
+ANONYMOUS_READ_HTTP=403
+RECOVERY=verified
+```
+
+La evidencia también está en [private_object_store_smoke.txt](./reports/private_object_store_smoke.txt). Es una prueba local S3-compatible: el objeto dejó de existir al detener RustFS y **no equivale a publicar en GCS ni a tener un endpoint persistente**. No generó cargos de nube.
+
+La publicación en GCS no se ejecutó; el hash de la tabla identifica el ZIP local, no un objeto confirmado en GCS. Cuando haya bucket autorizado, la recuperación debe exigir el mismo SHA antes de extraer:
 
 ```powershell
 gcloud storage cp "gs://$env:RELEASE_BUCKET/releases/$bundleSha.zip" .artifacts\fraud-release.zip
@@ -352,6 +368,7 @@ El linaje registrado en `manifest.json` enlaza el modelo versión `1`, alias `ca
 | SHA-256 de `manifest.json` | `f9aed9c0faffaccc87cc3bc8827ff18b694e140f773c9c6fe9679bd006115df8` |
 | SHA-256 del modelo | `b00cd0fd07978233afc56aa532a83a0eccd394369ab37475732a16e745e1463c` |
 | SHA-256 del bundle ZIP local | `7b9827b27f24906407f3433f2fe349e908d24a2e28925fbeffc0ea472334fbe1` |
+| Objeto S3-compatible local | Publicación/recuperación verificadas; lectura anónima HTTP 403. Objeto efímero, no GCS. |
 | Digest de imagen en Artifact Registry | Pendiente: no se publicó una imagen en un registro |
 | URL de servicio de nube | No existe: no se desplegó el servicio |
 
@@ -409,7 +426,7 @@ Las cajas punteadas representan arquitectura objetivo, no recursos actualmente c
 | Validación local | Resultado |
 |---|---|
 | Suite `pytest` | **14 passed, 2 advertencias deprecadas** dentro del contenedor Python 3.12.9 con `requirements-serving.lock`. El Python global tenía scikit-learn 1.6.1 y generaba 27 advertencias de compatibilidad; la ejecución fijada no reportó ese desajuste. |
-| Smoke test del contenedor | **OK**, `/health` reportó `model_version=1`; `/predict` devolvió clase `0` y probabilidad `0.000847`. |
+| Smoke test local del contenedor | **OK**, `/health` reportó `model_version=1`; `/predict` válido devolvió clase `0` y probabilidad `0.000847`; una solicitud con monto negativo recibió HTTP `422`. Validado con `scripts/smoke_url.py` contra Docker local; no es una ejecución Cloud Run. |
 | Bundle | ZIP construido, verificado por hash y restaurado en un directorio temporal; versión `1`, 13 archivos incluyendo el manifiesto. |
 | Carga local | 12 solicitudes por escenario, 1 solicitud de calentamiento excluida de las métricas; concurrencias 1 y 4; **0 errores**. |
 

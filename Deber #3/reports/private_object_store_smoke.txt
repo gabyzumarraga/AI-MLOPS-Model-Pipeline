@@ -1,0 +1,14 @@
+Local S3-compatible object-store smoke test
+Date: 2026-12-21
+Backend: RustFS Docker container, bound to 127.0.0.1 with ephemeral credentials
+Cloud provider resources: none
+
+OBJECT_URI=s3://fraud-release-194a6fe7da/releases/7b9827b27f24906407f3433f2fe349e908d24a2e28925fbeffc0ea472334fbe1.zip
+BUNDLE_SHA256=7b9827b27f24906407f3433f2fe349e908d24a2e28925fbeffc0ea472334fbe1
+ANONYMOUS_READ_HTTP=403
+RECOVERY=verified
+
+The object was uploaded and downloaded using authenticated S3 SigV4 requests.
+The recovered archive passed release_bundle.py verification. The RustFS container
+and its in-memory test bucket were removed after the run; this is not a persistent
+GCS object or a cloud deployment.
