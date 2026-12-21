@@ -51,9 +51,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
-          python-version: '3.12.9'
-          cache: pip
-          cache-dependency-path: 'Deber #3/requirements-serving.lock'
+          python-version: '3.12'
 
       - name: Authenticate to Google Cloud using Workload Identity Federation
         uses: google-github-actions/auth@v3
@@ -77,6 +75,7 @@ jobs:
             --sha256 "$BUNDLE_SHA256"
 
       - name: Install serving dependencies and run full tests
+        id: deploy-tests
         run: |
           python -m pip install -r requirements-serving.lock
           mkdir -p test-results
@@ -175,10 +174,10 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Preserve deployment test evidence
-        if: always()
+        if: always() && steps.deploy-tests.outcome != 'skipped'
         uses: actions/upload-artifact@v7
         with:
           name: fraud-deber3-deploy-${{ github.run_id }}
           path: 'Deber #3/test-results/deploy.xml'
-          if-no-files-found: warn
+          if-no-files-found: ignore
           retention-days: 30
