@@ -14,6 +14,23 @@ Sparkov permite definir distintos perfiles de personas y simular transacciones c
 - Generador Sparkov: [https://github.com/namebrandon/Sparkov_Data_Generation/tree/master](https://github.com/namebrandon/Sparkov_Data_Generation/tree/master)
 - Kaggle: [https://www.kaggle.com/datasets/kartik2112/fraud-detection/data](https://www.kaggle.com/datasets/kartik2112/fraud-detection/data)
 
+
+### Resumen del conjunto analizado
+
+El conjunto consolidado contiene **169.912 transacciones** a partir de 60 archivos CSV y una tabla de **200 registros de clientes** (`customers.csv`). En la revisión del notebook no se encontraron valores faltantes ni filas duplicadas en las tablas de transacciones y clientes. Las 17 variables numéricas de entrada del modelo son variables derivadas o codificadas; la API no recibe una transacción cruda.
+
+Con `random_state=42` y estratificación por la variable objetivo, se separaron **118.938 filas para entrenamiento** y **50.974 para prueba** (70/30). La selección de modelos usa validación cruzada estratificada de cinco particiones sobre entrenamiento; no hay una partición independiente adicional de validación.
+
+## Datos y prevención de fuga
+
+### Prevención de fuga e integridad
+
+Antes del modelado se excluyen identificadores directos o de alta cardinalidad, incluidos `ssn`, `cc_num`, `acct_num`, `trans_num` y los nombres propios. El split del notebook es estratificado por transacción, no agrupado por cliente o tarjeta: por ello, conserva la proporción de fraude, pero no garantiza que todas las transacciones de un mismo cliente queden en un único subconjunto. Si se requiere medir generalización a clientes nuevos, se debe evaluar adicionalmente con una partición agrupada por cliente.
+
+La integridad de los 61 archivos de `data/generated` se verifica con SHA-256 en [generated_data_manifest.json](./exports/generated_data_manifest.json). Para cada archivo se calcula `hashlib.sha256(path.read_bytes()).hexdigest()` sobre sus bytes exactos y se registra el digest junto a su ruta relativa. El hash agregado se calcula ordenando las rutas y hasheando la secuencia UTF-8 `ruta_relativa + NUL + digest + salto de línea`. La verificación comprueba hashes individuales, cantidad de archivos y archivos faltantes, inesperados o modificados. El digest agregado actual es `e9515979bfe626b61f106f25387abe2164ea280c20db4f46cf46e94b52b5d7bb`.
+
+El seguimiento del directorio también está declarado en [generated.dvc](./data/generated.dvc). DVC conserva su propio checksum MD5 de directorio; es distinto del manifiesto SHA-256 descrito arriba.
+
 ## Estructura del Proyecto
 
 ```
@@ -93,3 +110,7 @@ mlflow server --backend-store-uri sqlite:///mlflow.db --artifacts-destination .\
 		```bash
 		echo "=== RECURSOS DEL HOST ===" && echo "CPUs: $(nproc)" && echo "Memoria Total: $(grep MemTotal /proc/meminfo | awk '{print $2/1024/1024 " GB"}')" && echo "Memoria Disponible: $(grep MemAvailable /proc/meminfo | awk '{print $2/1024/1024 " GB"}')" && echo "Uso de Memoria: $(free -m | awk 'NR==2{printf \"%.2f%%\", $3*100/$2 }')" && echo "Load Average: $(uptime | awk -F'load average:' '{print $2}')"
 		```
+
+## Uso de inteligencia artificial generativa
+
+Se utilizó IA generativa como apoyo para estructurar el código, preparar visualizaciones, y revisar la metodología.

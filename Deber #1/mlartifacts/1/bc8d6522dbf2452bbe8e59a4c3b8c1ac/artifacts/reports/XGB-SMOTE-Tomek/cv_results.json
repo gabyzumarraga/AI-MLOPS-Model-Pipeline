@@ -1,0 +1,128 @@
+{
+  "best_params": {
+    "smote_tomek__sampling_strategy": "0.1",
+    "clf__subsample": "0.8",
+    "clf__scale_pos_weight": "10",
+    "clf__n_estimators": "300",
+    "clf__max_depth": "7",
+    "clf__learning_rate": "0.01",
+    "clf__colsample_bytree": "1.0"
+  },
+  "selected_by": "recall",
+  "candidates": [
+    {
+      "rank_recall": 3,
+      "params": {
+        "smote_tomek__sampling_strategy": "0.1",
+        "clf__subsample": "1.0",
+        "clf__scale_pos_weight": "10",
+        "clf__n_estimators": "300",
+        "clf__max_depth": "10",
+        "clf__learning_rate": "0.05",
+        "clf__colsample_bytree": "0.7"
+      },
+      "metrics": {
+        "accuracy": {
+          "mean": 0.9980157734177014,
+          "std": 0.0002623923193425077
+        },
+        "precision": {
+          "mean": 0.9293104687984547,
+          "std": 0.008798043961695303
+        },
+        "recall": {
+          "mean": 0.8788111553784861,
+          "std": 0.02712940717916837
+        },
+        "f1": {
+          "mean": 0.9030926000729655,
+          "std": 0.014116856076962734
+        },
+        "roc_auc": {
+          "mean": 0.998549278811742,
+          "std": 0.0007582423346190558
+        },
+        "pr_auc": {
+          "mean": 0.9578916614492015,
+          "std": 0.00811400653908771
+        }
+      }
+    },
+    {
+      "rank_recall": 1,
+      "params": {
+        "smote_tomek__sampling_strategy": "0.1",
+        "clf__subsample": "0.8",
+        "clf__scale_pos_weight": "10",
+        "clf__n_estimators": "300",
+        "clf__max_depth": "7",
+        "clf__learning_rate": "0.01",
+        "clf__colsample_bytree": "1.0"
+      },
+      "metrics": {
+        "accuracy": {
+          "mean": 0.9814777369941823,
+          "std": 0.0011122428215411164
+        },
+        "precision": {
+          "mean": 0.3541466939553585,
+          "std": 0.015131842554663464
+        },
+        "recall": {
+          "mean": 0.9138868525896413,
+          "std": 0.013879845380121035
+        },
+        "f1": {
+          "mean": 0.510311834340525,
+          "std": 0.016627291241338375
+        },
+        "roc_auc": {
+          "mean": 0.9878274136399554,
+          "std": 0.004435616081377471
+        },
+        "pr_auc": {
+          "mean": 0.8150308348504112,
+          "std": 0.01236307925074147
+        }
+      }
+    },
+    {
+      "rank_recall": 2,
+      "params": {
+        "smote_tomek__sampling_strategy": "0.1",
+        "clf__subsample": "1.0",
+        "clf__scale_pos_weight": "10",
+        "clf__n_estimators": "200",
+        "clf__max_depth": "3",
+        "clf__learning_rate": "0.2",
+        "clf__colsample_bytree": "0.8"
+      },
+      "metrics": {
+        "accuracy": {
+          "mean": 0.9951991820179158,
+          "std": 0.00017508444443634864
+        },
+        "precision": {
+          "mean": 0.7139070824899607,
+          "std": 0.015234595546319727
+        },
+        "recall": {
+          "mean": 0.9106996015936254,
+          "std": 0.019886069936700432
+        },
+        "f1": {
+          "mean": 0.8000353245955225,
+          "std": 0.004307609722930753
+        },
+        "roc_auc": {
+          "mean": 0.9967488267496865,
+          "std": 0.0014649508723151138
+        },
+        "pr_auc": {
+          "mean": 0.9319296986216525,
+          "std": 0.014684480870909481
+        }
+      }
+    }
+  ]
+}

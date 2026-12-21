@@ -14,20 +14,59 @@ Sparkov permite definir distintos perfiles de personas y simular transacciones c
 - Generador Sparkov: [https://github.com/namebrandon/Sparkov_Data_Generation/tree/master](https://github.com/namebrandon/Sparkov_Data_Generation/tree/master)
 - Kaggle: [https://www.kaggle.com/datasets/kartik2112/fraud-detection/data](https://www.kaggle.com/datasets/kartik2112/fraud-detection/data)
 
+### Resumen del conjunto analizado
+
+El conjunto consolidado contiene **169.912 transacciones** a partir de 60 archivos CSV y una tabla de **200 registros de clientes** (`customers.csv`). En la revisión del notebook no se encontraron valores faltantes ni filas duplicadas en las tablas de transacciones y clientes. Las 17 variables numéricas de entrada del modelo son variables derivadas o codificadas; la API no recibe una transacción cruda.
+
+Con `random_state=42` y estratificación por la variable objetivo, se separaron **118.938 filas para entrenamiento** y **50.974 para prueba** (70/30). La selección de modelos usa validación cruzada estratificada de cinco particiones sobre entrenamiento; no hay una partición independiente adicional de validación.
+
+## Datos y prevención de fuga
+
+### Prevención de fuga e integridad
+
+Antes del modelado se excluyen identificadores directos o de alta cardinalidad, incluidos `ssn`, `cc_num`, `acct_num`, `trans_num` y los nombres propios. El split del notebook es estratificado por transacción, no agrupado por cliente o tarjeta: por ello, conserva la proporción de fraude, pero no garantiza que todas las transacciones de un mismo cliente queden en un único subconjunto. Si se requiere medir generalización a clientes nuevos, se debe evaluar adicionalmente con una partición agrupada por cliente.
+
+La integridad de los 61 archivos de `data/generated` se verifica con SHA-256 en [generated_data_manifest.json](./exports/generated_data_manifest.json). Para cada archivo se calcula `hashlib.sha256(path.read_bytes()).hexdigest()` sobre sus bytes exactos y se registra el digest junto a su ruta relativa. El hash agregado se calcula ordenando las rutas y hasheando la secuencia UTF-8 `ruta_relativa + NUL + digest + salto de línea`. La verificación comprueba hashes individuales, cantidad de archivos y archivos faltantes, inesperados o modificados. El digest agregado actual es `e9515979bfe626b61f106f25387abe2164ea280c20db4f46cf46e94b52b5d7bb`.
+
+El seguimiento del directorio también está declarado en [generated.dvc](./data/generated.dvc). DVC conserva su propio checksum MD5 de directorio; es distinto del manifiesto SHA-256 descrito arriba.
+
 ## Estructura del Proyecto
 
 ```
-Deber #1/
+Deber #2/
 │
+├── app/
+│   ├── __init__.py
+│   └── main.py                        # API FastAPI y contrato Pydantic
 ├── data/
-│   ├── generated/                     # 61 archivos CSV generados
-│   └── Sparkov_Data_Generation/       # Código y recursos del generador Sparkov
+│   ├── generated/                     # 60 CSV de transacciones y customers.csv
+│   └── generated.dvc                  # Descriptor DVC del directorio generado
+├── exports/
+│   ├── generated_data_manifest.json   # Hashes SHA-256 por archivo
+│   ├── inference_input_example.json
+│   ├── inference_schema.json
+│   ├── model_metadata.json
+│   └── xgb_smote_inference_pipeline.joblib
 ├── mlartifacts/                       # Artefactos registrados por MLflow
 ├── reports/                           # Gráficos de resultados (archivos PNG)
-├── 1_FraudDetection.ipynb             # Notebook de análisis y modelado
+├── release/
+│   └── DS-Fraud-Detection-Deber_2/v1/
+│       ├── manifest.json
+│       ├── requirements-serving.lock
+│       ├── registry_model/
+│       └── xgb_smote_inference_pipeline.joblib
+├── tests/
+│   └── test_api.py                    # Prueba ASGI sin servidor HTTP
+├── MODEL_CARD.md                      # Riesgos, límites y condiciones de uso
+├── .dvc/                              # Configuración y caché local de DVC
+├── 1_FraudDetection.ipynb             # Análisis, tracking, release y despliegue
+├── Dockerfile
 ├── mlflow.db                          # Base de datos local de MLflow
-├── requirements.txt                  # Rangos de dependencias del proyecto
-├── requirements-lock.txt             # Versiones fijadas para reproducibilidad
+├── requirements.txt                   # Rangos de dependencias del proyecto
+├── requirements-lock.txt              # Dependencias fijadas del análisis
+├── requirements-serving.lock          # Dependencias fijadas para la API
+├── .dockerignore
+├── .dvcignore
 ├── .gitignore
 └── README.md
 ```
@@ -42,6 +81,18 @@ Deber #1/
 - Usa JupyterLab o VS Code con el kernel del entorno instalado.
 - La celda `%load_ext cuml.accel` requiere RAPIDS y una GPU compatible.
   Sin RAPIDS, omite esa celda para ejecutar el análisis en CPU.
+
+### Instalación y verificación sin servidor
+
+Desde la carpeta `Deber #2`, crea un entorno con Python 3.12 (el modelo fue serializado con Python 3.12.9), instala las dependencias fijadas de serving y ejecuta la prueba. `TestClient` prueba la aplicación ASGI dentro del proceso: no inicia Uvicorn ni requiere abrir un puerto HTTP.
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements-serving.lock
+python -m pytest -q
+```
 
 ## Generación de Datos con Sparkov
 
@@ -68,6 +119,123 @@ Deber #1/
 3. Abre el notebook `1_FraudDetection.ipynb` en Jupyter o VS Code.
 4. Ejecuta las celdas para reproducir el análisis, visualizaciones y comparativas de modelos.
 
+### Pruebas y gobernanza
+
+La suite automatizada de [test_api.py](./tests/test_api.py) comprueba `/health`, una inferencia con una entrada válida y el rechazo de entradas inválidas (monto negativo y campo adicional) con HTTP 422. Usa `TestClient` directamente sobre la aplicación ASGI; no requiere iniciar Uvicorn ni levantar un servidor HTTP. Desde la carpeta `Deber #2`, después de instalar [requirements-serving.lock](./requirements-serving.lock), ejecútala con:
+
+```powershell
+python -m pytest -q tests/test_api.py
+```
+
+Resultado verificado en el entorno de dependencias fijadas: **1 passed**. Se reportaron 2 advertencias deprecadas procedentes de dependencias (OpenTelemetry y Starlette/httpx); no hubo fallos de pruebas.
+
+La ficha [MODEL_CARD.md](./MODEL_CARD.md) registra el uso previsto y excluido, el linaje y métricas del release, los riesgos de datos sintéticos y de fuga por partición, las limitaciones de evaluación y las condiciones para cualquier promoción del modelo. El modelo permanece como candidato; esta ficha no constituye aprobación para decisiones financieras automatizadas ni certifica cumplimiento normativo.
+
+### Reproducir el tracking
+
+Las salidas guardadas en el notebook pueden corresponder a una ejecución anterior. Para iniciar un tracking independiente, desde `Deber #2` crea un almacén local y ejecuta el servidor MLflow en una terminal:
+
+```powershell
+New-Item -ItemType Directory -Force -Path .\tracking\artifacts | Out-Null
+mlflow server --backend-store-uri "sqlite:///tracking/mlflow.db" --artifacts-destination ".\tracking\artifacts" --host 127.0.0.1 --port 5000
+```
+
+En otra terminal, configura el URI antes de abrir o reiniciar el kernel del notebook:
+
+```powershell
+$env:MLFLOW_TRACKING_URI = "http://127.0.0.1:5000"
+```
+
+El notebook usa ese URI (y, si no se define la variable, `http://127.0.0.1:5000`). Una base nueva produce nuevos identificadores de experimentos y runs; no necesariamente coincidirán con los que aparecen en las salidas guardadas.
+
+### Levantar el contenedor y usar FastAPI
+
+Con Docker Desktop en ejecución, desde la carpeta `Deber #2` construye la imagen e inicia el servicio:
+
+```powershell
+docker build -t ds-fraud-api:latest .
+docker run -d --name deber2-fraud-api -p 8001:8000 ds-fraud-api:latest
+docker ps --filter "name=deber2-fraud-api"
+```
+
+La API queda disponible en `http://127.0.0.1:8001`; la interfaz interactiva de FastAPI está en `http://127.0.0.1:8001/docs`. Si ya existe un contenedor con ese nombre y se desea recrearlo, deténlo y elimínalo antes de ejecutar `docker run`:
+
+```powershell
+docker stop deber2-fraud-api
+docker rm deber2-fraud-api
+```
+
+#### Endpoints de inferencia
+
+`GET /health` comprueba que la API cargó el release:
+
+```http
+GET http://127.0.0.1:8001/health
+```
+
+Respuesta:
+
+```json
+{"status":"ok","model_version":"1"}
+```
+
+`POST /predict` requiere las 17 variables numéricas ya derivadas y codificadas. Campos adicionales, valores fuera de rango y valores no finitos son rechazados por Pydantic con HTTP 422. Ejemplo basado en [inference_input_example.json](./exports/inference_input_example.json):
+
+```http
+POST http://127.0.0.1:8001/predict
+Content-Type: application/json
+```
+
+```json
+{
+  "city_pop": 564824,
+  "amt": 22.37,
+  "month": 11,
+  "day": 17,
+  "hour": 18,
+  "minute": 23,
+  "weekday": 6,
+  "is_weekend": 1,
+  "age": 62,
+  "is_outlier_amt": 0,
+  "distance_km": 62.6741383946,
+  "gender_encoded": 0,
+  "state_encoded": 26,
+  "zip_encoded": 13,
+  "job_encoded": 62,
+  "profile_encoded": 4,
+  "category_encoded": 7
+}
+```
+
+Respuesta de ejemplo:
+
+```json
+{
+  "fraude_predicho": 0,
+  "probabilidad_fraude": 0.0008469772292301059,
+  "model_version": "1"
+}
+```
+
+Para probar el endpoint desde PowerShell con el ejemplo exportado:
+
+```powershell
+$transaction = (Get-Content .\exports\inference_input_example.json -Raw | ConvertFrom-Json)[0]
+Invoke-RestMethod -Uri "http://127.0.0.1:8001/predict" -Method Post -ContentType "application/json" -Body ($transaction | ConvertTo-Json -Depth 10)
+```
+
+## Evidencias del Deber 2
+
+| Criterio | Archivos y resultados |
+|---|---|
+| Datos y código | [Notebook de análisis](./1_FraudDetection.ipynb) · [Descriptor DVC](./data/generated.dvc) · [Manifiesto SHA-256](./exports/generated_data_manifest.json) · [Metadatos del modelo](./exports/model_metadata.json) |
+| Linaje y release | [Manifiesto del release](./release/DS-Fraud-Detection-Deber_2/v1/manifest.json) · Registry `models:/DS-Fraud-Detection-Deber_2/1` · Run `f0d0f3b6384e47b897ada580c8c650dc` · CV F1 `0.9097` |
+| API | [FastAPI y esquema Pydantic](./app/main.py) · [Esquema de inferencia](./exports/inference_schema.json) · [Ejemplo de entrada](./exports/inference_input_example.json) |
+| Docker | [Dockerfile](./Dockerfile) · [Lock de serving](./requirements-serving.lock) · [Lock incluido en el release](./release/DS-Fraud-Detection-Deber_2/v1/requirements-serving.lock) |
+| Reportes | [Ejecuciones MLflow](./reports/1.Ejecuciones.png) · [RF-SMOTE](./reports/2.RF_SMOTE.png) · [RF-SMOTE-Tomek](./reports/2.RF_SMOTE_TOMEK.png) · [RF-Under-SMOTE](./reports/2.RF_UNDER_SMOTE.png) · [XGB-SMOTE](./reports/3.XGB_SMOTE.png) · [XGB-SMOTE-Tomek](./reports/3.XGB_SMOTE_TOMEK.png) · [XGB-Under-SMOTE](./reports/3.XGB_UNDER_SMOTE.png) · [Logs Docker](./reports/4.Docker_Logs.png) · [Documentación API](./reports/5.APIs.png) |
+| Pruebas y gobernanza | [Prueba sin servidor](./tests/test_api.py) · [Ficha del modelo](./MODEL_CARD.md) · Las tres peticiones HTTP y su tabla comparativa están en la sección **Despliegue** del [notebook](./1_FraudDetection.ipynb). |
+
 ## Notas y Comandos Útiles
 
 - Pipeline reproducible
@@ -93,3 +261,7 @@ mlflow server --backend-store-uri sqlite:///mlflow.db --artifacts-destination .\
 		```bash
 		echo "=== RECURSOS DEL HOST ===" && echo "CPUs: $(nproc)" && echo "Memoria Total: $(grep MemTotal /proc/meminfo | awk '{print $2/1024/1024 " GB"}')" && echo "Memoria Disponible: $(grep MemAvailable /proc/meminfo | awk '{print $2/1024/1024 " GB"}')" && echo "Uso de Memoria: $(free -m | awk 'NR==2{printf \"%.2f%%\", $3*100/$2 }')" && echo "Load Average: $(uptime | awk -F'load average:' '{print $2}')"
 		```
+
+## Uso de inteligencia artificial generativa
+
+Se utilizó IA generativa como apoyo para estructurar el código, preparar visualizaciones, y revisar la metodología.

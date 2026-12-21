@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!requirements-serving.lock
+!app
+!app/**
+!release
+!release/DS-Fraud-Detection-Deber_2
+!release/DS-Fraud-Detection-Deber_2/v1
+!release/DS-Fraud-Detection-Deber_2/v1/**
