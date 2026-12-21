@@ -30,6 +30,13 @@ La integridad de los 61 archivos de `data/generated` se verifica con SHA-256 en 
 
 El seguimiento del directorio también está declarado en [generated.dvc](./data/generated.dvc). DVC conserva su propio checksum MD5 de directorio; es distinto del manifiesto SHA-256 descrito arriba.
 
+El transporte y la recuperación del conjunto se hacen con **Git LFS**, como mecanismo equivalente al remoto DVC. Por eso `.dvc/config` no contiene un remoto: `generated.dvc` conserva el descriptor/checksum, mientras que los objetos de los 61 CSV se almacenan en LFS mediante `.gitattributes`. Tras clonar el repositorio, desde su raíz restaura los objetos y luego usa el notebook para verificar los hashes:
+
+```powershell
+git lfs install
+git lfs pull
+```
+
 ## Estructura del Proyecto
 
 ```
@@ -56,12 +63,13 @@ Deber #2/
 │       ├── registry_model/
 │       └── xgb_smote_inference_pipeline.joblib
 ├── tests/
-│   └── test_api.py                    # Prueba ASGI sin servidor HTTP
+│   ├── test_api.py                    # Contrato y validaciones de la API
+│   └── docker_smoke.py                # Smoke test en contenedor Docker
 ├── MODEL_CARD.md                      # Riesgos, límites y condiciones de uso
 ├── .dvc/                              # Configuración y caché local de DVC
 ├── 1_FraudDetection.ipynb             # Análisis, tracking, release y despliegue
 ├── Dockerfile
-├── mlflow.db                          # Base de datos local de MLflow
+├── mlflow.db                          # Tracking y Registry versionados de MLflow
 ├── requirements.txt                   # Rangos de dependencias del proyecto
 ├── requirements-lock.txt              # Dependencias fijadas del análisis
 ├── requirements-serving.lock          # Dependencias fijadas para la API
@@ -74,6 +82,7 @@ Deber #2/
 ## Requisitos
 
 - Python 3.11 o 3.12 recomendado.
+- Git LFS instalado para recuperar `data/generated` desde un clon.
 - Instala las dependencias de los notebooks desde la carpeta del proyecto:
   ```powershell
   python -m pip install -r requirements.txt
@@ -121,32 +130,43 @@ python -m pytest -q
 
 ### Pruebas y gobernanza
 
-La suite automatizada de [test_api.py](./tests/test_api.py) comprueba `/health`, una inferencia con una entrada válida y el rechazo de entradas inválidas (monto negativo y campo adicional) con HTTP 422. Usa `TestClient` directamente sobre la aplicación ASGI; no requiere iniciar Uvicorn ni levantar un servidor HTTP. Desde la carpeta `Deber #2`, después de instalar [requirements-serving.lock](./requirements-serving.lock), ejecútala con:
+La suite automatizada de [test_api.py](./tests/test_api.py) comprueba `/health`, inferencias válidas en los máximos codificados y el rechazo HTTP 422 de códigos categóricos fuera del dominio, límites temporales inválidos, valores no finitos, monto negativo y campos adicionales. Usa `TestClient` directamente sobre la aplicación ASGI; no requiere iniciar Uvicorn ni levantar un servidor HTTP. Desde la carpeta `Deber #2`, activa el entorno creado con [requirements-serving.lock](./requirements-serving.lock) y ejecútala con:
 
 ```powershell
 python -m pytest -q tests/test_api.py
 ```
 
-Resultado verificado en el entorno de dependencias fijadas: **1 passed**. Se reportaron 2 advertencias deprecadas procedentes de dependencias (OpenTelemetry y Starlette/httpx); no hubo fallos de pruebas.
+La prueba carga el artefacto serializado con scikit-learn 1.7.2; por ello, ejecútala con el entorno fijado y no con un entorno global que pueda tener otra versión de scikit-learn.
+Validación realizada en un entorno temporal instalado desde el lock: **13 passed** con scikit-learn 1.7.2. Persisten 2 advertencias deprecadas de OpenTelemetry y Starlette/httpx; no se reportaron advertencias de incompatibilidad del modelo.
+
+El [smoke test Docker](./tests/docker_smoke.py) construye la imagen, inicia un contenedor aislado en un puerto local disponible, valida `/health` y `/predict` con el ejemplo exportado y elimina el contenedor e imagen temporales al terminar. Requiere Docker Desktop activo. Desde la carpeta `Deber #2`, ejecútalo con el mismo Python:
+
+```powershell
+python .\tests\docker_smoke.py
+```
+
+El test termina con error si no logra construir la imagen, cargar el release o recibir una predicción con clase, probabilidad y versión válidas. Verificado localmente: `GET /health` devolvió versión `1`, `POST /predict` devolvió clase `0` y probabilidad `0.0008469772292301059`; resultado **Smoke test Docker: OK**.
 
 La ficha [MODEL_CARD.md](./MODEL_CARD.md) registra el uso previsto y excluido, el linaje y métricas del release, los riesgos de datos sintéticos y de fuga por partición, las limitaciones de evaluación y las condiciones para cualquier promoción del modelo. El modelo permanece como candidato; esta ficha no constituye aprobación para decisiones financieras automatizadas ni certifica cumplimiento normativo.
 
-### Reproducir el tracking
+### Restaurar el Registry versionado
 
-Las salidas guardadas en el notebook pueden corresponder a una ejecución anterior. Para iniciar un tracking independiente, desde `Deber #2` crea un almacén local y ejecuta el servidor MLflow en una terminal:
+El backend SQLite del proyecto está en `mlflow.db` y los artefactos en `mlartifacts/`. Versiona ambos junto con el release: no inicialices una base nueva si necesitas resolver los mismos IDs. El Registry `DS-Fraud-Detection-Deber_2`, versión `1`, corresponde al run `f0d0f3b6384e47b897ada580c8c650dc` y al alias `candidate`.
+
+Desde la carpeta `Deber #2`, inicia el servidor contra esos archivos:
 
 ```powershell
-New-Item -ItemType Directory -Force -Path .\tracking\artifacts | Out-Null
-mlflow server --backend-store-uri "sqlite:///tracking/mlflow.db" --artifacts-destination ".\tracking\artifacts" --host 127.0.0.1 --port 5000
+mlflow server --backend-store-uri "sqlite:///mlflow.db" --registry-store-uri "sqlite:///mlflow.db" --serve-artifacts --artifacts-destination ".\mlartifacts" --host 127.0.0.1 --port 5000
 ```
 
-En otra terminal, configura el URI antes de abrir o reiniciar el kernel del notebook:
+En otra terminal, antes de abrir o reiniciar el kernel, configura el mismo servidor como tracking y registry:
 
 ```powershell
 $env:MLFLOW_TRACKING_URI = "http://127.0.0.1:5000"
+$env:MLFLOW_REGISTRY_URI = "http://127.0.0.1:5000"
 ```
 
-El notebook usa ese URI (y, si no se define la variable, `http://127.0.0.1:5000`). Una base nueva produce nuevos identificadores de experimentos y runs; no necesariamente coincidirán con los que aparecen en las salidas guardadas.
+La referencia `models:/DS-Fraud-Detection-Deber_2/1` se verificó a través de este servidor: resuelve al run indicado y permite descargar el modelo; el SHA-256 de `model.pkl` coincide con el manifiesto. Un almacén independiente sirve para nuevos experimentos, pero genera IDs distintos y no reemplaza este Registry versionado.
 
 ### Levantar el contenedor y usar FastAPI
 
@@ -157,6 +177,8 @@ docker build -t ds-fraud-api:latest .
 docker run -d --name deber2-fraud-api -p 8001:8000 ds-fraud-api:latest
 docker ps --filter "name=deber2-fraud-api"
 ```
+
+Para una verificación automatizada y autocontenida que también comprueba `POST /predict`, usa `python .\tests\docker_smoke.py` como se describe en **Pruebas y gobernanza**.
 
 La API queda disponible en `http://127.0.0.1:8001`; la interfaz interactiva de FastAPI está en `http://127.0.0.1:8001/docs`. Si ya existe un contenedor con ese nombre y se desea recrearlo, deténlo y elimínalo antes de ejecutar `docker run`:
 
@@ -180,6 +202,8 @@ Respuesta:
 ```
 
 `POST /predict` requiere las 17 variables numéricas ya derivadas y codificadas. Campos adicionales, valores fuera de rango y valores no finitos son rechazados por Pydantic con HTTP 422. Ejemplo basado en [inference_input_example.json](./exports/inference_input_example.json):
+
+Los límites de los códigos categóricos reflejan las clases observadas al ajustar `LabelEncoder` sobre este dataset: `gender_encoded` 0–1, `state_encoded` 0–39, `zip_encoded` 0–197, `job_encoded` 0–165, `profile_encoded` 0–8 y `category_encoded` 0–13. Un código dentro del rango no sustituye al codificador entrenado: el consumidor debe usar la misma correspondencia de categorías del notebook; la API no acepta categorías crudas ni transforma etiquetas nuevas.
 
 ```http
 POST http://127.0.0.1:8001/predict
@@ -232,7 +256,7 @@ Invoke-RestMethod -Uri "http://127.0.0.1:8001/predict" -Method Post -ContentType
 | Datos y código | [Notebook de análisis](./1_FraudDetection.ipynb) · [Descriptor DVC](./data/generated.dvc) · [Manifiesto SHA-256](./exports/generated_data_manifest.json) · [Metadatos del modelo](./exports/model_metadata.json) |
 | Linaje y release | [Manifiesto del release](./release/DS-Fraud-Detection-Deber_2/v1/manifest.json) · Registry `models:/DS-Fraud-Detection-Deber_2/1` · Run `f0d0f3b6384e47b897ada580c8c650dc` · CV F1 `0.9097` |
 | API | [FastAPI y esquema Pydantic](./app/main.py) · [Esquema de inferencia](./exports/inference_schema.json) · [Ejemplo de entrada](./exports/inference_input_example.json) |
-| Docker | [Dockerfile](./Dockerfile) · [Lock de serving](./requirements-serving.lock) · [Lock incluido en el release](./release/DS-Fraud-Detection-Deber_2/v1/requirements-serving.lock) |
+| Docker | [Dockerfile](./Dockerfile) · [Smoke test](./tests/docker_smoke.py) · [Lock de serving](./requirements-serving.lock) · [Lock incluido en el release](./release/DS-Fraud-Detection-Deber_2/v1/requirements-serving.lock) |
 | Reportes | [Ejecuciones MLflow](./reports/1.Ejecuciones.png) · [RF-SMOTE](./reports/2.RF_SMOTE.png) · [RF-SMOTE-Tomek](./reports/2.RF_SMOTE_TOMEK.png) · [RF-Under-SMOTE](./reports/2.RF_UNDER_SMOTE.png) · [XGB-SMOTE](./reports/3.XGB_SMOTE.png) · [XGB-SMOTE-Tomek](./reports/3.XGB_SMOTE_TOMEK.png) · [XGB-Under-SMOTE](./reports/3.XGB_UNDER_SMOTE.png) · [Logs Docker](./reports/4.Docker_Logs.png) · [Documentación API](./reports/5.APIs.png) |
 | Pruebas y gobernanza | [Prueba sin servidor](./tests/test_api.py) · [Ficha del modelo](./MODEL_CARD.md) · Las tres peticiones HTTP y su tabla comparativa están en la sección **Despliegue** del [notebook](./1_FraudDetection.ipynb). |
 

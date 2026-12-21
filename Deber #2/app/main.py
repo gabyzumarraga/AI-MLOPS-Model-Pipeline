@@ -7,8 +7,11 @@ from typing import Literal
 
 import joblib
 import pandas as pd
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
+from fastapi.encoders import jsonable_encoder
+from fastapi.exceptions import RequestValidationError
 from pydantic import BaseModel, ConfigDict, Field
+from starlette.responses import JSONResponse
 
 FEATURE_ORDER = [
     "city_pop",
@@ -45,12 +48,12 @@ class FraudTransaction(BaseModel):
     age: int = Field(ge=0, le=120)
     is_outlier_amt: Literal[0, 1]
     distance_km: float = Field(ge=0)
-    gender_encoded: int = Field(ge=0)
-    state_encoded: int = Field(ge=0)
-    zip_encoded: int = Field(ge=0)
-    job_encoded: int = Field(ge=0)
-    profile_encoded: int = Field(ge=0)
-    category_encoded: int = Field(ge=0)
+    gender_encoded: int = Field(ge=0, le=1)
+    state_encoded: int = Field(ge=0, le=39)
+    zip_encoded: int = Field(ge=0, le=197)
+    job_encoded: int = Field(ge=0, le=165)
+    profile_encoded: int = Field(ge=0, le=8)
+    category_encoded: int = Field(ge=0, le=13)
 
 
 class FraudPrediction(BaseModel):
@@ -91,6 +94,21 @@ app = FastAPI(
     version="1.0.0",
     lifespan=lifespan,
 )
+
+
+@app.exception_handler(RequestValidationError)
+async def handle_request_validation_error(
+    _request: Request,
+    exc: RequestValidationError,
+) -> JSONResponse:
+    errors = [
+        {key: value for key, value in error.items() if key != "input"}
+        for error in exc.errors()
+    ]
+    return JSONResponse(
+        status_code=422,
+        content={"detail": jsonable_encoder(errors)},
+    )
 
 
 @app.get("/health")
