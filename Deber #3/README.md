@@ -315,11 +315,11 @@ Se utilizó IA generativa como apoyo para estructurar el código, preparar visua
 
 ## Automatización, release y evaluación
 
-La automatización sigue el patrón del [Laboratorio de Semana 3](../Clase%20%233/03_Laboratorio_Semana3_Actualizado.ipynb), adaptado al release existente `DS-Fraud-Detection-Deber_2/v1`. La CI de contrato sí se ejecutó correctamente en [GitHub Actions, run #3](https://github.com/gabyzumarraga/AI-MLOPS-Model-Pipeline/actions/runs/50735546333), incluyendo la carga del JUnit. La CD no se ejecutó ni se desplegó en un proveedor de nube; no hay servicio externo, objeto GCS ni digest de imagen de registro que reportar.
+La automatización sigue el patrón del [Laboratorio de Semana 3](../Clase%20%233/03_Laboratorio_Semana3_Actualizado.ipynb), adaptado al release existente `DS-Fraud-Detection-Deber_2/v1`. La CI de contrato se ejecutó correctamente en [GitHub Actions, run #4](https://github.com/gabyzumarraga/AI-MLOPS-Model-Pipeline/actions/runs/50739055399), sobre el commit `195d0f4`, y conservó el JUnit. La CD no se ejecutó ni se desplegó en un proveedor de nube; no hay servicio externo, objeto GCS ni digest de imagen de registro que reportar.
 
 ### Release, hashes y linaje
 
-El release contiene el modelo, su manifiesto, el lock de serving, el esquema y el ejemplo de inferencia. [release_bundle.py](./scripts/release_bundle.py) comprueba primero los SHA-256 del manifiesto, modelo y dependencias; produce un ZIP con rutas estables; y vuelve a verificar el ZIP antes de darlo por válido. El bundle queda en `.artifacts/`, ignorado por Git. Los pesos `*.joblib` y `registry_model/model.pkl` también están excluidos del repositorio; no se deben subir credenciales, tokens ni archivos de claves.
+El release contiene el modelo, su manifiesto, el lock de serving, el esquema y el ejemplo de inferencia. [release_bundle.py](./scripts/release_bundle.py) comprueba primero los SHA-256 del manifiesto, modelo y dependencias; produce un ZIP con rutas estables; y vuelve a verificar el ZIP antes de darlo por válido. El bundle queda en `.artifacts/`, ignorado por Git. Los pesos `*.joblib` y `registry_model/model.pkl` ya no están rastreados en el snapshot actual de `main`; `.gitignore` evita agregarlos de nuevo. Los commits anteriores aún pueden contener esas versiones; el historial no se reescribió. No subas credenciales, tokens ni archivos de claves.
 
 Desde PowerShell, en la carpeta `Deber #3`:
 
